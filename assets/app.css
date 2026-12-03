@@ -143,3 +143,5 @@ ol.steps{padding-left:20px}
 .row .row-h b{flex:1 1 60%}
 .add,.del{display:block;padding:2px 6px;margin:2px 0;border-left:3px solid var(--ok);background:var(--wash)}
 .del{border-left-color:var(--open);text-decoration:line-through;text-decoration-color:var(--mute)}
+.nav a.nav-home{color:var(--accent);border-right:1px solid var(--rule);margin-right:6px;padding-right:16px}
+.brand:hover b{text-decoration:underline;text-underline-offset:3px}
