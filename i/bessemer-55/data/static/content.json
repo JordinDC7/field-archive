@@ -1,0 +1,253 @@
+{
+ "incident": {
+  "title": "Bessemer 55 warehouse cleanup, Cleveland",
+  "place": "Cleveland, Cuyahoga County, Ohio",
+  "event": "EPA is removing abandoned drums and containers of hazardous waste from a warehouse at 3101 E 55th St in Cleveland, Ohio.",
+  "plant": [
+   -81.6513,
+   41.4743
+  ],
+  "s": [
+   "S1"
+  ]
+ },
+ "headline": {
+  "plain": "EPA says it found flammable, toxic and corrosive wastes, crumbling asbestos and PCBs inside the warehouse, and expects to finish removing them by early 2027. It says it will monitor air at the fence line. No monitoring results are public.",
+  "expert": "Time-critical removal action. Container, surface and debris samples confirmed flammable, toxic and corrosive wastes, friable asbestos and PCBs. Perimeter particulate monitoring and asbestos air sampling planned; no data published. Completion expected early 2027."
+ },
+ "answers": [
+  {
+   "q": "What is in the building",
+   "plain": "EPA says samples from containers, surfaces and debris inside confirmed flammable, toxic and corrosive wastes, asbestos that can crumble and release fibers, and PCBs. It also found signs of spills, trespassing and vandalism.",
+   "expert": "EPA says samples from containers, surfaces and debris inside confirmed flammable, toxic and corrosive wastes, asbestos that can crumble and release fibers, and PCBs. It also found signs of spills, trespassing and vandalism.",
+   "s": [
+    "S1",
+    "S2"
+   ],
+   "status": "yes"
+  },
+  {
+   "q": "Air around the site",
+   "plain": "EPA says it will watch dust levels at the fence line and take air samples there for asbestos, with gas monitoring as needed. None of those results are public.",
+   "expert": "EPA says it will watch dust levels at the fence line and take air samples there for asbestos, with gas monitoring as needed. None of those results are public.",
+   "s": [
+    "S3"
+   ],
+   "status": "no"
+  },
+  {
+   "q": "What the cleanup covers",
+   "plain": "EPA says it will inventory, sample, remove and dispose of the waste, and secure the property while it works.",
+   "expert": "EPA says it will inventory, sample, remove and dispose of the waste, and secure the property while it works.",
+   "s": [
+    "S3"
+   ],
+   "status": "yes"
+  },
+  {
+   "q": "When it ends",
+   "plain": "EPA expects the work to be finished by early 2027. Site preparation began Sep 29, 2026.",
+   "expert": "EPA expects the work to be finished by early 2027. Site preparation began Sep 29, 2026.",
+   "s": [
+    "S1",
+    "S2"
+   ],
+   "status": "part"
+  },
+  {
+   "q": "Test results",
+   "plain": "EPA has described what its samples found but has not published the sample results themselves.",
+   "expert": "EPA has described what its samples found but has not published the sample results themselves.",
+   "s": [
+    "S1",
+    "S3"
+   ],
+   "status": "no"
+  }
+ ],
+ "steps": [],
+ "stepsNote": "This is an independent record of what EPA has published. It is not health guidance.",
+ "questions": [
+  {
+   "q": "What are the fence-line air readings?",
+   "status": "no",
+   "label": "Not public",
+   "shows": "EPA says it will monitor dust and sample for asbestos at the perimeter. No readings are posted.",
+   "settle": "The monitoring data, or regular summaries with the levels that would trigger action."
+  },
+  {
+   "q": "How much waste is there, and how much has been removed?",
+   "status": "part",
+   "label": "Partly known",
+   "shows": "EPA's slides describe Ohio EPA's referral as \"thousands of containers of unknown chemicals\". No count of what has been removed is posted.",
+   "settle": "An inventory and running totals from EPA."
+  },
+  {
+   "q": "Was anything found outside the building?",
+   "status": "no",
+   "label": "Not public",
+   "shows": "EPA describes samples taken inside the building. Its public pages do not mention soil or outdoor sampling.",
+   "settle": "A statement from EPA on whether outdoor samples were taken, and the results."
+  },
+  {
+   "q": "When were the community interviews held?",
+   "status": "part",
+   "label": "Partly known",
+   "shows": "EPA's fact sheet and slides give Oct 21 and 22. EPA's response page says Oct 22 and 23.",
+   "settle": "A corrected date on one of the EPA documents."
+  },
+  {
+   "q": "Where is the Community Involvement Plan?",
+   "status": "no",
+   "label": "Not public",
+   "shows": "EPA says it will write one using the interviews. It is not on the document list yet.",
+   "settle": "The plan being posted."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is responding?",
+   "a": "EPA leads the cleanup. It says it is coordinating with the City of Cleveland, Ohio EPA and the Ohio Department of Health.",
+   "s": [
+    "S1"
+   ]
+  },
+  {
+   "q": "How did this start?",
+   "a": "EPA says Ohio EPA and the City of Cleveland inspected the site in September 2025 after complaints from residents, found many abandoned containers with hazard labels, and Ohio EPA referred the site to EPA.",
+   "s": [
+    "S1"
+   ]
+  },
+  {
+   "q": "What will I see at the site?",
+   "a": "EPA lists fencing, work trailers, dumpsters, waste trucks, lighting, security, air monitoring equipment, water for dust control and workers in protective gear. Work hours are Monday to Friday, 7 a.m. to 6 p.m., with some Saturdays possible.",
+   "s": [
+    "S3"
+   ]
+  },
+  {
+   "q": "What is the building?",
+   "a": "A four-story warehouse on 3.29 acres, built as a commercial bakery in the mid-1920s and used mainly for storage after 1960. EPA says the current owner, Bessemer 55 LLC, bought it in 2019.",
+   "s": [
+    "S1"
+   ]
+  }
+ ],
+ "claims": [],
+ "promises": [],
+ "knowthis": [],
+ "timeline": [
+  {
+   "d": "Sep 2025",
+   "t": "Ohio EPA and the City of Cleveland inspect the site after complaints from residents.",
+   "s": [
+    "S1"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 2025",
+   "t": "Ohio EPA refers the site to EPA.",
+   "s": [
+    "S3"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Jan 2026",
+   "t": "EPA gains access and walks the site.",
+   "s": [
+    "S3"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Mar 2026",
+   "t": "EPA assesses the site and takes samples.",
+   "s": [
+    "S3"
+   ],
+   "k": ""
+  },
+  {
+   "d": "May 2026",
+   "t": "EPA signs the action memo approving the cleanup.",
+   "s": [
+    "S3"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Sep 29, 2026",
+   "t": "Site preparation begins: fencing and security.",
+   "s": [
+    "S2"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Oct 6",
+   "t": "EPA holds a public meeting at Elizabeth Baptist Church.",
+   "s": [
+    "S1",
+    "S3"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Oct 21 to 23",
+   "t": "Community interviews. EPA's documents give two different pairs of dates.",
+   "s": [
+    "S1",
+    "S2"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Early 2027",
+   "t": "EPA's expected completion.",
+   "s": [
+    "S1"
+   ],
+   "k": "key"
+  }
+ ],
+ "posts": [
+  {
+   "d": "Dec 3, 2026",
+   "t": "Record opened",
+   "b": "We began saving EPA's response page and document list for this cleanup today. EPA says it will monitor air at the fence line; this record will track whether those results are published."
+  }
+ ],
+ "changes": [],
+ "corrections": [],
+ "sources": [
+  [
+   "S1",
+   "EPA response site: Bessemer 55",
+   "https://response.epa.gov/site/site_profile.aspx?site_id=17235",
+   ""
+  ],
+  [
+   "S2",
+   "EPA fact sheet, Bessemer 55 LLC Site, October 2026",
+   "https://response.epa.gov/sites/17235/files/EPA%20Bessemer%2055%20Factsheet.pdf",
+   ""
+  ],
+  [
+   "S3",
+   "EPA public meeting slides, Oct 6, 2026",
+   "https://response.epa.gov/sites/17235/files/Bessemer%2055%20Community%20Meetings%20Slides-10.6.26.pdf",
+   ""
+  ]
+ ],
+ "documents": {
+  "checked": "",
+  "intro": "",
+  "items": []
+ },
+ "legal": {
+  "contact": "https://github.com/JordinDC7/field-archive/issues/new"
+ }
+}

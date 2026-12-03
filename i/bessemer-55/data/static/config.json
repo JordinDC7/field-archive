@@ -1,0 +1,59 @@
+{
+ "id": "bessemer-55",
+ "root": "../../",
+ "pageTitle": "Field Archive: Bessemer 55 warehouse cleanup, Cleveland",
+ "title": "Bessemer 55 warehouse cleanup, Cleveland, Ohio",
+ "shareTitle": "Field Archive: public record of the Bessemer 55 warehouse cleanup",
+ "repo": "JordinDC7/field-archive",
+ "views": [
+  "overview",
+  "questions",
+  "timeline",
+  "archive",
+  "updates",
+  "sources",
+  "more"
+ ],
+ "statusLabels": {
+  "yes": "Stated by EPA",
+  "part": "Partly known",
+  "no": "Not public"
+ },
+ "map": {
+  "center": [
+   -81.6513,
+   41.4743
+  ],
+  "zoom": 14,
+  "zoomPhone": 13.3,
+  "rings": [
+   0.25,
+   0.5,
+   1
+  ],
+  "legendNote": "EPA's listed site address, 3101 E 55th St, placed with the U.S. Census geocoder."
+ },
+ "site": {
+  "label": "3101 E 55th St (EPA site address)"
+ },
+ "agencies": {
+  "short": "EPA, Ohio EPA or the City of Cleveland",
+  "long": "EPA, Ohio EPA, the Ohio Department of Health, the City of Cleveland"
+ },
+ "healthContact": "For health questions talk to your doctor or the Cleveland Department of Public Health.",
+ "about": "Independent public record. This is a light record: it tracks what EPA publishes about this cleanup and keeps dated copies. No air monitoring or sampling data has been published to check.",
+ "method": {
+  "intro": "We save EPA's public response page whenever its wording changes."
+ },
+ "timelineNote": "Dates from EPA's response page, fact sheet and meeting slides as saved on Dec 3, 2026.",
+ "notPublic": "",
+ "check": {
+  "intro": "",
+  "claimsTitle": "",
+  "claimsIntro": "",
+  "defaultWho": "EPA",
+  "claimsNote": "",
+  "claimsSources": []
+ },
+ "questionsTitle": "Questions the public record leaves open"
+}
