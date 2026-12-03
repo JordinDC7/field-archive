@@ -173,6 +173,10 @@
  ],
  "changes": [
   [
+   "Dec 3, 22:45",
+   "Read the air section of the Army's application (Section 6.9): planned sample counts, particle size and where off-site sampling was aimed. Added under Fact check."
+  ],
+  [
    "Dec 3, 09:30",
    "Checked EPA's whole ArcGIS catalog for the past month: no IAAAP datasets beyond the 10 layers we already track."
   ],
@@ -492,7 +496,7 @@
   ],
   [
    "S42",
-   "U.S. Army, Emergency permit application for treatment of lead azide (Rev 3.0, Oct 2026), Sections 1, 6, 11, 13",
+   "U.S. Army, Emergency permit application for treatment of lead azide (Rev 3.0, Oct 2026), Sections 1, 6 (air plan: 6.9), 11, 13",
    "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide_Redacted.pdf",
    ""
   ],
@@ -755,7 +759,7 @@
   {
    "d": "Nov 28",
    "c": "Air samples went to an accredited (NELAP) lab.",
-   "f": "The lab is not named.",
+   "f": "EPA has not named its lab. The Army's October plan names Chester LabNet of Tigard, Oregon, for the Army's own air filters.",
    "v": "na"
   },
   {
@@ -1001,6 +1005,24 @@
    "s": [
     "S45",
     "S11"
+   ]
+  },
+  {
+   "t": "The Army's air plan called for 40 day-long filter samples: five spots on the plant and five in Middletown, three times before the blast and once starting on blast day. It also planned five quick samples in Middletown, checked on site with a handheld device and \"intended only for qualitative field screening\".",
+   "s": [
+    "S42"
+   ]
+  },
+  {
+   "t": "The plan expected about 95% of the airborne particles to be lead, mostly in very fine form (smaller than 2.5 microns). Its day-long samplers collect particles up to 10 microns, which includes that size.",
+   "s": [
+    "S42"
+   ]
+  },
+  {
+   "t": "The plan calls Middletown \"the only populated area\" within two kilometers and says off-site air sampling would focus there \"regardless of wind directions during treatment\".",
+   "s": [
+    "S42"
    ]
   }
  ],
