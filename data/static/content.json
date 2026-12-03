@@ -137,9 +137,21 @@
    "label": "Partly answered",
    "shows": "\"Non-detect\" means below what the test could measure. EPA has not published that amount for air or water. For soil it is 4.9–7.9 mg/kg.",
    "settle": "The smallest measurable amounts and the lab's quality records (requested under FOIA)."
+  },
+  {
+   "q": "Who is investigating how this happened?",
+   "status": "part",
+   "label": "Partly answered",
+   "shows": "The Army told KCCI on Dec 1 that the events leading up to the blast are under investigation and that it is making changes. It has not said who is investigating, what is covered, or whether the findings will be public. EPA's inspector general said it had received the lawmakers' request and had not opened a review. The Defense Department's inspector general said it was reviewing the request.",
+   "settle": "A named investigating office, its scope, and a public report. EPA's inspector general said it would announce any review it opens."
   }
  ],
  "posts": [
+  {
+   "d": "Dec 3, 2026",
+   "t": "Oversight: who is looking into this",
+   "b": "On Dec 1 the Army told KCCI that the events leading up to the blast are under investigation. Six members of Congress asked three inspectors general for a full review within 180 days. No inspector general has opened one yet. We added this to the timeline and open questions."
+  },
   {
    "d": "Dec 3, 2026",
    "t": "What the Army's wipe tests can detect",
@@ -172,6 +184,10 @@
   }
  ],
  "changes": [
+  [
+   "Dec 3, 17:30",
+   "Added the Dec 1 request for inspector general investigations, the Army's statement that an investigation is under way, and the Nov 30 briefing request."
+  ],
   [
    "Dec 3, 16:45",
    "Machine-read the 830 scanned pages of the Army's application. Most are safety data sheets, inspection forms and standard procedures. Added the cleanup levels from Attachment 11-A under Fact check."
@@ -527,6 +543,18 @@
    "U.S. Army, Emergency permit application (Rev 3.0, Oct 2026), Attachment 11-A: Lead Azide Project Action Level Table (PDF pages 719-720)",
    "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide_Redacted.pdf",
    ""
+  ],
+  [
+   "S47",
+   "KCCI, Dec 1, 2026: Army confirms investigation into events leading up to the detonation; inspector general responses",
+   "https://www.kcci.com/article/army-confirms-investigation-into-events-leading-up-to-iowa-lead-azide-detonation/74580674",
+   ""
+  ],
+  [
+   "S48",
+   "AP via KCCI, Dec 1, 2026: lawmakers ask for an investigation",
+   "https://www.kcci.com/article/army-detonation-iowa-lead-azide-investigation-outrageous-failure/74575681",
+   ""
   ]
  ],
  "faq": [
@@ -640,6 +668,13 @@
     "S39",
     "S45",
     "S38"
+   ]
+  },
+  {
+   "q": "What did members of Congress ask for?",
+   "a": "A nine-page letter made public on Dec 1 asks three inspectors general to look at how the material was stored and why it broke down, the inspection records, why detonation was chosen, when the public and officials in Iowa, Illinois and Missouri were told, why the Army and EPA predicted different affected areas, the plant operator's contract, and plans for cleanup, health monitoring and compensation. It asks for a report within 180 days.",
+   "s": [
+    "S47"
    ]
   }
  ],
@@ -1210,6 +1245,23 @@
     "S8"
    ],
    "k": ""
+  },
+  {
+   "d": "Nov 30",
+   "t": "Nine U.S. House members from both parties ask the Acting Army Secretary for an urgent briefing.",
+   "s": [
+    "S47"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Dec 1",
+   "t": "Six current and incoming members of Congress ask the inspectors general of the Army, the Defense Department and EPA for a full investigation and a report within 180 days. The Army tells KCCI the events leading up to the blast are under investigation.",
+   "s": [
+    "S47",
+    "S48"
+   ],
+   "k": "key"
   },
   {
    "d": "Dec 2",
