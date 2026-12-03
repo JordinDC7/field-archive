@@ -40,7 +40,7 @@
   },
   {
    "q": "Soil in parks and along roads",
-   "plain": "All within normal Iowa levels and far below the safety screening level.",
+   "plain": "All within normal Iowa levels and far below the level EPA uses to flag soil for a closer look.",
    "expert": "117 result rows at 57 locations (EPA says 114; 7 are duplicates, 4 locations have no after-sample). Detected 6.09–29.4 mg/kg vs 200 mg/kg screening level. 19 of 25 pairs with a detection rose (two-sided sign test p = 0.015), but before and after went to separate lab batches, same-spot duplicates differ by up to 1.5 mg/kg, and the change shows no distance gradient (Spearman ρ = −0.17, p = 0.41).",
    "s": [
     "S3",
@@ -94,28 +94,28 @@
    "status": "part",
    "label": "Partly answered",
    "shows": "EPA's dust and wipe results are not public. University of Iowa wipes and dust collectors along the forecast path found no measurable lead (preliminary).",
-   "settle": "EPA dust and wipe results in µg/ft², with detection limits, for homes inside the forecast zones."
+   "settle": "EPA's dust and wipe results for homes inside the forecast zones, with the smallest amount each test could measure."
   },
   {
    "q": "Was there lead in the air after the blast?",
    "status": "part",
    "label": "Mostly answered",
-   "shows": "Very low values; no meaningful rise. EPA's \"zero\" was rounding.",
-   "settle": "Native monitor data with detection limits; the missing AS-04 filter result."
+   "shows": "Readings were very low and did not rise in a meaningful way after the blast. EPA's \"zero\" came from rounding.",
+   "settle": "The monitors' full readings, the smallest amount they could measure, and the one missing air-filter result (site AS-04)."
   },
   {
    "q": "Is my drinking water affected?",
    "status": "part",
    "label": "Partly answered",
    "shows": "Public water supplies and treated water: no lead found after the blast. Tap water results not released; private wells not sampled in the public data.",
-   "settle": "Tap-water results, EPA's second drinking-water round, and detection limits."
+   "settle": "Tap-water results, EPA's second round of drinking-water tests, and the smallest amount the lab could measure."
   },
   {
    "q": "Is the soil in parks and along roads affected?",
    "status": "yes",
    "label": "Answered for tested spots",
-   "shows": "All within background and far below 200 mg/kg; the small rise matches a lab-batch change.",
-   "settle": "Lab quality-control records for both batches."
+   "shows": "All results are within normal Iowa levels and far below the 200 mg/kg level EPA uses to flag soil. A small rise after the blast matches a change in lab batches, not fallout.",
+   "settle": "The lab's quality-control records for both batches."
   },
   {
    "q": "How much lead was actually released?",
@@ -132,18 +132,18 @@
    "settle": "Full results from the Army data packages."
   },
   {
-   "q": "Can I trust \"non-detect\" labels?",
+   "q": "Can I trust results labelled \"non-detect\"?",
    "status": "part",
    "label": "Partly answered",
-   "shows": "No detection limit is published for air or water; soil limits are 4.9–7.9 mg/kg.",
-   "settle": "Detection limits and lab QC (FOIA pending)."
+   "shows": "\"Non-detect\" means below what the test could measure. EPA has not published that amount for air or water. For soil it is 4.9–7.9 mg/kg.",
+   "settle": "The smallest measurable amounts and the lab's quality records (requested under FOIA)."
   }
  ],
  "posts": [
   {
    "d": "Dec 3, 2026",
    "t": "What the Army's wipe tests can detect",
-   "b": "The Army's sampling plan sets a wipe action limit of 40 µg per square foot and says its lab can measure down to about 2.3. That is sensitive enough to test the Army's own forecast, whose lowest line was 5. The results are not public."
+   "b": "The Army's sampling plan sets a wipe action limit of 40 micrograms per square foot and says its lab can measure down to about 2.3. That is sensitive enough to test the Army's own forecast, whose lowest line was 5. The results are not public."
   },
   {
    "d": "Dec 3, 2026",
@@ -620,7 +620,7 @@
   },
   {
    "q": "If lead is found on my property, who cleans it up?",
-   "a": "The Army's handout says the Army does \"if it exceeds regulatory thresholds for lead\". Its sampling plan says it does not plan actions for results that are above the before-blast level but below screening levels. For building wipes the plan's action limit is 40 µg per square foot. EPA's letter to the governor says there is a claims process for reimbursement by the Army.",
+   "a": "The Army's handout says the Army does \"if it exceeds regulatory thresholds for lead\". Its sampling plan says it does not plan actions for results that are above the before-blast level but below the levels that trigger action. For building wipes the plan's action limit is 40 micrograms per square foot. EPA's letter to the governor says there is a claims process for reimbursement by the Army.",
    "s": [
     "S40",
     "S39",
@@ -896,7 +896,7 @@
  "promises": [
   {
    "who": "Army",
-   "p": "Publish an updated plume estimate within six hours of the blast, using the actual weather.",
+   "p": "Publish an updated map of where dust was expected to settle, within six hours of the blast, using the actual weather.",
    "f": "Done. The Army posted an updated map at 3 p.m. on Nov 25.",
    "v": "ok",
    "s": [
@@ -915,7 +915,7 @@
   },
   {
    "who": "Army",
-   "p": "Sample soil, and wipe the outside of buildings, before and after for property owners who signed an access agreement.",
+   "p": "Sample soil, and wipe the outside of buildings, before and after for property owners who gave written permission.",
    "f": "No results are public.",
    "v": "wait",
    "s": [
@@ -925,7 +925,7 @@
   },
   {
    "who": "Army",
-   "p": "Take 24-hour air samples for lead at up to five community locations, plus dust-fall samples in the forecast area.",
+   "p": "Take 24-hour air samples for lead at up to five community locations, plus samples of settling dust in the forecast area.",
    "f": "No Army results are public.",
    "v": "wait",
    "s": [
@@ -946,7 +946,7 @@
   {
    "who": "EPA",
    "p": "Dashboard updated Nov 26 to include dust-wipe and tap-water sampling locations.",
-   "f": "In our captures, the dust and tap-water layers each hold a single placeholder row.",
+   "f": "In our saved copies, the dust and tap-water map layers each hold one empty test row.",
    "v": "part",
    "s": [
     "S41"
@@ -978,7 +978,7 @@
    ]
   },
   {
-   "t": "The Army's plan says it \"does not plan actions\" for results that are above the before-blast baseline but below screening levels. Cleanup is tied to exceeding those levels.",
+   "t": "The Army's plan says it \"does not plan actions\" for results that are above the before-blast level but below the levels that trigger action. Cleanup is tied to going over those levels.",
    "s": [
     "S39",
     "S40"
@@ -991,13 +991,13 @@
    ]
   },
   {
-   "t": "Permit documents are partly redacted \"for critical infrastructure security purposes at the request of Department of Army\".",
+   "t": "Parts of the permit documents are blacked out \"for critical infrastructure security purposes at the request of Department of Army\".",
    "s": [
     "S41"
    ]
   },
   {
-   "t": "The Army's wipe plan calls for three wipes on the outside of each building it samples, with an action limit of 40 µg per square foot. Its lab can measure down to about 2.3 µg per square foot, below the lowest line on the Army's forecast map (5).",
+   "t": "The Army's wipe plan calls for three wipes on the outside of each building it samples, with an action limit of 40 micrograms per square foot. Its lab can measure down to about 2.3, below the lowest line on the Army's forecast map (5).",
    "s": [
     "S45",
     "S11"
@@ -1189,7 +1189,7 @@
    {
     "t": "Results can be downloaded as data, not only viewed on a map",
     "v": "ok",
-    "f": "EPA's map layers can be queried and downloaded.",
+    "f": "EPA's map data can be downloaded.",
     "s": [
      "S1",
      "S2",
@@ -1214,7 +1214,7 @@
     ]
    },
    {
-    "t": "Detection limits are published for every result",
+    "t": "Detection limits (the smallest measurable amount) are published for every result",
     "v": "part",
     "f": "Published for soil. Not for air monitors, air filters or water.",
     "s": [
@@ -1244,7 +1244,7 @@
    {
     "t": "Before-the-event results are published",
     "v": "part",
-    "f": "Soil baselines are public. Four pre-blast water detections EPA described are not in the data.",
+    "f": "Before-blast soil results are public. Four pre-blast water detections EPA described are not in the data.",
     "s": [
      "S3",
      "S7"
@@ -1277,7 +1277,7 @@
    {
     "t": "The responsible party's own monitoring is public",
     "v": "no",
-    "f": "No Army air, soil or dust-fall results are public.",
+    "f": "No Army air, soil or settling-dust results are public.",
     "s": [
      "S38",
      "S42"
