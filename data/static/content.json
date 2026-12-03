@@ -142,6 +142,11 @@
  "posts": [
   {
    "d": "Dec 3, 2026",
+   "t": "What the Army's wipe tests can detect",
+   "b": "The Army's sampling plan sets a wipe action limit of 40 µg per square foot and says its lab can measure down to about 2.3. That is sensitive enough to test the Army's own forecast, whose lowest line was 5. The results are not public."
+  },
+  {
+   "d": "Dec 3, 2026",
    "t": "Army's own paperwork: up to 7,000 pounds of lead",
    "b": "The Army's 961-page permit application, public on EPA's site, says the material was 71% lead with a potential release of nearly 7,000 pounds. Off-site tests so far have found almost none of it, which fits the view that most stayed on plant grounds. The Army has not yet published what it found there."
   },
@@ -502,6 +507,12 @@
    "AP, Nov 27, 2026: Army deems detonation a success; criticism over notification",
    "https://www.bangordailynews.com/2026/11/27/nation/army-deems-lead-azide-detonation-a-success-but-criticism-lingers-over-notification/",
    ""
+  ],
+  [
+   "S45",
+   "Army sampling plan for soil and building wipes (Appendix D), Table 15.2-11 and Section 5.2",
+   "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide%20-%20App%20D_Redacted.pdf",
+   ""
   ]
  ],
  "faq": [
@@ -609,10 +620,11 @@
   },
   {
    "q": "If lead is found on my property, who cleans it up?",
-   "a": "The Army's handout says the Army does \"if it exceeds regulatory thresholds for lead\". Its sampling plan says it does not plan actions for results that are above the before-blast level but below screening levels. EPA's letter to the governor says there is a claims process for reimbursement by the Army.",
+   "a": "The Army's handout says the Army does \"if it exceeds regulatory thresholds for lead\". Its sampling plan says it does not plan actions for results that are above the before-blast level but below screening levels. For building wipes the plan's action limit is 40 µg per square foot. EPA's letter to the governor says there is a claims process for reimbursement by the Army.",
    "s": [
     "S40",
     "S39",
+    "S45",
     "S38"
    ]
   }
@@ -903,12 +915,12 @@
   },
   {
    "who": "Army",
-   "p": "Sample soil before and after for property owners who signed an access agreement.",
+   "p": "Sample soil, and wipe the outside of buildings, before and after for property owners who signed an access agreement.",
    "f": "No results are public.",
    "v": "wait",
    "s": [
     "S38",
-    "S39"
+    "S45"
    ]
   },
   {
@@ -982,6 +994,13 @@
    "t": "Permit documents are partly redacted \"for critical infrastructure security purposes at the request of Department of Army\".",
    "s": [
     "S41"
+   ]
+  },
+  {
+   "t": "The Army's wipe plan calls for three wipes on the outside of each building it samples, with an action limit of 40 µg per square foot. Its lab can measure down to about 2.3 µg per square foot, below the lowest line on the Army's forecast map (5).",
+   "s": [
+    "S45",
+    "S11"
    ]
   }
  ],
