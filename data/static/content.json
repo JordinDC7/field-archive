@@ -1162,5 +1162,116 @@
    "k": "next"
   }
  ],
- "stepsNote": "Standard public-health steps for lead dust, not a finding that your home was affected. This site is independent and not health guidance."
+ "stepsNote": "Standard public-health steps for lead dust, not a finding that your home was affected. This site is independent and not health guidance.",
+ "checklist": {
+  "version": "0.1",
+  "note": "The same twelve tests for every incident. Met means the public can see it today.",
+  "items": [
+   {
+    "t": "Results can be downloaded as data, not only viewed on a map",
+    "v": "ok",
+    "f": "EPA's map layers can be queried and downloaded.",
+    "s": [
+     "S1",
+     "S2",
+     "S3"
+    ]
+   },
+   {
+    "t": "Plans and permits are public",
+    "v": "ok",
+    "f": "The permit, application and quality plan are on EPA's response site, with redactions.",
+    "s": [
+     "S41",
+     "S9"
+    ]
+   },
+   {
+    "t": "Residents can ask for testing",
+    "v": "ok",
+    "f": "EPA takes sampling requests by phone and email.",
+    "s": [
+     "S41"
+    ]
+   },
+   {
+    "t": "Detection limits are published for every result",
+    "v": "part",
+    "f": "Published for soil. Not for air monitors, air filters or water.",
+    "s": [
+     "S3",
+     "S1",
+     "S2",
+     "S4"
+    ]
+   },
+   {
+    "t": "Labs and methods are named",
+    "v": "part",
+    "f": "Some methods are named in releases; the lab for air samples is not.",
+    "s": [
+     "S7"
+    ]
+   },
+   {
+    "t": "Sample times are clear",
+    "v": "part",
+    "f": "Water sample times in the data read as before the blast unless treated as local time.",
+    "s": [
+     "S2",
+     "S18"
+    ]
+   },
+   {
+    "t": "Before-the-event results are published",
+    "v": "part",
+    "f": "Soil baselines are public. Four pre-blast water detections EPA described are not in the data.",
+    "s": [
+     "S3",
+     "S7"
+    ]
+   },
+   {
+    "t": "Forecast assumptions are published",
+    "v": "part",
+    "f": "Forecast maps are public; the modeling report behind them is not.",
+    "s": [
+     "S11"
+    ]
+   },
+   {
+    "t": "Results are published for every sample collected",
+    "v": "no",
+    "f": "242 of 3,377 samples have public lab results.",
+    "s": [
+     "S34"
+    ]
+   },
+   {
+    "t": "The agency publishes its own log of changes",
+    "v": "no",
+    "f": "Edit times are hidden in the public data; two water points moved without notice.",
+    "s": [
+     "S2"
+    ]
+   },
+   {
+    "t": "The responsible party's own monitoring is public",
+    "v": "no",
+    "f": "No Army air, soil or dust-fall results are public.",
+    "s": [
+     "S38",
+     "S42"
+    ]
+   },
+   {
+    "t": "There is a date for what is still pending",
+    "v": "no",
+    "f": "EPA says remaining results are being processed; no dates are given.",
+    "s": [
+     "S34"
+    ]
+   }
+  ]
+ }
 }

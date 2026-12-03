@@ -136,3 +136,8 @@ ul.steps.sm li{margin:.6em 0}
 .faq summary .st{margin-left:auto;font-weight:700}
 .faq table{margin:0 0 6px}
 ol.steps{padding-left:20px}
+.score{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:10px 0 2px}
+.score i{height:12px;border-radius:3px;background:var(--wash);border:2px solid var(--open)}
+.score i.yes{background:var(--ok);border-color:var(--ok)}
+.score i.part{border-color:var(--part);background:linear-gradient(90deg,var(--part) 50%,transparent 50%)}
+.row .row-h b{flex:1 1 60%}
