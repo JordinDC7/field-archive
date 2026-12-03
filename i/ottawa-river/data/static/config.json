@@ -1,0 +1,58 @@
+{
+ "id": "ottawa-river",
+ "root": "../../",
+ "pageTitle": "Field Archive: Ottawa River oil spill, Toledo",
+ "title": "Ottawa River oil spill, Toledo, Ohio",
+ "shareTitle": "Field Archive: public record of the Ottawa River oil spill",
+ "repo": "JordinDC7/field-archive",
+ "views": [
+  "overview",
+  "questions",
+  "timeline",
+  "archive",
+  "updates",
+  "sources",
+  "more"
+ ],
+ "statusLabels": {
+  "yes": "Stated by EPA",
+  "part": "Partly known",
+  "no": "Not public"
+ },
+ "map": {
+  "center": [
+   -83.556,
+   41.701
+  ],
+  "zoom": 12,
+  "zoomPhone": 11.3,
+  "rings": [
+   1,
+   3,
+   5
+  ],
+  "legendNote": "Approximate position of EPA's listed site address (300 Phillips Ave). It is not the spill point."
+ },
+ "site": {
+  "label": "EPA site address (approx.)"
+ },
+ "agencies": {
+  "short": "EPA, the City of Toledo or TARTA",
+  "long": "EPA, Ohio EPA, the City of Toledo, the Toledo Area Regional Transit Authority"
+ },
+ "healthContact": "For health questions talk to your doctor or the Toledo-Lucas County Health Department.",
+ "about": "Independent public record. This is a light record: it tracks what EPA publishes about this spill and keeps dated copies. No sampling data has been published to check.",
+ "method": {
+  "intro": "We save EPA's public response page whenever its wording changes."
+ },
+ "timelineNote": "Dates from EPA's response page as saved on Dec 3, 2026.",
+ "notPublic": "",
+ "check": {
+  "intro": "",
+  "claimsTitle": "",
+  "claimsIntro": "",
+  "defaultWho": "EPA",
+  "claimsNote": "",
+  "claimsSources": []
+ }
+}

@@ -1,0 +1,182 @@
+{
+ "incident": {
+  "title": "Ottawa River oil spill, Toledo",
+  "place": "Toledo, Lucas County, Ohio",
+  "event": "An oil sheen on the Ottawa River in Toledo, Ohio was reported to EPA on Nov 28, 2026.",
+  "plant": [
+   -83.556,
+   41.701
+  ],
+  "s": [
+   "S1"
+  ]
+ },
+ "headline": {
+  "plain": "EPA says the oil came from the Toledo Area Regional Transit Authority and that about 6,000 gallons of oil and water mix has been collected. No test results are public.",
+  "expert": "EPA attributes the release to the Toledo Area Regional Transit Authority (Dec 2). About 6,000 gallons of oil/water mix recovered; five boom locations. No sampling data published."
+ },
+ "answers": [
+  {
+   "q": "Where it came from",
+   "plain": "EPA said on Dec 2 that the source is the Toledo Area Regional Transit Authority, and that it is working with the agency to stop the spill.",
+   "expert": "EPA said on Dec 2 that the source is the Toledo Area Regional Transit Authority, and that it is working with the agency to stop the spill.",
+   "s": [
+    "S1"
+   ],
+   "status": "yes"
+  },
+  {
+   "q": "Cleanup so far",
+   "plain": "EPA reports five boom locations on the river and about 6,000 gallons of oil and water mix collected by vacuum truck as of Dec 2.",
+   "expert": "EPA reports five boom locations on the river and about 6,000 gallons of oil and water mix collected by vacuum truck as of Dec 2.",
+   "s": [
+    "S1"
+   ],
+   "status": "yes"
+  },
+  {
+   "q": "Wildlife",
+   "plain": "An oiled duck was reported to the city on Nov 27, and several dead fish were found at an outfall on Nov 28. EPA's page says Ohio's natural resources department observed no further bird or mammal impacts.",
+   "expert": "An oiled duck was reported to the city on Nov 27, and several dead fish were found at an outfall on Nov 28. EPA's page says Ohio's natural resources department observed no further bird or mammal impacts.",
+   "s": [
+    "S1"
+   ],
+   "status": "part"
+  },
+  {
+   "q": "Drinking water",
+   "plain": "EPA's page says there are no identifiable drinking water or wastewater impacts. It gives no test results.",
+   "expert": "EPA's page says there are no identifiable drinking water or wastewater impacts. It gives no test results.",
+   "s": [
+    "S1"
+   ],
+   "status": "part"
+  },
+  {
+   "q": "Test results",
+   "plain": "EPA's page lists no water, sediment or oil sampling data.",
+   "expert": "EPA's page lists no water, sediment or oil sampling data.",
+   "s": [
+    "S1"
+   ],
+   "status": "no"
+  }
+ ],
+ "steps": [],
+ "stepsNote": "This is an independent record of what EPA has published. It is not health guidance.",
+ "questions": [
+  {
+   "q": "How much oil was spilled?",
+   "status": "no",
+   "label": "Not public",
+   "shows": "EPA reports the volume of oil and water mix collected, not the amount of oil released.",
+   "settle": "A spill estimate from EPA or the transit authority."
+  },
+  {
+   "q": "Were water or sediment samples taken?",
+   "status": "no",
+   "label": "Not public",
+   "shows": "EPA's page does not mention sampling.",
+   "settle": "Sampling results, or a statement that none were taken."
+  },
+  {
+   "q": "Has the spill been stopped?",
+   "status": "part",
+   "label": "Partly known",
+   "shows": "EPA said on Dec 2 it was working with the transit authority to stop it.",
+   "settle": "An EPA update confirming the release has ended."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is responding?",
+   "a": "EPA lists the City of Toledo, Ohio EPA, the Ohio Departments of Transportation and Natural Resources, the U.S. Fish and Wildlife Service and the U.S. Coast Guard as partners.",
+   "s": [
+    "S1"
+   ]
+  },
+  {
+   "q": "How was the source found?",
+   "a": "EPA says drones were used to rule out above-ground sources, and that city, state and EPA staff checked manholes and storm sewers upstream of the outfalls.",
+   "s": [
+    "S1"
+   ]
+  }
+ ],
+ "claims": [],
+ "promises": [],
+ "knowthis": [],
+ "timeline": [
+  {
+   "d": "Nov 27, 2026",
+   "t": "The City of Toledo is told of an oiled duck found in the river.",
+   "s": [
+    "S1"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 28",
+   "t": "EPA receives a report of a sheen. The city places boom at about 3 p.m. Several dead fish are found at an outfall.",
+   "s": [
+    "S1"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Nov 29",
+   "t": "EPA begins recovering oil at about noon.",
+   "s": [
+    "S1"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Dec 1",
+   "t": "EPA reports more than 2,000 gallons of oil and water mix removed.",
+   "s": [
+    "S1"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Dec 2",
+   "t": "EPA says the source is the Toledo Area Regional Transit Authority. About 6,000 gallons collected; five boom locations.",
+   "s": [
+    "S1"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Dec 3",
+   "t": "Field Archive begins saving EPA's page for this spill.",
+   "s": [],
+   "k": ""
+  }
+ ],
+ "posts": [
+  {
+   "d": "Dec 3, 2026",
+   "t": "Record opened",
+   "b": "We began saving EPA's response page for this spill today. This record will show each change EPA makes to it. There is no sampling data to check yet."
+  }
+ ],
+ "changes": [],
+ "corrections": [],
+ "sources": [
+  [
+   "S1",
+   "EPA response site: Ottawa River Mystery Sheen",
+   "https://response.epa.gov/site/site_profile.aspx?site_id=17518",
+   ""
+  ]
+ ],
+ "documents": {
+  "checked": "",
+  "intro": "",
+  "items": []
+ },
+ "legal": {
+  "contact": "https://github.com/JordinDC7/field-archive/issues/new"
+ }
+}
