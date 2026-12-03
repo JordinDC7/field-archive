@@ -145,3 +145,4 @@ ol.steps{padding-left:20px}
 .del{border-left-color:var(--open);text-decoration:line-through;text-decoration-color:var(--mute)}
 .nav a.nav-home{color:var(--accent);border-right:1px solid var(--rule);margin-right:6px;padding-right:16px}
 .brand:hover b{text-decoration:underline;text-underline-offset:3px}
+.ans b a{display:inline-block;padding:6px 0}
