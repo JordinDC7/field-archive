@@ -1,0 +1,49 @@
+{
+ "id": "iaaap",
+ "pageTitle": "Field Archive: Iowa Lead Detonation",
+ "title": "Iowa Army Ammunition Plant lead detonation",
+ "shareTitle": "Field Archive: independent record of the Iowa lead detonation data",
+ "repo": "JordinDC7/field-archive",
+ "map": {
+  "center": [
+   -91.5,
+   40.68
+  ],
+  "zoom": 9,
+  "zoomPhone": 8.3,
+  "rings": [
+   5,
+   10,
+   20
+  ],
+  "legendNote": "Soil: red higher after, blue lower, grey not detected. Red-outlined square: filter result unpublished."
+ },
+ "site": {
+  "label": "Iowa Army Ammunition Plant"
+ },
+ "agencies": {
+  "short": "EPA or the Army",
+  "long": "EPA, the U.S. Army, the University of Iowa"
+ },
+ "healthContact": "For health questions talk to your doctor or Iowa HHS.",
+ "about": "Independent project led by a former U.S. Army CBRN specialist (74D) with hazmat response experience; not affiliated with EPA or the Army. Analysis is AI-assisted and checked against the source files. A FOIA request for raw instrument and lab records is pending.",
+ "method": {
+  "intro": "We download EPA's public data directly."
+ },
+ "timelineNote": "Dates from EPA's letter to the governor, the Army's permit application and news reports.",
+ "notPublic": "Not public: dust and wipe results, tap water, soil near buildings, and Army permit monitoring.",
+ "check": {
+  "intro": "What EPA and the Army said they would do, and what EPA has said about the results, set against the public record.",
+  "claimsTitle": "EPA's statements vs EPA's data",
+  "claimsIntro": "We tested {n} public EPA statements against EPA's own data files. Most of the numbers hold up.",
+  "defaultWho": "EPA",
+  "claimsNote": "Statements are paraphrased from EPA news releases and its dashboard, Nov 25 – Dec 2.",
+  "claimsSources": [
+   "S7",
+   "S8",
+   "S18",
+   "S19",
+   "S37"
+  ]
+ }
+}

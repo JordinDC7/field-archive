@@ -1,0 +1,150 @@
+{
+ "xact": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0230",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  },
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "air": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "soil": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0230",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  },
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "legacy": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0230",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  },
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "dust": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0230",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  },
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "tap": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0230",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  },
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "water": [
+  {
+   "frm": "Nov28_1937",
+   "to": "Dec03_0230",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  },
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "cassette": [
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "soilloc2": [
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "soiltable": [
+  {
+   "frm": "Dec03_0230",
+   "to": "Dec03_0450",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ]
+}

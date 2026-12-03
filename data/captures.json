@@ -1,0 +1,114 @@
+{
+ "captures": [
+  {
+   "name": "20261203T105040Z",
+   "utc": "2026-12-03T10:50:40+00:00",
+   "requests": 46,
+   "restricted": 4,
+   "files": [
+    {
+     "file": "xact-rows.json",
+     "layer": "xact",
+     "rows": 415,
+     "bytes": 186991,
+     "utc": "2026-12-03T10:50:41+00:00",
+     "sha": "fd93940ae0c8be11088ddf832c8199f1e54c649f0b558202f5e21c1331f9a434",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "air-rows.json",
+     "layer": "air",
+     "rows": 43,
+     "bytes": 16501,
+     "utc": "2026-12-03T10:50:42+00:00",
+     "sha": "fadf7a1959118b6a47df2d493a18b422dd8aaf799c6493b3f0fe48b4aa2f3d80",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "soil-rows.json",
+     "layer": "soil",
+     "rows": 66,
+     "bytes": 20985,
+     "utc": "2026-12-03T10:50:43+00:00",
+     "sha": "e14373e76d017e5e4783c2f6bfbfada19f0989e17538c4420647a7ddc45f4649",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "legacy-rows.json",
+     "layer": "legacy",
+     "rows": 77,
+     "bytes": 19246,
+     "utc": "2026-12-03T10:50:44+00:00",
+     "sha": "a2a69ef4b6a3c323192c650824749eec028b1428b3e0659275da8a8a20d298b7",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "dust-rows.json",
+     "layer": "dust",
+     "rows": 1,
+     "bytes": 1014,
+     "utc": "2026-12-03T10:50:45+00:00",
+     "sha": "d493cc9f4357a3b0b97c559ea36cf734d47c42ca0aaccd1594d3c1e28f459d7d",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "tap-rows.json",
+     "layer": "tap",
+     "rows": 1,
+     "bytes": 1016,
+     "utc": "2026-12-03T10:50:45+00:00",
+     "sha": "82e513c21785be2e9089730c29359365d92b4781890066715d80d9cb6f7dd6e4",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "water-rows.json",
+     "layer": "water",
+     "rows": 69,
+     "bytes": 30620,
+     "utc": "2026-12-03T10:50:46+00:00",
+     "sha": "57b45b30c4e10b9e92c80050787f0049ba3a21cb550fabb46dc18c49e64ab686",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "cassette-rows.json",
+     "layer": "cassette",
+     "rows": 39,
+     "bytes": 14502,
+     "utc": "2026-12-03T10:50:47+00:00",
+     "sha": "f0f2e7fab21d27a4b34e4c336e7bfd0f6d277dcd7a4f83012773d5ab9e740fd6",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "soilloc2-rows.json",
+     "layer": "soilloc2",
+     "rows": 61,
+     "bytes": 25013,
+     "utc": "2026-12-03T10:50:48+00:00",
+     "sha": "e07856524d5c9e1712c474f2bea0d0d04f3aba13c1fd9b4ebee8aa80470d1b10",
+     "changed": false,
+     "new": false
+    },
+    {
+     "file": "soiltable-rows.json",
+     "layer": "soiltable",
+     "rows": 117,
+     "bytes": 54107,
+     "utc": "2026-12-03T10:50:49+00:00",
+     "sha": "adeaad65c3edb0639dfc8c482bcc1e54253fa28924e0dc20f201175d7d00be79",
+     "changed": false,
+     "new": false
+    }
+   ],
+   "changed": [],
+   "first": true
+  }
+ ]
+}

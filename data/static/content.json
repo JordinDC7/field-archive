@@ -1,0 +1,1166 @@
+{
+ "incident": {
+  "title": "Iowa Army Ammunition Plant lead detonation",
+  "place": "Middletown, Des Moines County, Iowa",
+  "event": "Nov 25, 2026, about 9:00 a.m. CST: 68 drums of degraded lead azide detonated under an EPA emergency permit.",
+  "plant": [
+   -91.31,
+   40.79
+  ],
+  "plant_note": "Approximate. The exact treatment point is redacted in public documents.",
+  "s": [
+   "S9"
+  ]
+ },
+ "headline": {
+  "plain": "No meaningful lead rise in air, water or park soil. Independent dust tests found no fallout at their sites. EPA's results for homes are not out yet.",
+  "expert": "Published air, water and open-ground soil data show no meaningful lead increase. Preliminary independent deposition data (University of Iowa) are far below the Army's forecast contours at the sites tested. EPA dust, wipe, tap and near-structure results are unpublished."
+ },
+ "answers": [
+  {
+   "q": "Air",
+   "plain": "Very low. The monitors' small readings were no more common after the blast than before.",
+   "expert": "24 of 415 Xact readings nonzero, max 0.010228 µg/m³ (AS04, 10:00). Nonzero rate 3/82 before vs 16/239 09:00–14:00, one-sided Fisher p = 0.24. EPA's '0.0' reflects one-decimal display; no detection limit published.",
+   "s": [
+    "S1",
+    "S7"
+   ],
+   "status": "part"
+  },
+  {
+   "q": "Water",
+   "plain": "No lead found in 64 water samples from public water supplies, lakes and ponds after the blast. Tap water and private wells are not in these results.",
+   "expert": "64 NON DETECT, 5 pending. EPA: 38 public-supply (intake + finished) + 26 recreational, all post-detonation. Layer timestamps read 06:00–13:37 CST (would put 35 pre-blast); likely local time stored as UTC. EPA's 4 pre-detonation detections (1.13–2.12 ppb) are not in the layer. No reporting limit published.",
+   "s": [
+    "S2",
+    "S7",
+    "S18"
+   ],
+   "status": "part"
+  },
+  {
+   "q": "Soil in parks and along roads",
+   "plain": "All within normal Iowa levels and far below the safety screening level.",
+   "expert": "117 result rows at 57 locations (EPA says 114; 7 are duplicates, 4 locations have no after-sample). Detected 6.09–29.4 mg/kg vs 200 mg/kg screening level. 19 of 25 pairs with a detection rose (two-sided sign test p = 0.015), but before and after went to separate lab batches, same-spot duplicates differ by up to 1.5 mg/kg, and the change shows no distance gradient (Spearman ρ = −0.17, p = 0.41).",
+   "s": [
+    "S3",
+    "S8",
+    "S12"
+   ],
+   "status": "yes"
+  },
+  {
+   "q": "Dust in and around homes",
+   "plain": "EPA's home results are not out yet. Independent University of Iowa tests put out collectors along the forecast path and found no measurable lead dust (early results).",
+   "expert": "UI, preliminary: GhostWipes at 6 sites all below 0.233 µg/ft² (reporting limit); settled-dust max 0.070 µg/ft² (Site 11, ~20 h); 3,990 particles by SEM-EDS, none lead. Army forecast contours: 5 and 100 µg/ft². 14 sites, locations approximate; areas nearest the blast inaccessible. EPA dust, wipe and near-structure soil: unpublished.",
+   "s": [
+    "S33",
+    "S11",
+    "S10"
+   ],
+   "status": "part"
+  }
+ ],
+ "steps": [
+  {
+   "t": "Want your property tested? EPA takes sampling requests at 1-833-649-9624 (say you have a sampling request and give your name, phone number and address) or by email at R7-IAAAP@epa.gov.",
+   "s": [
+    "S41",
+    "S34"
+   ]
+  },
+  {
+   "t": "Wet-mop floors and hard surfaces such as porches, and wipe windowsills and countertops with a wet cloth. EPA advises this to reduce lead dust.",
+   "s": [
+    "S13"
+   ]
+  },
+  {
+   "t": "Wash children's hands and toys regularly; they pick up lead from household dust and outdoor soil.",
+   "s": [
+    "S14"
+   ]
+  },
+  {
+   "t": "Worried about a child? Ask your doctor about a blood lead test. Iowa HHS says it is the only way to know, and most children with high levels show no symptoms. Iowa Childhood Lead Poisoning Prevention Program: 800-972-2026.",
+   "s": [
+    "S15"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "q": "Did lead dust settle on homes, porches or yards?",
+   "status": "part",
+   "label": "Partly answered",
+   "shows": "EPA's dust and wipe results are not public. University of Iowa wipes and dust collectors along the forecast path found no measurable lead (preliminary).",
+   "settle": "EPA dust and wipe results in µg/ft², with detection limits, for homes inside the forecast zones."
+  },
+  {
+   "q": "Was there lead in the air after the blast?",
+   "status": "part",
+   "label": "Mostly answered",
+   "shows": "Very low values; no meaningful rise. EPA's \"zero\" was rounding.",
+   "settle": "Native monitor data with detection limits; the missing AS-04 filter result."
+  },
+  {
+   "q": "Is my drinking water affected?",
+   "status": "part",
+   "label": "Partly answered",
+   "shows": "Public water supplies and treated water: no lead found after the blast. Tap water results not released; private wells not sampled in the public data.",
+   "settle": "Tap-water results, EPA's second drinking-water round, and detection limits."
+  },
+  {
+   "q": "Is the soil in parks and along roads affected?",
+   "status": "yes",
+   "label": "Answered for tested spots",
+   "shows": "All within background and far below 200 mg/kg; the small rise matches a lab-batch change.",
+   "settle": "Lab quality-control records for both batches."
+  },
+  {
+   "q": "How much lead was actually released?",
+   "status": "no",
+   "label": "Open",
+   "shows": "The Army's permit application says the material was 71% lead, \"resulting in the potential release of nearly 7,000 pounds of lead into the area\". How much actually left the site has not been published. University of Iowa researchers presume most stayed on plant grounds.",
+   "settle": "The Army's impact report (expected about Dec 25), its on-site soil results, and its community air-filter results."
+  },
+  {
+   "q": "Were other chemicals tested?",
+   "status": "no",
+   "label": "Open",
+   "shows": "The Army's quality plan lists metals, explosives residues, VOCs and SVOCs. Only lead results are public.",
+   "settle": "Full results from the Army data packages."
+  },
+  {
+   "q": "Can I trust \"non-detect\" labels?",
+   "status": "part",
+   "label": "Partly answered",
+   "shows": "No detection limit is published for air or water; soil limits are 4.9–7.9 mg/kg.",
+   "settle": "Detection limits and lab QC (FOIA pending)."
+  }
+ ],
+ "posts": [
+  {
+   "d": "Dec 3, 2026",
+   "t": "Army's own paperwork: up to 7,000 pounds of lead",
+   "b": "The Army's 961-page permit application, public on EPA's site, says the material was 71% lead with a potential release of nearly 7,000 pounds. Off-site tests so far have found almost none of it, which fits the view that most stayed on plant grounds. The Army has not yet published what it found there."
+  },
+  {
+   "d": "Dec 3, 2026",
+   "t": "Ten public documents catalogued; promises now tracked",
+   "b": "We catalogued and fingerprinted the 8 documents on EPA's response site and 2 Army handouts (about 1,900 pages), and started tracking what EPA and the Army said they would publish. Still not public: the Army's final settled-dust map, its soil and dust-fall results, and EPA's dust-wipe results."
+  },
+  {
+   "d": "Dec 3, 2026",
+   "t": "Independent dust tests are in; 7% of EPA's samples are public",
+   "b": "University of Iowa researchers report no measurable lead on wipes or dust collectors at their sites along the forecast path (preliminary). EPA has collected 3,377 samples and published lab results for 242. Tap water, dust, wipes and soil at homes are still to come."
+  },
+  {
+   "d": "Dec 3, 2026",
+   "t": "EPA's numbers hold up; one conclusion goes further than soil tests can show",
+   "b": "We tested 24 EPA statements against EPA's own files. Most numbers hold up: 10 reproduce, 4 hold only through rounding, 3 hold in part, 6 cannot be checked because the data is not public, and 1 goes further than soil data can show. See the EPA check tab. (Tallies updated Dec 3 after the water-timestamp correction.)"
+  },
+  {
+   "d": "Nov 28, 2026",
+   "t": "First independent audit of the published monitoring",
+   "b": "415 air records recovered across four monitors: 391 zero, 24 nonzero, all displayed as 0.0. The public air view starts at 7:00 a.m. Nov 25 because of a server-side filter. FOIA requests filed for raw instrument and lab records."
+  }
+ ],
+ "changes": [
+  [
+   "Dec 3, 09:30",
+   "Checked EPA's whole ArcGIS catalog for the past month: no IAAAP datasets beyond the 10 layers we already track."
+  ],
+  [
+   "Dec 3, 09:05",
+   "Fresh capture of all 10 public layers: identical to 04:50. Dust and tap-water layers are still one-row placeholders."
+  ],
+  [
+   "Dec 3",
+   "Site check: EPA's Nov 28 release lists four pre-detonation water detections (1.13–2.12 ppb) that do not appear in the public water layer."
+  ],
+  [
+   "Dec 3, 04:50",
+   "Snapshot of 10 public layers: nothing added, removed or changed since Nov 28."
+  ],
+  [
+   "Dec 2, 17:52",
+   "Main dashboard edited: links to new viewers added; no text changed."
+  ],
+  [
+   "Dec 1, 20:05",
+   "Soil lab results published: 117 values with lab qualifiers."
+  ],
+  [
+   "Nov 30, 12:02",
+   "Open-ground soil locations published: 57 below background, 4 pending."
+  ],
+  [
+   "Nov 29, 17:14",
+   "Air filter results published under a separate EPA account: 39 sites, all non-detect."
+  ],
+  [
+   "Nov 28, 18:18–19:30",
+   "Two water locations moved: SW-88 by 9.0 mi, SW-129 by 0.5 mi; results unchanged."
+  ],
+  [
+   "Nov 28, by 17:09",
+   "Water results published: 64 non-detect, 5 pending."
+  ],
+  [
+   "Nov 27, 07:22",
+   "Last edit to the air data, 16 hours after the stated monitor shutdown."
+  ],
+  [
+   "Nov 25, 15:12",
+   "Dust and tap-water layers published as placeholders located in the Indian Ocean."
+  ],
+  [
+   "Nov 25, 14:01",
+   "Soil and water sampling locations published without results."
+  ]
+ ],
+ "corrections": [
+  [
+   "Dec 3, 2026",
+   "We said University of Iowa results had not been released. A preliminary report was published Dec 2; the site now reflects it."
+  ],
+  [
+   "Dec 3, 2026",
+   "EPA-check tally changed from 9/4/1/3/7 to 10 reproduced, 4 rounding-only, 3 partly, 6 not checkable, 1 not shown, after the water count reproduced and categories were simplified."
+  ],
+  [
+   "Dec 3, 2026",
+   "We showed 35 of the 64 water results as collected before the blast, using the times in EPA's layer. EPA says all 64 were taken after the blast; the layer's times appear to be local time stored as UTC. We now follow EPA and flag the timestamps."
+  ],
+  [
+   "Dec 3, 2026",
+   "Soil: the median change of +2.09 mg/kg was for 21 pairs detected both times; across all 25 pairs with a detection it is +2.03. The sign test p = 0.015 is two-sided."
+  ],
+  [
+   "Dec 3, 2026",
+   "Our Nov 28 update said 64 soil records with 2 undated; the layer holds 66, with 4 undated."
+  ],
+  [
+   "Dec 3, 2026",
+   "Our Nov 28 update said all dated water records predated the blast. That held for the location layer only; the results layer published that evening has 29 rows stamped after the blast. (Superseded by the timestamp correction above.)"
+  ],
+  [
+   "Dec 3, 2026",
+   "An internal draft compared the Army's 3 p.m. map with a tracing of its 9 a.m. forecast. Corrected: the forecast area of 5 µg/ft² or more grew from 148 to 191 sq mi between the two maps."
+  ]
+ ],
+ "sources": [
+  [
+   "S1",
+   "EPA Region 7, IAAAP Xact Data Public Viewer (air monitors)",
+   "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Xact_Data_Public_Viewer/FeatureServer/0",
+   "xact"
+  ],
+  [
+   "S2",
+   "EPA Region 7, water source results",
+   "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Locations/FeatureServer/0",
+   "water"
+  ],
+  [
+   "S3",
+   "EPA Region 7, soil lab results (Non_Structures_Soils_Table2)",
+   "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Table2/FeatureServer/0",
+   "soiltable"
+  ],
+  [
+   "S4",
+   "EPA, Air Cassette Sample Results",
+   "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Cassette_Sample_Results/FeatureServer/0",
+   "cassette"
+  ],
+  [
+   "S5",
+   "EPA Region 7, open-ground soil locations",
+   "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Locations/FeatureServer/0",
+   "soilloc2"
+  ],
+  [
+   "S6",
+   "EPA Region 7, air sampling and monitoring sites",
+   "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Sampling_and_Monitoring_Location/FeatureServer/0",
+   "air"
+  ],
+  [
+   "S7",
+   "EPA news release, Nov 28, 2026: initial water source lab results",
+   "https://www.epa.gov/newsreleases/epa-releases-initial-water-source-lab-results-indicating-wednesdays-controlled",
+   ""
+  ],
+  [
+   "S8",
+   "EPA news release, Dec 2, 2026: soil data set",
+   "https://www.epa.gov/newsreleases/new-data-set-epa-affirms-commitment-transparency-publicly-releases-initial-soil",
+   ""
+  ],
+  [
+   "S9",
+   "EPA emergency permit for treatment and storage, Nov 13, 2026",
+   "https://www.epa.gov/system/files/documents/2026-11/iaaap-emergency-permit-for-treatment-and-storage-final_redacted.pdf",
+   ""
+  ],
+  [
+   "S10",
+   "UFP-QAPP Rev 2.0, Army contractor quality plan (EPA site documents)",
+   "https://response.epa.gov/site/doc_list.aspx?site_id=17211",
+   ""
+  ],
+  [
+   "S11",
+   "U.S. Army, Nov 25, 2026 forecast and deposition maps",
+   "https://www.army.mil/article/297109",
+   ""
+  ],
+  [
+   "S12",
+   "EPA, USGS background soil-lead survey, Iowa",
+   "https://www.epa.gov/node/136951",
+   ""
+  ],
+  [
+   "S13",
+   "EPA, Actions to reduce potential lead exposure",
+   "https://www.epa.gov/node/284911",
+   ""
+  ],
+  [
+   "S14",
+   "EPA, Protecting your family from lead found in your neighborhood",
+   "https://www.epa.gov/node/241017",
+   ""
+  ],
+  [
+   "S15",
+   "Iowa HHS, Blood lead testing",
+   "https://hhs.iowa.gov/programs/programs-and-services/childhood-lead-poisoning-prevention-program/blood-lead-testing",
+   ""
+  ],
+  [
+   "S16",
+   "Basemaps: OpenFreeMap (OpenStreetMap contributors); USGS The National Map topo and imagery (public domain)",
+   "https://openfreemap.org",
+   ""
+  ],
+  [
+   "S18",
+   "EPA news release, Nov 28, 2026: 26 recreational water samples; 64 results on the map",
+   "https://www.epa.gov/node/301855",
+   ""
+  ],
+  [
+   "S19",
+   "EPA news release, Nov 26, 2026: post-detonation sampling of homes, parks, intakes",
+   "https://www.epa.gov/node/301851",
+   ""
+  ],
+  [
+   "S20",
+   "AP, Nov 26, 2026: EPA says air monitors detected no lead; lab results pending",
+   "https://www.kold.com/2026/11/26/epa-says-air-monitors-detected-no-lead-after-iowa-explosives-blast-lab-results-still-pending/",
+   ""
+  ],
+  [
+   "S21",
+   "EPA bulletin: sampling update (homes re-sampled, soil compounds analyzed)",
+   "https://content.govdelivery.com/accounts/USEPAAO/bulletins/43458cb",
+   ""
+  ],
+  [
+   "S22",
+   "FOX: Did the Iowa lead detonation impact food safety? (USDA, Iowa Ag Secretary)",
+   "https://www.fox32chicago.com/news/whats-iowa-lead-detonation-mean-food-safety-heres-what-officials-say",
+   ""
+  ],
+  [
+   "S23",
+   "Food Safety Magazine, Nov 30, 2026: USDA, EPA officials on agriculture implications",
+   "https://www.food-safety.com/articles/12062-usda-epa-officials-address-food-safety-agriculture-implications-of-iowa-lead-ammo-blast",
+   ""
+  ],
+  [
+   "S24",
+   "FOX: How to submit claims to the Army",
+   "https://www.fox2detroit.com/news/you-your-property-damaged-during-iowa-explosion-army-may-cover-you-heres-how",
+   ""
+  ],
+  [
+   "S25",
+   "Iowa DNR, Private Well Grants Program testing",
+   "https://www.iowadnr.gov/privatewelltesting",
+   ""
+  ],
+  [
+   "S26",
+   "Iowa HHS, Lead azide detonation FAQ: lead exposure and blood lead testing",
+   "https://hhs.iowa.gov/media/19860/download",
+   ""
+  ],
+  [
+   "S27",
+   "AP, Nov 26, 2026: two blasts destroyed all 68 barrels",
+   "https://www.wafb.com/2026/11/26/epa-says-air-monitors-detected-no-lead-after-iowa-explosives-blast-lab-results-still-pending/",
+   ""
+  ],
+  [
+   "S28",
+   "KCRG, Nov 28, 2026: EPA drinking water results",
+   "https://www.kttc.com/2026/11/28/epa-releases-drinking-water-results-after-middletown-detonation/",
+   ""
+  ],
+  [
+   "S29",
+   "AP via KUTV, Nov 29, 2026: University of Iowa results pending",
+   "https://kutv.com/news/nation-world/epa-says-no-rise-in-contamination-after-army-detonates-lead-azide-stockpile-in-iowa-11-29-2026",
+   ""
+  ],
+  [
+   "S30",
+   "U.S. Army, Nov 24, 2026: controlled detonation announcement (68 drums, >9,700 lb)",
+   "https://www.army.mil/article/297069",
+   ""
+  ],
+  [
+   "S31",
+   "EPA, IAAAP Federal Facility Agreement under CERCLA §120 (1990)",
+   "https://www.epa.gov/system/files/documents/2025-06/iowaarmyammunitionplant_1991.pdf",
+   ""
+  ],
+  [
+   "S32",
+   "Iowa DNR, Registry of Hazardous Waste Sites: IAAAP",
+   "https://www.iowadnr.gov/media/3020/download",
+   ""
+  ],
+  [
+   "S33",
+   "University of Iowa IIHR, Lead azide detonation monitoring results (preliminary)",
+   "https://iihr.uiowa.edu/lead-azide-detonation-monitoring-results",
+   ""
+  ],
+  [
+   "S34",
+   "KCRG, Dec 2, 2026: EPA releases soil sampling data; sample totals; free soil sampling",
+   "https://www.kcrg.com/2026/12/02/epa-releases-soil-sampling-data-one-week-after-iowa-army-ammunition-plant-detonation/",
+   ""
+  ],
+  [
+   "S35",
+   "Iowa Public Radio, Dec 2, 2026: UI sampling results indicate no lead plume",
+   "https://www.iowapublicradio.org/environment/2026-12-02/university-of-iowa-results-no-lead-plume-armys-controlled-lead-azide-detonation-ammuniction-plant",
+   ""
+  ],
+  [
+   "S37",
+   "EPA news release, Nov 29, 2026: air cassette results",
+   "https://www.epa.gov/node/301856",
+   ""
+  ],
+  [
+   "S38",
+   "EPA Region 7 Administrator, letter to Gov. Reynolds, Nov 20, 2026",
+   "https://response.epa.gov/sites/17211/files/R7%20Letter%20to%20Governor%20Reynolds.pdf",
+   ""
+  ],
+  [
+   "S39",
+   "Army UFP-QAPP Rev 2.0 in the emergency permit application (Worksheets 11, 15, 17)",
+   "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide%20-%20QAPP%202_Redacted.pdf",
+   ""
+  ],
+  [
+   "S40",
+   "U.S. Army, Open house Q&A handout, Oct 2026",
+   "https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_77827.pdf",
+   ""
+  ],
+  [
+   "S41",
+   "EPA response site, IAAAP Lead Azide: profile and updates",
+   "https://response.epa.gov/site/site_profile.aspx?site_id=17211",
+   ""
+  ],
+  [
+   "S42",
+   "U.S. Army, Emergency permit application for treatment of lead azide (Rev 3.0, Oct 2026), Sections 1, 6, 11, 13",
+   "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide_Redacted.pdf",
+   ""
+  ],
+  [
+   "S43",
+   "Deputy Assistant Secretary of the Army, alternatives analysis letter, Sep 4, 2026",
+   "https://response.epa.gov/sites/17211/files/IAAAP%20Lead%20Azide%20Emergency%20Permit%20Application%2020260904%20Alternatives%20Analysis_Redacted.pdf",
+   ""
+  ],
+  [
+   "S44",
+   "AP, Nov 27, 2026: Army deems detonation a success; criticism over notification",
+   "https://www.bangordailynews.com/2026/11/27/nation/army-deems-lead-azide-detonation-a-success-but-criticism-lingers-over-notification/",
+   ""
+  ]
+ ],
+ "faq": [
+  {
+   "q": "Will there be more detonations?",
+   "a": "The Army says this was the entire U.S. stockpile of lead azide. The two blasts destroyed all 68 drums with no secondary explosions.",
+   "s": [
+    "S27",
+    "S30"
+   ]
+  },
+  {
+   "q": "Where did the lead go?",
+   "a": "The Army's own application put the potential release at nearly 7,000 pounds of lead. University of Iowa researchers presume most of it stayed on the plant's grounds near the blast site; the Army planned soil sampling out to 3,000 feet from the blast. Neither the Army's on-site results nor its estimate of what left the site is public yet.",
+   "s": [
+    "S42",
+    "S35"
+   ]
+  },
+  {
+   "q": "Why was lead azide stored there, and since when?",
+   "a": "According to the Army's application, the stockpile was made in the Vietnam era, stored at Lone Star Army Ammunition Plant until 2009, then moved to Iowa in its original cotton bags and put in new drums. EPA was told on March 12, 2026 that it had become unstable.",
+   "s": [
+    "S42",
+    "S38"
+   ]
+  },
+  {
+   "q": "Was my home tested? When will I see results?",
+   "a": "EPA sampled more than 130 buildings before the blast and again after. By its latest update it had re-sampled 88% of homes sampled beforehand; some were missed because no one was home. No home results are public yet. EPA says you can request a free soil sample by emailing your name, phone and address to R7-IAAAP@epa.gov.",
+   "s": [
+    "S20",
+    "S21",
+    "S34"
+   ]
+  },
+  {
+   "q": "What about schools, daycares and playgrounds?",
+   "a": "EPA says it sampled parks with playgrounds right after the blast and planned to sample schools, daycares and churches the next day. Those results are not public yet.",
+   "s": [
+    "S19"
+   ]
+  },
+  {
+   "q": "I'm on a private well. Was it tested?",
+   "a": "Not in the public results, which cover public water supplies and lakes and ponds. Iowa's free private-well tests (through your county health department) don't list lead, so ask your county about a lead test.",
+   "s": [
+    "S18",
+    "S25"
+   ]
+  },
+  {
+   "q": "What about city tap water?",
+   "a": "EPA found no lead in treated water at public water plants after the blast. Results from taps in homes have not been released.",
+   "s": [
+    "S7"
+   ]
+  },
+  {
+   "q": "Farms, livestock and food?",
+   "a": "USDA says the food supply is safe, and Iowa's agriculture secretary does not expect harm to livestock or food safety. USDA recommends producers work with their vet on blood testing before slaughter. EPA and USDA sampled farms before and after; those results are not public.",
+   "s": [
+    "S22",
+    "S20"
+   ]
+  },
+  {
+   "q": "Should my family get a blood lead test?",
+   "a": "Iowa HHS says it may recommend targeted testing, especially for young children and pregnant people, if monitoring finds elevated lead. If you are worried, ask your doctor; a blood test is the only way to know.",
+   "s": [
+    "S26",
+    "S15"
+   ]
+  },
+  {
+   "q": "Were other chemicals tested?",
+   "a": "EPA said it also tested air for volatile organic compounds and particulate matter, and soil for some explosives-related compounds. Only lead results are public.",
+   "s": [
+    "S20",
+    "S21"
+   ]
+  },
+  {
+   "q": "How do I file a claim for damage or health effects?",
+   "a": "The Army directs claims to the Fort Leavenworth Claims Office, Office of the Staff Judge Advocate, 415 Custer Avenue, Fort Leavenworth, KS 66027. Federal claims use Standard Form 95.",
+   "s": [
+    "S24"
+   ]
+  },
+  {
+   "q": "Is anyone testing independently?",
+   "a": "Yes. University of Iowa researchers monitored 14 sites over 20 miles along the forecast path before, during and after the blast. Early results: no rise in airborne particles, soil at or below typical Iowa levels, and no measurable lead on wipes or dust collectors. They say results are preliminary, lab confirmation is pending, and some areas nearest the blast could not be reached. This site checks EPA's public data; it takes no samples.",
+   "s": [
+    "S33",
+    "S35"
+   ]
+  },
+  {
+   "q": "Is there older contamination from the plant?",
+   "a": "Yes, separate from this event. The plant has been under a federal cleanup agreement since 1990 for explosives and metals from past production, and Iowa DNR records note past contamination of some off-site private wells on the plant's south side.",
+   "s": [
+    "S31",
+    "S32"
+   ]
+  },
+  {
+   "q": "If lead is found on my property, who cleans it up?",
+   "a": "The Army's handout says the Army does \"if it exceeds regulatory thresholds for lead\". Its sampling plan says it does not plan actions for results that are above the before-blast level but below screening levels. EPA's letter to the governor says there is a claims process for reimbursement by the Army.",
+   "s": [
+    "S40",
+    "S39",
+    "S38"
+   ]
+  }
+ ],
+ "progress": {
+  "collected": 3377,
+  "pre": 1634,
+  "post": 1743,
+  "released": [
+   [
+    "Water",
+    64
+   ],
+   [
+    "Air filters",
+    61
+   ],
+   [
+    "Soil",
+    117
+   ]
+  ],
+  "pending": [
+   "Tap water",
+   "Dust and wipes",
+   "Soil at homes and buildings",
+   "More air samples (canisters)"
+  ],
+  "s": [
+   "S34",
+   "S18",
+   "S4",
+   "S3"
+  ],
+  "title": "How much has EPA released?"
+ },
+ "claims": [
+  {
+   "d": "Nov 25",
+   "c": "Air monitors report a data point every 5 minutes during the event.",
+   "f": "Mostly: 69–78 of 84 five-minute slots have data at each monitor, 7 a.m.–2 p.m.",
+   "v": "ok"
+  },
+  {
+   "d": "Nov 25",
+   "c": "Monitors never stopped collecting during the event.",
+   "f": "11–13 readings per monitor in the blast hour.",
+   "v": "ok"
+  },
+  {
+   "d": "Nov 25",
+   "c": "Pre-detonation sampling is detecting no lead in the air.",
+   "f": "3 readings above zero at 8:40–8:50 a.m. (max 0.006 µg/m³). They display as 0.0.",
+   "v": "round"
+  },
+  {
+   "d": "Nov 25",
+   "c": "Zero detection one hour after the event.",
+   "f": "Monitor AS04 read 0.010 µg/m³ at 10:00, the highest of the series. Displays as 0.0.",
+   "v": "round"
+  },
+  {
+   "d": "Nov 26",
+   "c": "Monitors continue to report zero detection.",
+   "f": "21 readings above zero after 9 a.m. Nov 25. All display as 0.0.",
+   "v": "round"
+  },
+  {
+   "d": "Nov 28",
+   "c": "0.0 µg/m³, \"non-detect\", for 30 hours.",
+   "f": "True at one decimal place. \"Non-detect\" can't be checked: no detection limit is published.",
+   "v": "round"
+  },
+  {
+   "d": "Nov 28",
+   "c": "Monitors ran 5-minute then hourly, and shut off 3 p.m. Nov 26.",
+   "f": "10 readings are stamped after shutoff; the data was last edited Nov 27, 7:22 a.m.",
+   "v": "part"
+  },
+  {
+   "d": "Nov 28",
+   "c": "Data is reported in practically real time.",
+   "f": "Creation and edit times are hidden in the public data.",
+   "v": "na"
+  },
+  {
+   "d": "Nov 25",
+   "c": "Pre-event sample table totals 1,216.",
+   "f": "The parts add up: 210 + 650 + 297 + 59.",
+   "v": "ok"
+  },
+  {
+   "d": "Nov 26 – Dec 2",
+   "c": "Running sample totals.",
+   "f": "Arithmetic checks out; pre-blast counts changed after the blast (+48, −7, +2) without explanation.",
+   "v": "ok"
+  },
+  {
+   "d": "Nov 26",
+   "c": "A second drinking-water round was sampled Nov 26.",
+   "f": "No Nov 26 water results are public; 5 rows say pending.",
+   "v": "na"
+  },
+  {
+   "d": "Nov 26",
+   "c": "Every drinking-water intake in the plume model was sampled after.",
+   "f": "No list of intakes is public.",
+   "v": "na"
+  },
+  {
+   "d": "Nov 28",
+   "c": "No lead in 38 post-blast samples at public water supplies, plus 26 recreational.",
+   "f": "64 non-detects in the data. Counts match if the data's clock times are local time; as stored, 35 read as before the blast.",
+   "v": "ok"
+  },
+  {
+   "d": "Nov 28",
+   "c": "35 baseline water sources, all untreated and outside the plume.",
+   "f": "Baseline results are not in the public data.",
+   "v": "na"
+  },
+  {
+   "d": "Nov 28",
+   "c": "Four baseline detections, 1.13–2.12 ppb.",
+   "f": "Not in the public data; no numeric water results are published.",
+   "v": "na"
+  },
+  {
+   "d": "Nov 28",
+   "c": "Air samples went to an accredited (NELAP) lab.",
+   "f": "The lab is not named.",
+   "v": "na"
+  },
+  {
+   "d": "Nov 29",
+   "c": "61 air-filter results at 39 locations, all non-detect.",
+   "f": "39 locations confirmed, all non-detect. The 61 individual results are not public; 4 mapped sites have no result.",
+   "v": "part"
+  },
+  {
+   "d": "Nov 30",
+   "c": "114 soil samples at 57 locations.",
+   "f": "57 locations confirmed; the data has 117 rows (7 duplicates; 4 spots lack an after-sample).",
+   "v": "ok"
+  },
+  {
+   "d": "Nov 30",
+   "c": "All soil within or below background, 8.4–38.2 mg/kg.",
+   "f": "True (max 29.4). That range is the statewide minimum-to-maximum, so it is a loose test.",
+   "v": "ok"
+  },
+  {
+   "d": "Dec 2",
+   "c": "All soil below the 200 mg/kg screening level.",
+   "f": "True. Highest is 29.4.",
+   "v": "ok"
+  },
+  {
+   "d": "Dec 2",
+   "c": "56 samples at 28 locations not detected.",
+   "f": "28 locations are non-detect both before and after.",
+   "v": "ok"
+  },
+  {
+   "d": "Dec 2",
+   "c": "Soil changes are marginal and from normal variability.",
+   "f": "19 of 25 detected pairs rose, more than chance. Before and after went to different lab batches, which best explains it; no pattern with distance.",
+   "v": "part"
+  },
+  {
+   "d": "Dec 2",
+   "c": "There was no deposition of lead in soil.",
+   "f": "Soil tests can't show this either way at forecast levels. Independent University of Iowa wipes (preliminary) found no measurable deposition at its sites.",
+   "v": "no"
+  },
+  {
+   "d": "Dashboard",
+   "c": "Lead emergency air guideline (DOE PAC-1) is 32 µg/m³.",
+   "f": "Matches the DOE table.",
+   "v": "ok"
+  }
+ ],
+ "documents": {
+  "checked": "Dec 3, 2026",
+  "items": [
+   {
+    "n": "Army sampling plan for soil and building wipes (App. D)",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide%20-%20App%20D_Redacted.pdf",
+    "pages": 16,
+    "mb": 4.2,
+    "sha": "85710669ec96ebf11ee56c8f75035db61059a70231f950fcc1749d16b49611c1",
+    "pub": "EPA"
+   },
+   {
+    "n": "Permit application, Appendix C",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide%20-%20Appendix%20C%202_Redacted.pdf",
+    "pages": 650,
+    "mb": 7.6,
+    "sha": "3f70f0a0520ef9c7e688ea63bb522e4a89e5e3788ccac17a631191bef3595200",
+    "pub": "EPA"
+   },
+   {
+    "n": "Army quality plan (UFP-QAPP Rev 2.0)",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide%20-%20QAPP%202_Redacted.pdf",
+    "pages": 213,
+    "mb": 77.8,
+    "sha": "734aedad86c9ae66b636c00155b185fbb4e49f5c0a2cc00b4797138bf9534337",
+    "pub": "EPA"
+   },
+   {
+    "n": "Army emergency permit application",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide_Redacted.pdf",
+    "pages": 961,
+    "mb": 190.8,
+    "sha": "bbe76b46811b6d201fdb4558c18ada0e296120b1993eb924a1aaf3d9f505a3ce",
+    "pub": "EPA"
+   },
+   {
+    "n": "EPA emergency permit for treatment and storage (final)",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20for%20Treatment%20and%20Storage%20-%20FINAL_Redacted.pdf",
+    "pages": 26,
+    "mb": 7.1,
+    "sha": "9c409ac636789c81aac03473481e12c0836e207741b9042ff49818bf69bbbafa",
+    "pub": "EPA"
+   },
+   {
+    "n": "Alternatives analysis, Aug 12, 2026",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Lead%20Azide%20Emergency%20Permit%20Application%2020260812%20Alternatives%20Analysis_Redacted.pdf",
+    "pages": 2,
+    "mb": 0.4,
+    "sha": "f64f741ba239c5dad012e4e957df9f40f121170cbe1621ab39535ae51e86cc26",
+    "pub": "EPA"
+   },
+   {
+    "n": "Alternatives analysis, Sep 4, 2026",
+    "u": "https://response.epa.gov/sites/17211/files/IAAAP%20Lead%20Azide%20Emergency%20Permit%20Application%2020260904%20Alternatives%20Analysis_Redacted.pdf",
+    "pages": 5,
+    "mb": 1.5,
+    "sha": "e363006541459ff3fb81260d62dd669f193440fb12f205f30acc91bd3b081bf7",
+    "pub": "EPA"
+   },
+   {
+    "n": "EPA Region 7 letter to Gov. Reynolds, Nov 20, 2026",
+    "u": "https://response.epa.gov/sites/17211/files/R7%20Letter%20to%20Governor%20Reynolds.pdf",
+    "pages": 5,
+    "mb": 0.3,
+    "sha": "3ad157d1db33b19b292fc0898c412d12bf5470b9c280703f11e5209bdd8165fd",
+    "pub": "EPA"
+   },
+   {
+    "n": "Army open house slides, Oct 2026",
+    "u": "https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_77826.pdf",
+    "pages": 10,
+    "mb": 0.7,
+    "sha": "587a6ce3cacd21bc8dc9086728084b75a99f2570c5397fa358d730adaf86fcb9",
+    "pub": "Army"
+   },
+   {
+    "n": "Army open house Q&A handout, Oct 2026",
+    "u": "https://d34w7g4gy10iej.cloudfront.net/pubs/pdf_77827.pdf",
+    "pages": 3,
+    "mb": 0.2,
+    "sha": "522ec94f2d62c967becc49b8db8920eed529a93b5b5ae6a552299780c78d12de",
+    "pub": "Army"
+   }
+  ],
+  "intro": "Every document on EPA's response site plus the Army's handouts. We link to the originals and store only their fingerprints."
+ },
+ "promises": [
+  {
+   "who": "Army",
+   "p": "Publish an updated plume estimate within six hours of the blast, using the actual weather.",
+   "f": "Done. The Army posted an updated map at 3 p.m. on Nov 25.",
+   "v": "ok",
+   "s": [
+    "S38",
+    "S11"
+   ]
+  },
+  {
+   "who": "Army",
+   "p": "Issue a final map showing where lead dust settled.",
+   "f": "Not public yet. The Army's impact report is expected around Dec 25.",
+   "v": "wait",
+   "s": [
+    "S38"
+   ]
+  },
+  {
+   "who": "Army",
+   "p": "Sample soil before and after for property owners who signed an access agreement.",
+   "f": "No results are public.",
+   "v": "wait",
+   "s": [
+    "S38",
+    "S39"
+   ]
+  },
+  {
+   "who": "Army",
+   "p": "Take 24-hour air samples for lead at up to five community locations, plus dust-fall samples in the forecast area.",
+   "f": "No Army results are public.",
+   "v": "wait",
+   "s": [
+    "S42",
+    "S38"
+   ]
+  },
+  {
+   "who": "EPA",
+   "p": "Expects first dust-wipe results \"in the days following\" the blast, with full review taking longer.",
+   "f": "None public as of Dec 3. EPA says they are still being processed.",
+   "v": "wait",
+   "s": [
+    "S38",
+    "S34"
+   ]
+  },
+  {
+   "who": "EPA",
+   "p": "Dashboard updated Nov 26 to include dust-wipe and tap-water sampling locations.",
+   "f": "In our captures, the dust and tap-water layers each hold a single placeholder row.",
+   "v": "part",
+   "s": [
+    "S41"
+   ]
+  },
+  {
+   "who": "EPA and Army",
+   "p": "Offer public water systems extra lead testing, and filters for customers of any system above the lead action level.",
+   "f": "Not triggered so far: EPA reports no lead found at public supplies after the blast.",
+   "v": "na",
+   "s": [
+    "S38",
+    "S7"
+   ]
+  }
+ ],
+ "knowthis": [
+  {
+   "t": "The Army's application estimated a \"potential release of nearly 7,000 pounds of lead into the area\".",
+   "s": [
+    "S42"
+   ]
+  },
+  {
+   "t": "The October 2026 sampling plan used historical wind data because \"no air dispersion modeling of expected concentration patterns was available for this plan\". The Army published forecast maps the day before the blast.",
+   "s": [
+    "S42",
+    "S11"
+   ]
+  },
+  {
+   "t": "The Army's plan says it \"does not plan actions\" for results that are above the before-blast baseline but below screening levels. Cleanup is tied to exceeding those levels.",
+   "s": [
+    "S39",
+    "S40"
+   ]
+  },
+  {
+   "t": "EPA's review of the Army's action levels was described in the plan as \"a work in progress\".",
+   "s": [
+    "S39"
+   ]
+  },
+  {
+   "t": "Permit documents are partly redacted \"for critical infrastructure security purposes at the request of Department of Army\".",
+   "s": [
+    "S41"
+   ]
+  }
+ ],
+ "legal": {
+  "contact": "https://github.com/JordinDC7/field-archive/issues/new"
+ },
+ "timeline": [
+  {
+   "d": "2009",
+   "t": "The stockpile is moved to the Iowa plant from Lone Star Army Ammunition Plant, still in its original cotton bags, and placed in new drums.",
+   "s": [
+    "S42"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Mar 12, 2026",
+   "t": "EPA Region 7 is notified of 68 drums of potentially unstable lead azide. The plant's temporary closure this month is how Middletown residents first learn of the problem.",
+   "s": [
+    "S38",
+    "S44"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Mar 16",
+   "t": "EPA deploys a coordinator and contractors and begins an air monitoring plan.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Mar 24",
+   "t": "EPA collects five air samples for lead; it says results were not above levels of concern.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Apr 2",
+   "t": "EPA issues the first of three emergency storage permits.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "May 7",
+   "t": "EPA posts its first public notice of the storage permit.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "May 8",
+   "t": "The Secretary of the Army selects in-place controlled detonation.",
+   "s": [
+    "S43"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Jun 30, Sep 29",
+   "t": "Second and third storage permits.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Oct 15",
+   "t": "The Army holds an open house in Middletown for nearly 200 residents and community leaders: 217 days after EPA was notified.",
+   "s": [
+    "S38"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Nov 13",
+   "t": "EPA issues the emergency treatment permit for the detonation.",
+   "s": [
+    "S38",
+    "S9"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 15",
+   "t": "The Army issues its five-day public notice.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 16",
+   "t": "An EPA field team arrives for independent sampling.",
+   "s": [
+    "S38"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 20, Nov 23",
+   "t": "Two scheduled dates pass; the detonation is moved to Nov 25.",
+   "s": [
+    "S38",
+    "S30"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 25, 9:00 a.m.",
+   "t": "Two blasts destroy all 68 drums.",
+   "s": [
+    "S27"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Nov 25, 3:00 p.m.",
+   "t": "The Army posts an updated plume map.",
+   "s": [
+    "S11"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 26, 3:00 p.m.",
+   "t": "EPA shuts off its real-time air monitors.",
+   "s": [
+    "S7"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 28",
+   "t": "EPA releases water results: no lead found in 64 samples after the blast.",
+   "s": [
+    "S7",
+    "S18"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 29",
+   "t": "EPA releases air-filter results: 39 locations, all non-detect.",
+   "s": [
+    "S37"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Nov 30 – Dec 2",
+   "t": "EPA announces, then publishes, soil results for 57 open-ground locations.",
+   "s": [
+    "S8"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Dec 2",
+   "t": "University of Iowa publishes preliminary independent results.",
+   "s": [
+    "S33"
+   ],
+   "k": ""
+  },
+  {
+   "d": "About Dec 25",
+   "t": "The Army's report on where lead settled is expected.",
+   "s": [
+    "S9"
+   ],
+   "k": "next"
+  }
+ ],
+ "stepsNote": "Standard public-health steps for lead dust, not a finding that your home was affected. This site is independent and not health guidance."
+}
