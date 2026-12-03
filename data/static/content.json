@@ -185,11 +185,15 @@
  ],
  "changes": [
   [
-   "Dec 3, 17:50",
+   "Dec 3, 17:35",
+   "Evidence is now timestamped independently (OpenTimestamps). See Archive."
+  ],
+  [
+   "Dec 3, 17:15",
    "Check your area now sums up everything public within 10 miles (soil, water sources, air filters) and skips water sites that have no result yet."
   ],
   [
-   "Dec 3, 17:30",
+   "Dec 3, 17:05",
    "Added the Dec 1 request for inspector general investigations, the Army's statement that an investigation is under way, and the Nov 30 briefing request."
   ],
   [

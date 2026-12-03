@@ -27,3 +27,6 @@ Download any file, compute its SHA-256, and compare with `SHA256SUMS.txt`, the A
 - Captures before Dec 3, 2026 were made by hand with the same tools and are held outside this repository.
 - Agency web pages listed in `tools/pages.json` are fetched on the same schedule. A version (original HTML plus extracted text) is kept only when the readable text changes; cosmetic changes to the page code are ignored. PDFs are fingerprinted and linked, not stored.
 - Timestamps are not yet anchored with an independent timestamping service.
+
+## Independent timestamps
+After each capture run, `tools/timestamp.py` writes an anchor file listing the SHA-256 of every snapshot manifest and saved page, and timestamps the anchor with OpenTimestamps (Bitcoin blockchain). Only the anchor's hash is sent to the public calendar servers; no content leaves the project. The anchor and its `.ots` proof are published under `timestamps/`. To check: download both, then run `ots verify anchor-....txt.ots` or drop them on opentimestamps.org. A proof shows the anchor existed no later than the block time; it does not prove what an agency's server sent.

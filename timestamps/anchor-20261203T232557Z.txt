@@ -1,0 +1,11 @@
+Field Archive evidence anchor, 2026-12-03T23:25:57+00:00. Each line: SHA-256 and path of an evidence file.
+
+1cf52ecf57f5709e54f53daa51b119b4405c28499536779bfc8b709aa0549716  pages/cottage-grove-profile/20261203T163610Z.html
+012e94be56b3639d204904113d6ea284d37f18035928ec54aa8ad2aaef3bb8c9  pages/cottage-grove-profile/20261203T163610Z.txt
+78be72c41d61cfda93618baff2996ef6404d92176962ed55cc031019f8453d7d  pages/epa-response-documents/20261203T163504Z.html
+5ae1f8b1463d5cf11dc8c2d4885c6e36f484656520bff7c9dfb07eb8e1cf36cb  pages/epa-response-documents/20261203T163504Z.txt
+fcfb752e647e827d78baf225e88e4ae86950c5e5485db4ccbf8bcc17da22c730  pages/epa-response-profile/20261203T163504Z.html
+c68ff1bceac0e4026e51383103d39d8c837d74c6315333eb3860725b66439035  pages/epa-response-profile/20261203T163504Z.txt
+4b72e5fe096b16bf708ccd9734a5341f54404eb3a4cbba6e2bfe8a329ce0115b  pages/ottawa-river-profile/20261203T163609Z.html
+8aa7f2d2fedf7aff6ece558c3d3b09722f5a20da4eff4317a855642d089bbc0f  pages/ottawa-river-profile/20261203T163609Z.txt
+c8fc4a78c1a05dac20d9a31ff40a9b36ba29d44cd88de3a17dd47646ec96e684  snapshots/20261203T105040Z/SHA256SUMS.txt

@@ -1,0 +1,12 @@
+{
+ "anchors": [
+  {
+   "file": "anchor-20261203T232557Z.txt",
+   "utc": "2026-12-03T23:25:57+00:00",
+   "sha": "d2fccaa2120b167850afedf3cbbdd53855a4bbc31d681a8a79b9ad16b7257483",
+   "files": 9,
+   "proof": true,
+   "complete": false
+  }
+ ]
+}
