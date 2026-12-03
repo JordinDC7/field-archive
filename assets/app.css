@@ -141,3 +141,5 @@ ol.steps{padding-left:20px}
 .score i.yes{background:var(--ok);border-color:var(--ok)}
 .score i.part{border-color:var(--part);background:linear-gradient(90deg,var(--part) 50%,transparent 50%)}
 .row .row-h b{flex:1 1 60%}
+.add,.del{display:block;padding:2px 6px;margin:2px 0;border-left:3px solid var(--ok);background:var(--wash)}
+.del{border-left-color:var(--open);text-decoration:line-through;text-decoration-color:var(--mute)}

@@ -25,5 +25,5 @@ Download any file, compute its SHA-256, and compare with `SHA256SUMS.txt`, the A
 
 ## Known limits
 - Captures before Dec 3, 2026 were made by hand with the same tools and are held outside this repository.
-- Web pages and PDFs are fingerprinted and linked, not yet stored.
+- Agency web pages listed in `tools/pages.json` are fetched on the same schedule. A version (original HTML plus extracted text) is kept only when the readable text changes; cosmetic changes to the page code are ignored. PDFs are fingerprinted and linked, not stored.
 - Timestamps are not yet anchored with an independent timestamping service.
