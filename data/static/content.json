@@ -149,6 +149,11 @@
  "posts": [
   {
    "d": "Dec 3, 2026",
+   "t": "What the permit requires next",
+   "b": "We read the full permit. It sets deadlines the public can track: wipe and soil tests in the highest-forecast area starting within 24 hours of the blast, a report on where lead dust went by about Dec 25, and a final report with lab data by Feb 11, 2027. None of these are public yet. They are now on the Fact check page."
+  },
+  {
+   "d": "Dec 3, 2026",
    "t": "Oversight: who is looking into this",
    "b": "On Dec 1 the Army told KCCI that the events leading up to the blast are under investigation. Six members of Congress asked three inspectors general for a full review within 180 days. No inspector general has opened one yet. We added this to the timeline and open questions."
   },
@@ -184,6 +189,10 @@
   }
  ],
  "changes": [
+  [
+   "Dec 3, 17:50",
+   "Read the full text of EPA's permit. Added three permit deadlines, the weather limits and the airport wind record for blast day."
+  ],
   [
    "Dec 3, 17:35",
    "Evidence is now timestamped independently (OpenTimestamps). See Archive."
@@ -563,6 +572,24 @@
    "AP via KCCI, Dec 1, 2026: lawmakers ask for an investigation",
    "https://www.kcci.com/article/army-detonation-iowa-lead-azide-investigation-outrageous-failure/74575681",
    ""
+  ],
+  [
+   "S49",
+   "EPA emergency permit (final), conditions IV.G, IV.O.3, IV.Q.2, IV.U.2 and V.G (pages 10 to 17 of 25)",
+   "https://www.epa.gov/system/files/documents/2026-11/iaaap-emergency-permit-for-treatment-and-storage-final_redacted.pdf",
+   ""
+  ],
+  [
+   "S50",
+   "Iowa Environmental Mesonet (Iowa State University): hourly airport weather observations, Burlington (BRL), Nov 25, 2026. Our saved copy: data/static/weather_brl_2026-11-25.csv",
+   "https://mesonet.agron.iastate.edu/request/download.phtml?network=IA_ASOS",
+   ""
+  ],
+  [
+   "S51",
+   "Deputy Assistant Secretary of the Army, letter to EPA on alternatives, Aug 12, 2026",
+   "https://response.epa.gov/sites/17211/files/IAAAP%20Lead%20Azide%20Emergency%20Permit%20Application%2020260812%20Alternatives%20Analysis_Redacted.pdf",
+   ""
   ]
  ],
  "faq": [
@@ -873,7 +900,8 @@
     "pages": 16,
     "mb": 4.2,
     "sha": "85710669ec96ebf11ee56c8f75035db61059a70231f950fcc1749d16b49611c1",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "How the Army planned to test soil and wipe building exteriors, and the limits it set."
    },
    {
     "n": "Permit application, Appendix C",
@@ -881,7 +909,8 @@
     "pages": 650,
     "mb": 7.6,
     "sha": "3f70f0a0520ef9c7e688ea63bb522e4a89e5e3788ccac17a631191bef3595200",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "Lab accreditation certificates. Most of its 650 pages are blank or scanned forms."
    },
    {
     "n": "Army quality plan (UFP-QAPP Rev 2.0)",
@@ -889,7 +918,8 @@
     "pages": 213,
     "mb": 77.8,
     "sha": "734aedad86c9ae66b636c00155b185fbb4e49f5c0a2cc00b4797138bf9534337",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "The quality rules for the Army's sampling: methods, detection limits and action levels."
    },
    {
     "n": "Army emergency permit application",
@@ -897,7 +927,8 @@
     "pages": 961,
     "mb": 190.8,
     "sha": "bbe76b46811b6d201fdb4558c18ada0e296120b1993eb924a1aaf3d9f505a3ce",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "The Army's full plan: how the blast would be done, air, soil and water sampling, cleanup levels. Most pages are safety data sheets and standard procedures."
    },
    {
     "n": "EPA emergency permit for treatment and storage (final)",
@@ -905,7 +936,8 @@
     "pages": 26,
     "mb": 7.1,
     "sha": "9c409ac636789c81aac03473481e12c0836e207741b9042ff49818bf69bbbafa",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "EPA's conditions: forecasts, public notice, weather limits, sampling and report deadlines."
    },
    {
     "n": "Alternatives analysis, Aug 12, 2026",
@@ -913,7 +945,8 @@
     "pages": 2,
     "mb": 0.4,
     "sha": "f64f741ba239c5dad012e4e957df9f40f121170cbe1621ab39535ae51e86cc26",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "Army letter explaining why it ruled out treating the material in place."
    },
    {
     "n": "Alternatives analysis, Sep 4, 2026",
@@ -921,7 +954,8 @@
     "pages": 5,
     "mb": 1.5,
     "sha": "e363006541459ff3fb81260d62dd669f193440fb12f205f30acc91bd3b081bf7",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "Longer Army letter on the options it considered before choosing detonation."
    },
    {
     "n": "EPA Region 7 letter to Gov. Reynolds, Nov 20, 2026",
@@ -929,7 +963,8 @@
     "pages": 5,
     "mb": 0.3,
     "sha": "3ad157d1db33b19b292fc0898c412d12bf5470b9c280703f11e5209bdd8165fd",
-    "pub": "EPA"
+    "pub": "EPA",
+    "w": "What EPA told the governor it and the Army would do before and after the blast."
    },
    {
     "n": "Army open house slides, Oct 2026",
@@ -937,7 +972,8 @@
     "pages": 10,
     "mb": 0.7,
     "sha": "587a6ce3cacd21bc8dc9086728084b75a99f2570c5397fa358d730adaf86fcb9",
-    "pub": "Army"
+    "pub": "Army",
+    "w": "The Army's presentation to residents."
    },
    {
     "n": "Army open house Q&A handout, Oct 2026",
@@ -945,7 +981,8 @@
     "pages": 3,
     "mb": 0.2,
     "sha": "522ec94f2d62c967becc49b8db8920eed529a93b5b5ae6a552299780c78d12de",
-    "pub": "Army"
+    "pub": "Army",
+    "w": "The Army's written answers to common questions."
    }
   ],
   "intro": "Every document on EPA's response site plus the Army's handouts. We link to the originals and store only their fingerprints."
@@ -963,11 +1000,40 @@
   },
   {
    "who": "Army",
-   "p": "Issue a final map showing where lead dust settled.",
-   "f": "Not public yet. The Army's impact report is expected around Dec 25.",
+   "p": "Send EPA a final report on where lead dust went, within 30 days of the blast, built from weather measured at the time.",
+   "f": "Due about Dec 25. Not public yet.",
    "v": "wait",
    "s": [
+    "S49",
     "S38"
+   ]
+  },
+  {
+   "who": "Army (permit condition)",
+   "p": "Within 24 hours of the blast, start soil sampling and wipe tests of high-touch surfaces at parks, public buildings and private properties (with permission) inside the area its after-blast map put above 100 micrograms per square foot. Send EPA the lab report and a cleanup plan within five days of checked results.",
+   "f": "No results, lab report or cleanup plan are public.",
+   "v": "wait",
+   "s": [
+    "S49"
+   ]
+  },
+  {
+   "who": "Army (permit condition)",
+   "p": "Send EPA a modeling report within 24 hours of each published dust forecast, showing the settings used.",
+   "f": "The maps are public. The modeling reports are not.",
+   "v": "wait",
+   "s": [
+    "S49",
+    "S11"
+   ]
+  },
+  {
+   "who": "Army (permit condition)",
+   "p": "Send EPA a final report by Feb 11, 2027, with inspection, monitoring and sampling reports and the checked lab data.",
+   "f": "Not due yet. The permit does not say it will be made public.",
+   "v": "wait",
+   "s": [
+    "S49"
    ]
   },
   {
@@ -1091,6 +1157,25 @@
    "t": "The same table sets check levels for stream and pond mud (sediment): 35.8 and 128 milligrams per kilogram. For groundwater it uses 15 micrograms per liter. No sediment or groundwater results are public yet.",
    "s": [
     "S46"
+   ]
+  },
+  {
+   "t": "The permit let the Army go ahead only if certain weather was not forecast at blast time and for three hours after. One limit was surface wind above 15 miles per hour. Burlington airport, about 8 miles away, recorded 9 mph just before the blast, then about 15, 13 (gusting to 23) and 17 mph at the next three hourly readings. The limit applies to the forecast, not to what happened. The Army's forecast and the weather measured at the plant are not public.",
+   "s": [
+    "S49",
+    "S50"
+   ]
+  },
+  {
+   "t": "The permit says the forecast maps used a cautious setting chosen by EPA, and that EPA and Army experts agreed the modeling \"is not necessarily representative of actual conditions\".",
+   "s": [
+    "S49"
+   ]
+  },
+  {
+   "t": "In August 2026 the Army told EPA it was \"evaluating the use of suppression foam or water\" to shrink the area affected by the blast. The public record does not say whether either was used.",
+   "s": [
+    "S51"
    ]
   }
  ],
@@ -1281,9 +1366,17 @@
   },
   {
    "d": "About Dec 25",
-   "t": "The Army's report on where lead settled is expected.",
+   "t": "The Army's report to EPA on where lead dust went is due (30 days after the blast).",
    "s": [
-    "S9"
+    "S49"
+   ],
+   "k": "next"
+  },
+  {
+   "d": "Feb 11, 2027",
+   "t": "The emergency permit expires. The Army's final report to EPA, with checked lab data, is due.",
+   "s": [
+    "S49"
    ],
    "k": "next"
   }
