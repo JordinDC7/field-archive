@@ -173,6 +173,10 @@
  ],
  "changes": [
   [
+   "Dec 3, 23:10",
+   "Machine-read the 830 scanned pages of the Army's application. Most are safety data sheets, inspection forms and standard procedures. Added the cleanup levels from Attachment 11-A under Fact check."
+  ],
+  [
    "Dec 3, 22:45",
    "Read the air section of the Army's application (Section 6.9): planned sample counts, particle size and where off-site sampling was aimed. Added under Fact check."
   ],
@@ -516,6 +520,12 @@
    "S45",
    "Army sampling plan for soil and building wipes (Appendix D), Table 15.2-11 and Section 5.2",
    "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide%20-%20App%20D_Redacted.pdf",
+   ""
+  ],
+  [
+   "S46",
+   "U.S. Army, Emergency permit application (Rev 3.0, Oct 2026), Attachment 11-A: Lead Azide Project Action Level Table (PDF pages 719-720)",
+   "https://response.epa.gov/sites/17211/files/IAAAP%20Emergency%20Permit%20Application%20for%20Treatment%20of%20Lead%20Azide_Redacted.pdf",
    ""
   ]
  ],
@@ -975,7 +985,7 @@
    ]
   },
   {
-   "t": "The October 2026 sampling plan used historical wind data because \"no air dispersion modeling of expected concentration patterns was available for this plan\". The Army published forecast maps the day before the blast.",
+   "t": "The October 2026 sampling plan used historical wind data because \"no air dispersion modeling of expected concentration patterns was available for this plan\". The Army published forecast maps the day before the blast. Section 13 of the same application says \"Conservative plume models predict potential for off-site dispersion\". We did not find those model results in the public copy.",
    "s": [
     "S42",
     "S11"
@@ -1023,6 +1033,21 @@
    "t": "The plan calls Middletown \"the only populated area\" within two kilometers and says off-site air sampling would focus there \"regardless of wind directions during treatment\".",
    "s": [
     "S42"
+   ]
+  },
+  {
+   "t": "The Army's action level table says EPA \"has agreed to a clean-up level of 200\" milligrams per kilogram of lead in soil for homes off the plant and farm ground on the plant, and 800 for other plant land. The highest public soil result so far is 29.4.",
+   "s": [
+    "S46",
+    "S3",
+    "S8",
+    "S12"
+   ]
+  },
+  {
+   "t": "The same table sets check levels for stream and pond mud (sediment): 35.8 and 128 milligrams per kilogram. For groundwater it uses 15 micrograms per liter. No sediment or groundwater results are public yet.",
+   "s": [
+    "S46"
    ]
   }
  ],
