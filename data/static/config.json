@@ -3,6 +3,12 @@
  "pageTitle": "Field Archive: Iowa Lead Detonation",
  "title": "Iowa Army Ammunition Plant lead detonation",
  "shareTitle": "Field Archive: independent record of the Iowa lead detonation data",
+ "preview": {
+  "title": "Iowa Army Ammunition Plant lead detonation: the public test results",
+  "description": "An independent record of what EPA and the Army have published since the Nov 25, 2026 detonation in Middletown, Iowa, and what is still missing. Look up the public results nearest your ZIP code. Free, with sources. Not affiliated with any agency.",
+  "image": "og-iowa.png",
+  "imageAlt": "Field Archive. Iowa Army Ammunition Plant lead detonation, Nov 25, 2026. What EPA and the Army have published, and what is still missing. Independent public record."
+ },
  "repo": "JordinDC7/field-archive",
  "map": {
   "center": [

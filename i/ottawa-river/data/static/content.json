@@ -13,7 +13,10 @@
  },
  "headline": {
   "plain": "EPA says the oil came from the Toledo Area Regional Transit Authority and that about 6,000 gallons of oil and water mix has been collected. No test results are public.",
-  "expert": "EPA attributes the release to the Toledo Area Regional Transit Authority (Dec 2). About 6,000 gallons of oil/water mix recovered; five boom locations. No sampling data published."
+  "expert": "EPA attributes the release to the Toledo Area Regional Transit Authority (Dec 2). About 6,000 gallons of oil/water mix recovered; five boom locations. No sampling data published.",
+  "s": [
+   "S1"
+  ]
  },
  "answers": [
   {
@@ -70,21 +73,30 @@
    "status": "no",
    "label": "Not public",
    "shows": "EPA reports the volume of oil and water mix collected, not the amount of oil released.",
-   "settle": "A spill estimate from EPA or the transit authority."
+   "settle": "A spill estimate from EPA or the transit authority.",
+   "s": [
+    "S1"
+   ]
   },
   {
    "q": "Were water or sediment samples taken?",
    "status": "no",
    "label": "Not public",
    "shows": "EPA's page does not mention sampling.",
-   "settle": "Sampling results, or a statement that none were taken."
+   "settle": "Sampling results, or a statement that none were taken.",
+   "s": [
+    "S1"
+   ]
   },
   {
    "q": "Has the spill been stopped?",
    "status": "part",
    "label": "Partly known",
    "shows": "EPA said on Dec 2 it was working with the transit authority to stop it.",
-   "settle": "An EPA update confirming the release has ended."
+   "settle": "An EPA update confirming the release has ended.",
+   "s": [
+    "S1"
+   ]
   }
  ],
  "faq": [
@@ -166,7 +178,10 @@
   {
    "d": "Dec 3, 2026",
    "t": "Record opened",
-   "b": "We began saving EPA's response page for this spill today. This record will show each change EPA makes to it. There is no sampling data to check yet."
+   "b": "We began saving EPA's response page for this spill today. This record will show each change EPA makes to it. There is no sampling data to check yet.",
+   "s": [
+    "S1"
+   ]
   }
  ],
  "changes": [

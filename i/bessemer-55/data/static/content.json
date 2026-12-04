@@ -13,7 +13,12 @@
  },
  "headline": {
   "plain": "EPA says it found flammable, toxic and corrosive wastes, crumbling asbestos and PCBs inside the warehouse, and expects to finish removing them by early 2027. It says it will monitor air at the fence line. No monitoring results are public.",
-  "expert": "Time-critical removal action. Container, surface and debris samples confirmed flammable, toxic and corrosive wastes, friable asbestos and PCBs. Perimeter particulate monitoring and asbestos air sampling planned; no data published. Completion expected early 2027."
+  "expert": "Time-critical removal action. Container, surface and debris samples confirmed flammable, toxic and corrosive wastes, friable asbestos and PCBs. Perimeter particulate monitoring and asbestos air sampling planned; no data published. Completion expected early 2027.",
+  "s": [
+   "S1",
+   "S2",
+   "S3"
+  ]
  },
  "answers": [
   {
@@ -73,35 +78,55 @@
    "status": "no",
    "label": "Not public",
    "shows": "EPA says it will monitor dust and sample for asbestos at the perimeter. No readings are posted.",
-   "settle": "The monitoring data, or regular summaries with the levels that would trigger action."
+   "settle": "The monitoring data, or regular summaries with the levels that would trigger action.",
+   "s": [
+    "S1",
+    "S2",
+    "S3"
+   ]
   },
   {
    "q": "How much waste is there, and how much has been removed?",
    "status": "part",
    "label": "Partly known",
    "shows": "EPA's slides describe Ohio EPA's referral as \"thousands of containers of unknown chemicals\". No count of what has been removed is posted.",
-   "settle": "An inventory and running totals from EPA."
+   "settle": "An inventory and running totals from EPA.",
+   "s": [
+    "S3"
+   ]
   },
   {
    "q": "Was anything found outside the building?",
    "status": "no",
    "label": "Not public",
    "shows": "EPA describes samples taken inside the building. Its public pages do not mention soil or outdoor sampling.",
-   "settle": "A statement from EPA on whether outdoor samples were taken, and the results."
+   "settle": "A statement from EPA on whether outdoor samples were taken, and the results.",
+   "s": [
+    "S1"
+   ]
   },
   {
    "q": "When were the community interviews held?",
    "status": "part",
    "label": "Partly known",
    "shows": "EPA's fact sheet and slides give Oct 21 and 22. EPA's response page says Oct 22 and 23.",
-   "settle": "A corrected date on one of the EPA documents."
+   "settle": "A corrected date on one of the EPA documents.",
+   "s": [
+    "S1",
+    "S2",
+    "S3"
+   ]
   },
   {
    "q": "Where is the Community Involvement Plan?",
    "status": "no",
    "label": "Not public",
    "shows": "EPA says it will write one using the interviews. It is not on the document list yet.",
-   "settle": "The plan being posted."
+   "settle": "The plan being posted.",
+   "s": [
+    "S1",
+    "S2"
+   ]
   }
  ],
  "faq": [
@@ -217,7 +242,10 @@
   {
    "d": "Dec 3, 2026",
    "t": "Record opened",
-   "b": "We began saving EPA's response page and document list for this cleanup today. EPA says it will monitor air at the fence line; this record will track whether those results are published."
+   "b": "We began saving EPA's response page and document list for this cleanup today. EPA says it will monitor air at the fence line; this record will track whether those results are published.",
+   "s": [
+    "S1"
+   ]
   }
  ],
  "changes": [],
