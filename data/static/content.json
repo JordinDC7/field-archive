@@ -29,7 +29,7 @@
   },
   {
    "q": "Water",
-   "plain": "Treated drinking water: no lead found in all 13 samples at public water plants after the blast. Untreated source water: EPA's lab reported low levels of lead (1.02 to 2.54 micrograms per liter) in 5 samples taken Nov 26 and 27 at the Keokuk, Nauvoo and Warsaw public water systems. Lead was also reported at two sites before the blast. EPA has not commented on these results. Tap water and private wells are not in the data.",
+   "plain": "Treated drinking water: no lead found in all 13 samples at public water plants after the blast. Untreated source water: EPA's lab reported low levels of lead (1.02 to 2.54 micrograms per liter) in 5 samples taken Nov 26 and 27 at the Keokuk, Nauvoo and Warsaw public water systems. Lead was also reported at two sites before the blast. As of 10:30 p.m. on Dec 3 we had found no EPA statement about them. Tap water and private wells are not in the data.",
    "expert": "145 water results (39 pre, 106 post; 132 raw, 13 finished; 50 locations). Reporting limit 1 µg/L. Post: 5 unqualified raw detections (Warsaw 1.02, 1.1; Keokuk 2.54; Nauvoo 1.1, 1.81), 1 UJ, rest U; all finished U. Pre: 2 unqualified (site 206 1.62; Ottumwa 7.54), 2 UB (1.62, 2.12). The table's pre-detonation detections do not match the four in EPA's Nov 28 release (1.13–2.12 ppb).",
    "s": [
     "S52",
@@ -156,7 +156,7 @@
   {
    "d": "Dec 3, 2026",
    "t": "EPA publishes water results with numbers",
-   "b": "Late on Dec 3 EPA published 145 water lab results, the first with actual values. Treated drinking water showed no lead in all 13 samples. In untreated source water, lead was reported in 5 samples after the blast at the Keokuk, Nauvoo and Warsaw public water systems (1.02 to 2.54 micrograms per liter), and in 2 samples before the blast. EPA has not commented. We do not know the cause and give no safety verdict. Every result is on the map and in the downloads."
+   "b": "Late on Dec 3 EPA published 145 water lab results, the first with actual values. Treated drinking water showed no lead in all 13 samples. In untreated source water, lead was reported in 5 samples after the blast at the Keokuk, Nauvoo and Warsaw public water systems (1.02 to 2.54 micrograms per liter), and in 2 samples before the blast. As of 10:30 p.m. on Dec 3 we had found no EPA statement about them. We do not know the cause and give no safety verdict. Every result is on the map and in the downloads."
   },
   {
    "d": "Dec 3, 2026",
