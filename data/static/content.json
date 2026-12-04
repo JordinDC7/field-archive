@@ -13,13 +13,19 @@
   ]
  },
  "headline": {
-  "plain": "No meaningful lead rise in air or park soil. New EPA water data shows no lead in treated drinking water, and low levels of lead in untreated source water at three public water systems after the blast. EPA's results for homes are not out yet.",
-  "expert": "Published air and open-ground soil data show no meaningful lead increase. EPA's water table (Dec 3): all 13 finished-water results non-detect at 1 µg/L; 5 post-detonation raw-water detections of 1.02–2.54 µg/L at Keokuk, Nauvoo and Warsaw; 2 pre-detonation detections up to 7.54 µg/L. Preliminary independent deposition data are far below the Army's forecast contours. EPA dust, wipe, tap and near-structure results are unpublished."
+  "plain": "Lead was reported in untreated water at three water systems, and none in treated water. Air and park-soil readings are below EPA's comparison levels. Results for homes are not out yet.",
+  "expert": "Published air: max 0.010228 µg/m³; nonzero rate 3/82 before vs 16/239 after (one-sided Fisher p = 0.24, our analysis). Open-ground soil: max 29.4 mg/kg vs 200 mg/kg screening level. EPA's water table (Dec 3): all 13 finished-water results non-detect at 1 µg/L; 5 post-detonation raw-water detections of 1.02–2.54 µg/L at Keokuk, Nauvoo and Warsaw; 2 pre-detonation detections up to 7.54 µg/L. Preliminary independent deposition data are far below the Army's forecast contours. EPA dust, wipe, tap and near-structure results are unpublished.",
+  "s": [
+   "S1",
+   "S3",
+   "S52",
+   "S33"
+  ]
  },
  "answers": [
   {
    "q": "Air",
-   "plain": "Very low. The monitors' small readings were no more common after the blast than before.",
+   "plain": "The highest reading was 0.010 micrograms per cubic meter. Readings above zero were somewhat more frequent after the blast (16 of 239) than before (3 of 82). By our analysis, a gap that size could be chance. No detection limit is published for these monitors.",
    "expert": "24 of 415 Xact readings nonzero, max 0.010228 µg/m³ (AS04, 10:00). Nonzero rate 3/82 before vs 16/239 09:00–14:00, one-sided Fisher p = 0.24. EPA's '0.0' reflects one-decimal display; no detection limit published.",
    "s": [
     "S1",
@@ -29,7 +35,7 @@
   },
   {
    "q": "Water",
-   "plain": "Treated drinking water: no lead found in all 13 samples at public water plants after the blast. Untreated source water: EPA's lab reported low levels of lead (1.02 to 2.54 micrograms per liter) in 5 samples taken Nov 26 and 27 at the Keokuk, Nauvoo and Warsaw public water systems. Lead was also reported at two sites before the blast. As of 10:30 p.m. on Dec 3 we had found no EPA statement about them. Tap water and private wells are not in the data.",
+   "plain": "Treated drinking water: no lead found in all 13 samples after the blast. Those came from three plants: Keokuk (7), Warsaw (4) and Kirksville, Mo. (2). EPA's table has no treated-water results for the other 10 public water systems it sampled, including Nauvoo. Untreated source water: EPA's lab reported lead (1.02 to 2.54 micrograms per liter) in 5 samples taken Nov 26 and 27 at the Keokuk, Nauvoo and Warsaw public water systems. At Keokuk and Warsaw, treated water sampled on the same days showed no lead. Lead was also reported at two sites before the blast. As of 10:30 p.m. on Dec 3 we had found no EPA statement about them. Tap water and private wells are not in the data.",
    "expert": "145 water results (39 pre, 106 post; 132 raw, 13 finished; 50 locations). Reporting limit 1 µg/L. Post: 5 unqualified raw detections (Warsaw 1.02, 1.1; Keokuk 2.54; Nauvoo 1.1, 1.81), 1 UJ, rest U; all finished U. Pre: 2 unqualified (site 206 1.62; Ottumwa 7.54), 2 UB (1.62, 2.12). The table's pre-detonation detections do not match the four in EPA's Nov 28 release (1.13–2.12 ppb).",
    "s": [
     "S52",
@@ -39,8 +45,8 @@
   },
   {
    "q": "Soil in parks and along roads",
-   "plain": "All within normal Iowa levels and far below the level EPA uses to flag soil for a closer look.",
-   "expert": "117 result rows at 57 locations (EPA says 114; 7 are duplicates, 4 locations have no after-sample). Detected 6.09–29.4 mg/kg vs 200 mg/kg screening level. 19 of 25 pairs with a detection rose (two-sided sign test p = 0.015), but before and after went to separate lab batches, same-spot duplicates differ by up to 1.5 mg/kg, and the change shows no distance gradient (Spearman ρ = −0.17, p = 0.41).",
+   "plain": "All within the range of EPA's Iowa background survey (8.4 to 38.2 mg/kg) and below the 200 mg/kg level EPA uses to flag soil for a closer look.",
+   "expert": "117 result rows at 57 locations (EPA says 114; 7 are duplicates, 4 locations have no after-sample). Detected 6.09–29.4 mg/kg vs 200 mg/kg screening level. 19 of 25 pairs with a detection rose (two-sided sign test p = 0.015), but before and after went to separate lab batches, the three duplicate pairs with detections differ by 0.37–1.49 mg/kg, and the change shows no distance gradient (Spearman ρ = −0.17, p ≈ 0.40).",
    "s": [
     "S3",
     "S8",
@@ -93,63 +99,95 @@
    "status": "part",
    "label": "Partly answered",
    "shows": "EPA's dust and wipe results are not public. University of Iowa wipes and dust collectors along the forecast path found no measurable lead (preliminary).",
-   "settle": "EPA's dust and wipe results for homes inside the forecast zones, with the smallest amount each test could measure."
+   "settle": "EPA's dust and wipe results for homes inside the forecast zones, with the smallest amount each test could measure.",
+   "s": [
+    "S33",
+    "S41"
+   ]
   },
   {
    "q": "Was there lead in the air after the blast?",
    "status": "part",
    "label": "Mostly answered",
-   "shows": "Readings were very low and did not rise in a meaningful way after the blast. EPA's \"zero\" came from rounding.",
-   "settle": "The monitors' full readings, the smallest amount they could measure, and the one missing air-filter result (site AS-04)."
+   "shows": "The highest reading was 0.010 micrograms per cubic meter. Readings above zero were somewhat more frequent after the blast than before; by our analysis, the gap could be chance. EPA's \"zero\" came from rounding.",
+   "settle": "The monitors' full readings, the smallest amount they could measure, and the four missing air-filter results (sites AS-04, AS-14, AS-30 and AS-43).",
+   "s": [
+    "S1",
+    "S7"
+   ]
   },
   {
    "q": "Is my drinking water affected?",
    "status": "part",
    "label": "Partly answered",
-   "shows": "Treated water at public water plants: no lead found in 13 samples after the blast. Untreated source water at the Keokuk, Nauvoo and Warsaw public water systems: low levels of lead reported on Nov 26 and 27. Tap water results are not released; private wells are not in the public data.",
-   "settle": "Tap-water results, EPA's explanation of the source-water readings, and results from before the blast at Keokuk."
+   "shows": "Treated water: no lead found in 13 samples after the blast, at the three plants where treated water was tested (Keokuk, Warsaw and Kirksville, Mo.). Untreated source water at the Keokuk, Nauvoo and Warsaw public water systems: lead reported on Nov 26 and 27 (1.02 to 2.54 micrograms per liter). Tap water results are not released; private wells are not in the public data.",
+   "settle": "Tap-water results, treated-water results for Nauvoo and the other plants, EPA's explanation of the source-water readings, and results from before the blast at Keokuk.",
+   "s": [
+    "S52"
+   ]
   },
   {
    "q": "Is the soil in parks and along roads affected?",
    "status": "yes",
    "label": "Answered for tested spots",
-   "shows": "All results are within normal Iowa levels and far below the 200 mg/kg level EPA uses to flag soil. A small rise after the blast matches a change in lab batches, not fallout.",
-   "settle": "The lab's quality-control records for both batches."
+   "shows": "All results are within the range of EPA's Iowa background survey and below the 200 mg/kg level EPA uses to flag soil. Our analysis: most paired results were slightly higher after the blast. Before and after samples went to separate lab batches, and the change shows no pattern with distance.",
+   "settle": "The lab's quality-control records for both batches.",
+   "s": [
+    "S3",
+    "S12"
+   ]
   },
   {
    "q": "How much lead was actually released?",
    "status": "no",
    "label": "Open",
    "shows": "The Army's permit application says the material was 71% lead, \"resulting in the potential release of nearly 7,000 pounds of lead into the area\". How much actually left the site has not been published. University of Iowa researchers presume most stayed on plant grounds.",
-   "settle": "The Army's impact report (expected about Dec 25), its on-site soil results, and its community air-filter results."
+   "settle": "The Army's impact report (expected about Dec 25), its on-site soil results, and its community air-filter results.",
+   "s": [
+    "S42"
+   ]
   },
   {
    "q": "Were other chemicals tested?",
    "status": "no",
    "label": "Open",
    "shows": "The Army's quality plan lists metals, explosives residues, VOCs and SVOCs. Only lead results are public.",
-   "settle": "Full results from the Army data packages."
+   "settle": "Full results from the Army data packages.",
+   "s": [
+    "S40"
+   ]
   },
   {
    "q": "Can I trust results labelled \"non-detect\"?",
    "status": "part",
    "label": "Partly answered",
    "shows": "\"Non-detect\" means below what the test could measure. For water that is 1 microgram per liter. For soil it is 4.9–7.9 mg/kg. EPA has not published it for air.",
-   "settle": "The smallest measurable amounts and the lab's quality records (requested under FOIA)."
+   "settle": "The smallest measurable amounts and the lab's quality records (requested under FOIA).",
+   "s": [
+    "S52",
+    "S3"
+   ]
   },
   {
    "q": "Who is investigating how this happened?",
    "status": "part",
    "label": "Partly answered",
-   "shows": "The Army told KCCI on Dec 1 that the events leading up to the blast are under investigation and that it is making changes. It has not said who is investigating, what is covered, or whether the findings will be public. EPA's inspector general said it had received the lawmakers' request and had not opened a review. The Defense Department's inspector general said it was reviewing the request.",
-   "settle": "A named investigating office, its scope, and a public report. EPA's inspector general said it would announce any review it opens."
+   "shows": "The Army told KCCI on Dec 1 that the events leading up to the blast are under investigation and that it is making changes. We have found no public statement of who is investigating, what is covered, or whether the findings will be public. EPA's inspector general said it had received the lawmakers' request and had not opened a review. The Defense Department's inspector general said it was reviewing the request.",
+   "settle": "A named investigating office, its scope, and a public report. EPA's inspector general said it would announce any review it opens.",
+   "s": [
+    "S47",
+    "S48"
+   ]
   },
   {
-   "q": "Why did lead show up in untreated water at three public water systems after the blast?",
+   "q": "What explains the lead reported in untreated water at three public water systems?",
    "status": "no",
    "label": "Not answered",
-   "shows": "EPA's table reports lead in untreated water at Warsaw (1.02 and 1.1), Keokuk (2.54) and Nauvoo (1.1 and 1.81 micrograms per liter) on Nov 26 and 27. On Nov 25 all three were below 1. Before the blast, Warsaw read 2.12 with a lab-blank flag, Nauvoo was below 1, and Keokuk has no before-blast result. The data alone cannot say whether the blast, normal variation in the source water, or the lab explains these readings.",
-   "settle": "A statement from EPA, the lab's quality-control report, and more samples from the same places."
+   "shows": "EPA's table reports lead in untreated water at Warsaw (1.02 and 1.1), Keokuk (2.54) and Nauvoo (1.1 and 1.81 micrograms per liter) on Nov 26 and 27. On Nov 25, untreated water at Warsaw and Nauvoo was below 1; the table has no untreated result for Keokuk that day. On Nov 27 Keokuk's untreated water was below 1. Before the blast, Warsaw read 2.12 with a lab-blank flag, Nauvoo was below 1, and Keokuk has no result. The table also reports lead in untreated water at two other sites before the blast (1.62 and 7.54). Treated water at Keokuk and Warsaw showed no lead on the same days. The data alone cannot say whether the blast, normal variation in the source water, or the lab explains these readings.",
+   "settle": "A statement from EPA, the lab's quality-control report, and more samples from the same places.",
+   "s": [
+    "S52"
+   ]
   }
  ],
  "posts": [
@@ -161,7 +199,7 @@
   {
    "d": "Dec 3, 2026",
    "t": "EPA's viewer changed; no new results yet",
-   "b": "At about 4:47 p.m. Central on Dec 3, EPA's main data viewer was edited to embed two new pages. Both are still private, so we cannot say what they hold. We now check them on every capture and will post when they open. The public lab results are unchanged: 64 water, 61 air filters, 117 soil."
+   "b": "At about 4:47 p.m. Central on Dec 3, EPA's main data viewer was edited to embed two new pages. Both are still private, so we cannot say what they hold. We now check them on every capture and will post when they open. The public lab results are unchanged: 64 water, 61 air filters, 117 soil. (Superseded later that evening: EPA published water results and opened one of the two pages. See the post above.)"
   },
   {
    "d": "Dec 3, 2026",
@@ -171,7 +209,7 @@
   {
    "d": "Dec 3, 2026",
    "t": "Oversight: who is looking into this",
-   "b": "On Dec 1 the Army told KCCI that the events leading up to the blast are under investigation. Six members of Congress asked three inspectors general for a full review within 180 days. No inspector general has opened one yet. We added this to the timeline and open questions."
+   "b": "On Dec 1 the Army told KCCI that the events leading up to the blast are under investigation. Six members of Congress asked three inspectors general for a full review within 180 days. As of Dec 1, EPA's inspector general said it had not opened a review and the Defense Department's said it was reviewing the request. We added this to the timeline and open questions."
   },
   {
    "d": "Dec 3, 2026",
@@ -180,8 +218,8 @@
   },
   {
    "d": "Dec 3, 2026",
-   "t": "Army's own paperwork: up to 7,000 pounds of lead",
-   "b": "The Army's 961-page permit application, public on EPA's site, says the material was 71% lead with a potential release of nearly 7,000 pounds. Off-site tests so far have found almost none of it, which fits the view that most stayed on plant grounds. The Army has not yet published what it found there."
+   "t": "Army application: potential release of nearly 7,000 pounds of lead",
+   "b": "The Army's 961-page permit application, public on EPA's site, says the material was 71% lead with a potential release of nearly 7,000 pounds. Our reading: the few off-site measurements published so far are far too small to account for that amount. University of Iowa researchers presume most stayed on plant grounds. The Army has not yet published what it found there."
   },
   {
    "d": "Dec 3, 2026",
@@ -191,12 +229,12 @@
   {
    "d": "Dec 3, 2026",
    "t": "Independent dust tests are in; 7% of EPA's samples are public",
-   "b": "University of Iowa researchers report no measurable lead on wipes or dust collectors at their sites along the forecast path (preliminary). EPA has collected 3,377 samples and published lab results for 242. Tap water, dust, wipes and soil at homes are still to come."
+   "b": "University of Iowa researchers report no measurable lead on wipes or dust collectors at their sites along the forecast path (preliminary). EPA has collected 3,377 samples and published lab results for 242. Tap water, dust, wipes and soil at homes are still to come. (Figures as of that morning. Current count: see How much has EPA released on the Summary.)"
   },
   {
    "d": "Dec 3, 2026",
    "t": "EPA's numbers hold up; one conclusion goes further than soil tests can show",
-   "b": "We tested 24 EPA statements against EPA's own files. Most numbers hold up: 10 reproduce, 4 hold only through rounding, 3 hold in part, 6 cannot be checked because the data is not public, and 1 goes further than soil data can show. See the EPA check tab. (Tallies updated Dec 3 after the water-timestamp correction.)"
+   "b": "We tested 24 EPA statements against EPA's own files. Most numbers hold up. The current tally is on the Fact check tab; it changes as EPA publishes more."
   },
   {
    "d": "Nov 28, 2026",
@@ -205,6 +243,10 @@
   }
  ],
  "changes": [
+  [
+   "Dec 4, 15:30",
+   "First team review of the Iowa record: six corrections (see Sources, Corrections), verdict-like wording replaced with the numbers, sources added to the headline and open questions."
+  ],
   [
    "Dec 3, 22:30",
    "EPA published a water results table (145 rows, last edited 9:57 p.m.) and made its v6 viewer public. Site updated: map, Check your area, Summary, Fact check, downloads. Public lab results: 323 (145 water, 61 air filters, 117 soil)."
@@ -295,6 +337,10 @@
   ]
  ],
  "corrections": [
+  [
+   "Dec 4, 2026",
+   "Team review found and fixed: (1) We said untreated water at Keokuk was below 1 on Nov 25; Keokuk has no untreated result that day. (2) Check your area said \"no meaningful lead rise\" for every location, including near the three water systems where lead was reported. (3) We said air readings above zero were \"no more common\" after the blast; they were somewhat more frequent (16 of 239 vs 3 of 82), a gap that could be chance. (4) We counted 61 air-filter results as public; 39 are, so the total is 301, not 323. (5) One open question said one air-filter result was missing; four are. (6) A promise entry still said no lead was found at public supplies."
+  ],
   [
    "Dec 3, 2026",
    "We said University of Iowa results had not been released. A preliminary report was published Dec 2; the site now reflects it."
@@ -683,9 +729,9 @@
   },
   {
    "q": "What about city tap water?",
-   "a": "EPA found no lead in treated water at public water plants after the blast. Results from taps in homes have not been released.",
+   "a": "EPA's table shows no lead in treated water at the three plants where treated water was tested (Keokuk, Warsaw and Kirksville, Mo.). Other cities' plants have untreated-water results only. Results from taps in homes have not been released.",
    "s": [
-    "S7"
+    "S52"
    ]
   },
   {
@@ -764,7 +810,7 @@
    ],
    [
     "Air filters",
-    61
+    39
    ],
    [
     "Soil",
@@ -838,7 +884,7 @@
   {
    "d": "Nov 28",
    "c": "Data is reported in practically real time.",
-   "f": "Creation and edit times are hidden in the public data.",
+   "f": "Creation and edit times are not included in the public data.",
    "v": "na",
    "s": null
   },
@@ -875,8 +921,8 @@
   {
    "d": "Nov 28",
    "c": "No lead in 38 post-blast samples at public water supplies, plus 26 recreational.",
-   "f": "In the Dec 3 table all 78 results from blast day are non-detect. Later rounds are different: 5 of the 28 results from Nov 26 to 29 report lead, all in untreated water.",
-   "v": "ok",
+   "f": "In the Dec 3 table all 78 results from blast day are non-detect (34 at public water systems, 44 at other surface-water sites), which does not match EPA's 38 and 26. Later rounds differ: 5 of the 28 results from Nov 26 to 29 report lead, all in untreated water.",
+   "v": "part",
    "s": [
     "S52"
    ]
@@ -909,7 +955,7 @@
   {
    "d": "Nov 29",
    "c": "61 air-filter results at 39 locations, all non-detect.",
-   "f": "39 locations confirmed, all non-detect. The 61 individual results are not public; 4 mapped sites have no result.",
+   "f": "39 location-level results are public, all non-detect. The 61 individual results are not; 4 mapped sites have no result.",
    "v": "part",
    "s": null
   },
@@ -1141,7 +1187,7 @@
   {
    "who": "EPA",
    "p": "Dashboard updated Nov 26 to include dust-wipe and tap-water sampling locations.",
-   "f": "In our saved copies, the dust and tap-water map layers each hold one empty test row. On Dec 3 EPA added two new pages to its viewer; they are not public yet.",
+   "f": "In our saved copies, the dust and tap-water map layers each hold one empty test row. On Dec 3 EPA added two new pages to its viewer: one (viewer v6) is now public, the other is still private.",
    "v": "part",
    "s": [
     "S41"
@@ -1150,11 +1196,11 @@
   {
    "who": "EPA and Army",
    "p": "Offer public water systems extra lead testing, and filters for customers of any system above the lead action level.",
-   "f": "Not triggered so far: EPA reports no lead found at public supplies after the blast.",
-   "v": "na",
+   "f": "EPA's Dec 3 table reports lead in untreated water at three public water systems after the blast, at most 2.54 micrograms per liter, and none in treated water. We have found no public statement on whether extra testing was offered.",
+   "v": "wait",
    "s": [
     "S38",
-    "S7"
+    "S52"
    ]
   }
  ],
@@ -1232,7 +1278,7 @@
    ]
   },
   {
-   "t": "The permit let the Army go ahead only if certain weather was not forecast at blast time and for three hours after. One limit was surface wind above 15 miles per hour. Burlington airport, about 8 miles away, recorded 9 mph just before the blast, then about 15, 13 (gusting to 23) and 17 mph at the next three hourly readings. The limit applies to the forecast, not to what happened. The Army's forecast and the weather measured at the plant are not public.",
+   "t": "The permit let the Army go ahead only if certain weather was not forecast at blast time and for three hours after. One limit was surface wind above 15 miles per hour. Burlington airport, about 8 miles away, recorded 9 mph just before the blast, then about 15, 13 (gusting to 23) and 17 mph at the next three hourly readings. The limit applies to the forecast, not to what happened. This is not a finding that the permit was broken. The Army's forecast and the weather measured at the plant are not public.",
    "s": [
     "S49",
     "S50"
@@ -1322,7 +1368,7 @@
   },
   {
    "d": "Oct 15",
-   "t": "The Army holds an open house in Middletown for nearly 200 residents and community leaders: 217 days after EPA was notified.",
+   "t": "The Army holds an open house in Middletown for nearly 200 residents and community leaders. By our count that is 217 days after EPA was notified.",
    "s": [
     "S38"
    ],
@@ -1500,8 +1546,8 @@
     "f": "Published for soil and water. Not for air monitors or air filters.",
     "s": [
      "S3",
+     "S52",
      "S1",
-     "S2",
      "S4"
     ]
    },
@@ -1528,7 +1574,8 @@
     "f": "Before-blast soil and water results are public. The water table's before-blast detections do not match the four EPA described on Nov 28.",
     "s": [
      "S3",
-     "S7"
+     "S52",
+     "S18"
     ]
    },
    {
@@ -1542,7 +1589,7 @@
    {
     "t": "Results are published for every sample collected",
     "v": "no",
-    "f": "323 of 3,377 samples have public lab results.",
+    "f": "301 of 3,377 samples have public lab results (EPA says it tested 61 air filters; 39 location-level results are public).",
     "s": [
      "S34"
     ]
@@ -1550,7 +1597,7 @@
    {
     "t": "The agency publishes its own log of changes",
     "v": "no",
-    "f": "Edit times are hidden in the public data; two water points moved without notice.",
+    "f": "Edit times are not included in the public data. Two water points moved between our captures; we found no public note of the change.",
     "s": [
      "S2"
     ]
