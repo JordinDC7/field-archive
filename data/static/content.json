@@ -195,6 +195,10 @@
  ],
  "changes": [
   [
+   "Dec 3, 20:50",
+   "We now count visits with GoatCounter (no cookies, no personal profile). Until today the site had no analytics. What is recorded is listed under Sources, Privacy. ZIP codes, towns and locations you enter are never sent."
+  ],
+  [
    "Dec 3, 18:25",
    "EPA changed its main data viewer at about 4:47 p.m.: it now embeds two new pages. Both pages currently answer \"no permission\", so they are not public yet. No new lab results: all 10 data layers are unchanged."
   ],
