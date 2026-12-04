@@ -1,0 +1,1182 @@
+{
+  "objectIdFieldName" : "RN", 
+  "uniqueIdField" : 
+  {
+    "name" : "RN", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 4326, 
+    "latestWkid" : 4326
+  }, 
+  "fields" : [
+    {
+      "name" : "External_Sample_Number", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "External_Sample_Number", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2147483647, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Latitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Latitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Longitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Longitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "RN", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "RN", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Result_Units", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Result Units", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Date_Collected", 
+      "type" : "esriFieldTypeDate", 
+      "alias" : "Date_Collected", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 8, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Results_Text", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Results Text", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 256, 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-72-", 
+        "Latitude" : 39.506059, 
+        "Longitude" : -91.839764, 
+        "RN" : 5, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795619400000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.839763999999946, 
+        "y" : 39.50605900000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-73-", 
+        "Latitude" : 39.60644, 
+        "Longitude" : -91.66523, 
+        "RN" : 7, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795614600000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.665229999999951, 
+        "y" : 39.606440000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-159-", 
+        "Latitude" : 39.72538, 
+        "Longitude" : -92.0459, 
+        "RN" : 11, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795613400000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.045899999999961, 
+        "y" : 39.72538000000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-70-", 
+        "Latitude" : 39.7255, 
+        "Longitude" : -92.04515, 
+        "RN" : 12, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795613220000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.045149999999978, 
+        "y" : 39.725500000000068
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-70-FD", 
+        "Latitude" : 39.7255, 
+        "Longitude" : -92.04515, 
+        "RN" : 13, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611960000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.045149999999978, 
+        "y" : 39.725500000000068
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-87-", 
+        "Latitude" : 39.74761, 
+        "Longitude" : -92.5069, 
+        "RN" : 15, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795616100000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.506899999999973, 
+        "y" : 39.747610000000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-105-", 
+        "Latitude" : 40, 
+        "Longitude" : -91.5196, 
+        "RN" : 18, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795620480000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.519599999999969, 
+        "y" : 40.000000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-107-", 
+        "Latitude" : 40.0078, 
+        "Longitude" : -91.9741, 
+        "RN" : 22, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795609980000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.974099999999964, 
+        "y" : 40.007800000000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-110-", 
+        "Latitude" : 40.0903, 
+        "Longitude" : -91.9013, 
+        "RN" : 23, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611960000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.901299999999935, 
+        "y" : 40.09030000000007
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "FW-140-FD", 
+        "Latitude" : 40.213267, 
+        "Longitude" : -92.60707, 
+        "RN" : 26, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611000000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.607069999999965, 
+        "y" : 40.21326700000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "FW-139-", 
+        "Latitude" : 40.213402, 
+        "Longitude" : -92.607174, 
+        "RN" : 27, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795610940000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.607173999999986, 
+        "y" : 40.213402000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-88-", 
+        "Latitude" : 40.1714, 
+        "Longitude" : -92.6581, 
+        "RN" : 29, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795613880000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.65809999999999, 
+        "y" : 40.171400000000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-89-", 
+        "Latitude" : 40.299154, 
+        "Longitude" : -92.629793, 
+        "RN" : 30, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795613880000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.62979299999995, 
+        "y" : 40.299154000000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-89-FD", 
+        "Latitude" : 40.299154, 
+        "Longitude" : -92.629793, 
+        "RN" : 31, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795633560000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.62979299999995, 
+        "y" : 40.299154000000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-76-", 
+        "Latitude" : 40.363294, 
+        "Longitude" : -91.441763, 
+        "RN" : 36, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795608000000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.44176299999998, 
+        "y" : 40.363294000000053
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "FW-185-", 
+        "Latitude" : 40.396994, 
+        "Longitude" : -91.374798, 
+        "RN" : 40, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795615200000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.374797999999942, 
+        "y" : 40.396994000000063
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "FW-185-FD", 
+        "Latitude" : 40.396994, 
+        "Longitude" : -91.374798, 
+        "RN" : 41, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795615500000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.374797999999942, 
+        "y" : 40.396994000000063
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-137-", 
+        "Latitude" : 40.398574, 
+        "Longitude" : -91.35452, 
+        "RN" : 42, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611300000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.35451999999998, 
+        "y" : 40.398574000000053
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-78-", 
+        "Latitude" : 40.398574, 
+        "Longitude" : -91.35452, 
+        "RN" : 43, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795612260000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.35451999999998, 
+        "y" : 40.398574000000053
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-146-", 
+        "Latitude" : 40.418439, 
+        "Longitude" : -92.671592, 
+        "RN" : 44, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795620360000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.671591999999976, 
+        "y" : 40.418439000000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-80-", 
+        "Latitude" : 40.4402, 
+        "Longitude" : -92.2278, 
+        "RN" : 47, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795613280000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.227799999999945, 
+        "y" : 40.440200000000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-202-", 
+        "Latitude" : 40.4612, 
+        "Longitude" : -91.5671, 
+        "RN" : 53, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795616100000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.567099999999982, 
+        "y" : 40.461200000000076
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-112-", 
+        "Latitude" : 40.5034, 
+        "Longitude" : -91.7707, 
+        "RN" : 54, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795615920000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.770699999999977, 
+        "y" : 40.503400000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-104-", 
+        "Latitude" : 40.5415, 
+        "Longitude" : -91.3835, 
+        "RN" : 57, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795623600000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.38349999999997, 
+        "y" : 40.541500000000042
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-81-", 
+        "Latitude" : 40.552574, 
+        "Longitude" : -91.401191, 
+        "RN" : 59, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795621500000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.401190999999983, 
+        "y" : 40.55257400000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-81-FD", 
+        "Latitude" : 40.552574, 
+        "Longitude" : -91.401191, 
+        "RN" : 60, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795621800000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.401190999999983, 
+        "y" : 40.55257400000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-203-", 
+        "Latitude" : 40.5904, 
+        "Longitude" : -91.5841, 
+        "RN" : 67, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795618200000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.584099999999978, 
+        "y" : 40.590400000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-179-", 
+        "Latitude" : 40.5904477, 
+        "Longitude" : -91.5839611, 
+        "RN" : 68, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795624440000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.583961099999954, 
+        "y" : 40.590447700000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-209-", 
+        "Latitude" : 40.61354, 
+        "Longitude" : -91.7662, 
+        "RN" : 71, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795614600000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.766199999999969, 
+        "y" : 40.613540000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-169-", 
+        "Latitude" : 40.62727, 
+        "Longitude" : -91.68374, 
+        "RN" : 72, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795625280000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.683739999999943, 
+        "y" : 40.627270000000067
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-169-FD", 
+        "Latitude" : 40.62727, 
+        "Longitude" : -91.68374, 
+        "RN" : 73, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795615620000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.683739999999943, 
+        "y" : 40.627270000000067
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-143-", 
+        "Latitude" : 40.632193, 
+        "Longitude" : -92.671592, 
+        "RN" : 74, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795622460000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.671591999999976, 
+        "y" : 40.632193000000029
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-207-", 
+        "Latitude" : 40.63638, 
+        "Longitude" : -91.8011, 
+        "RN" : 75, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795612920000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.801099999999963, 
+        "y" : 40.636380000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-206-", 
+        "Latitude" : 40.6389, 
+        "Longitude" : -91.7439, 
+        "RN" : 76, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611720000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.74389999999994, 
+        "y" : 40.638900000000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-177-", 
+        "Latitude" : 40.640469, 
+        "Longitude" : -91.745259, 
+        "RN" : 77, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795620300000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.745258999999976, 
+        "y" : 40.640469000000053
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-117-", 
+        "Latitude" : 40.6434, 
+        "Longitude" : -91.4896, 
+        "RN" : 80, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795617120000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.489599999999939, 
+        "y" : 40.643400000000042
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-201-", 
+        "Latitude" : 40.65913, 
+        "Longitude" : -92.06139, 
+        "RN" : 81, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611420000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.06138999999996, 
+        "y" : 40.659130000000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-83-", 
+        "Latitude" : 40.6897, 
+        "Longitude" : -91.9942, 
+        "RN" : 84, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795627500000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.994199999999978, 
+        "y" : 40.689700000000073
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-212-", 
+        "Latitude" : 40.6962, 
+        "Longitude" : -91.2484, 
+        "RN" : 85, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795626000000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.248399999999947, 
+        "y" : 40.696200000000033
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-162-", 
+        "Latitude" : 40.69705, 
+        "Longitude" : -91.56343, 
+        "RN" : 86, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795628160000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.563429999999983, 
+        "y" : 40.697050000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-210-", 
+        "Latitude" : 40.6983, 
+        "Longitude" : -91.8065, 
+        "RN" : 87, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795617300000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.806499999999971, 
+        "y" : 40.698300000000074
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-85-", 
+        "Latitude" : 40.708, 
+        "Longitude" : -91.452, 
+        "RN" : 89, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795618920000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.451999999999941, 
+        "y" : 40.708000000000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-85-FD", 
+        "Latitude" : 40.708, 
+        "Longitude" : -91.452, 
+        "RN" : 90, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795619040000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.451999999999941, 
+        "y" : 40.708000000000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-145-", 
+        "Latitude" : 40.718391, 
+        "Longitude" : -91.98791, 
+        "RN" : 92, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795635420000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.987909999999943, 
+        "y" : 40.718391000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-191-", 
+        "Latitude" : 40.73211105, 
+        "Longitude" : -91.14191538, 
+        "RN" : 94, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795626300000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.141915379999944, 
+        "y" : 40.732111050000071
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-192-", 
+        "Latitude" : 40.74963906, 
+        "Longitude" : -91.24290253, 
+        "RN" : 95, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795628400000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.242902529999981, 
+        "y" : 40.74963906000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-205-", 
+        "Latitude" : 40.75367, 
+        "Longitude" : -91.27543, 
+        "RN" : 96, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795627260000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.275429999999972, 
+        "y" : 40.753670000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-156-", 
+        "Latitude" : 40.7539, 
+        "Longitude" : -91.275334, 
+        "RN" : 97, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795624200000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.275333999999987, 
+        "y" : 40.753900000000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-144-", 
+        "Latitude" : 40.766803, 
+        "Longitude" : -92.404562, 
+        "RN" : 98, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795623960000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.404561999999942, 
+        "y" : 40.766803000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-144-FD", 
+        "Latitude" : 40.766803, 
+        "Longitude" : -92.404562, 
+        "RN" : 99, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611720000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.404561999999942, 
+        "y" : 40.766803000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-213-", 
+        "Latitude" : 40.77079, 
+        "Longitude" : -91.1857, 
+        "RN" : 100, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795627500000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.18569999999994, 
+        "y" : 40.770790000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-221-", 
+        "Latitude" : 40.79018296, 
+        "Longitude" : -92.85811209, 
+        "RN" : 101, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795620900000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.858112089999963, 
+        "y" : 40.790182960000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-221-FD", 
+        "Latitude" : 40.79018296, 
+        "Longitude" : -92.85811209, 
+        "RN" : 102, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795621020000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.858112089999963, 
+        "y" : 40.790182960000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-155-", 
+        "Latitude" : 40.791858, 
+        "Longitude" : -91.367106, 
+        "RN" : 103, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795622520000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.367105999999978, 
+        "y" : 40.791858000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-114-", 
+        "Latitude" : 40.82573641, 
+        "Longitude" : -91.682, 
+        "RN" : 104, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795617540000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.68199999999996, 
+        "y" : 40.825736410000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-90-", 
+        "Latitude" : 40.441099, 
+        "Longitude" : -92.218913, 
+        "RN" : 105, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795612860000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.218912999999986, 
+        "y" : 40.441099000000065
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-91-", 
+        "Latitude" : 40.4483, 
+        "Longitude" : -92.201, 
+        "RN" : 106, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795611840000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.200999999999965, 
+        "y" : 40.448300000000074
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-128-", 
+        "Latitude" : 40.826343, 
+        "Longitude" : -92.896614, 
+        "RN" : 107, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795617600000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.896613999999943, 
+        "y" : 40.826343000000065
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-128-FD", 
+        "Latitude" : 40.826343, 
+        "Longitude" : -92.896614, 
+        "RN" : 108, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795617900000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.896613999999943, 
+        "y" : 40.826343000000065
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-129-", 
+        "Latitude" : 40.821283, 
+        "Longitude" : -92.890676, 
+        "RN" : 109, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795619100000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.890675999999985, 
+        "y" : 40.821283000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-153-", 
+        "Latitude" : 40.82897, 
+        "Longitude" : -91.382077, 
+        "RN" : 111, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795621380000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.382076999999981, 
+        "y" : 40.828970000000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-93-", 
+        "Latitude" : 40.8325, 
+        "Longitude" : -91.385, 
+        "RN" : 112, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795620840000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.384999999999991, 
+        "y" : 40.832500000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-92-", 
+        "Latitude" : 41.017674, 
+        "Longitude" : -92.416943, 
+        "RN" : 119, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795612800000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.416942999999947, 
+        "y" : 41.017674000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : "SW-130-", 
+        "Latitude" : 41.017674, 
+        "Longitude" : -92.416943, 
+        "RN" : 120, 
+        "Result_Units" : "ug/L", 
+        "Date_Collected" : 1795613700000, 
+        "Results_Text" : "NON DETECT"
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.416942999999947, 
+        "y" : 41.017674000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : null, 
+        "Latitude" : 40.9585, 
+        "Longitude" : -91.5255, 
+        "RN" : 131, 
+        "Result_Units" : null, 
+        "Date_Collected" : null, 
+        "Results_Text" : "Pending Sampling on 11/28/26"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.525499999999965, 
+        "y" : 40.958500000000072
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : null, 
+        "Latitude" : 40.8325, 
+        "Longitude" : -91.385, 
+        "RN" : 132, 
+        "Result_Units" : null, 
+        "Date_Collected" : null, 
+        "Results_Text" : "Pending Sampling on 11/28/26"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.384999999999991, 
+        "y" : 40.832500000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : null, 
+        "Latitude" : 40.9631, 
+        "Longitude" : -91.1586, 
+        "RN" : 133, 
+        "Result_Units" : null, 
+        "Date_Collected" : null, 
+        "Results_Text" : "Pending Sampling on 11/28/26"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.158599999999979, 
+        "y" : 40.963100000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : null, 
+        "Latitude" : 40.822199, 
+        "Longitude" : -91.09873, 
+        "RN" : 134, 
+        "Result_Units" : null, 
+        "Date_Collected" : null, 
+        "Results_Text" : "Pending Sampling on 11/28/26"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.098729999999989, 
+        "y" : 40.822199000000069
+      }
+    }, 
+    {
+      "attributes" : {
+        "External_Sample_Number" : null, 
+        "Latitude" : 40.8583, 
+        "Longitude" : -90.9681, 
+        "RN" : 135, 
+        "Result_Units" : null, 
+        "Date_Collected" : null, 
+        "Results_Text" : "Pending Sampling on 11/28/26"
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.968099999999936, 
+        "y" : 40.858300000000042
+      }
+    }
+  ]
+}
