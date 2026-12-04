@@ -1,0 +1,502 @@
+[
+ {
+  "file": "xact-meta.json",
+  "role": "layer:xact:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Xact_Data_Public_Viewer/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:44+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 12991,
+  "sha256": "45ee4a5496710004e49a0ec19c131d0302db2e7d60383de721e7e0ce5579d86a"
+ },
+ {
+  "file": "xact-ids.json",
+  "role": "layer:xact:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Xact_Data_Public_Viewer/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:44+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1706,
+  "sha256": "5574352b0557e09bc7168367ef97597d6f30890841859d930f381cc2eae66400"
+ },
+ {
+  "file": "xact-rows.json",
+  "role": "layer:xact:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Xact_Data_Public_Viewer/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:44+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 186991,
+  "sha256": "fd93940ae0c8be11088ddf832c8199f1e54c649f0b558202f5e21c1331f9a434"
+ },
+ {
+  "file": "air-meta.json",
+  "role": "layer:air:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Sampling_and_Monitoring_Location/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:45+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11115,
+  "sha256": "d7b194a1e652c61fd70392fdecd4324e1d12eb24776e8da627ae504ed614d16b"
+ },
+ {
+  "file": "air-ids.json",
+  "role": "layer:air:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Sampling_and_Monitoring_Location/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:45+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 166,
+  "sha256": "0e7ebb621b3f5d2ce3c99a1142b1f6e3cc720b364d4001dd6a2cf1cfb7389b39"
+ },
+ {
+  "file": "air-rows.json",
+  "role": "layer:air:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Sampling_and_Monitoring_Location/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:45+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 16501,
+  "sha256": "fadf7a1959118b6a47df2d493a18b422dd8aaf799c6493b3f0fe48b4aa2f3d80"
+ },
+ {
+  "file": "soil-meta.json",
+  "role": "layer:soil:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Soil_Sampling_Location/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:45+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 12222,
+  "sha256": "bb97b3038005b6c028d5961588b4664073ac78001053428cdc8609ee0f0e0a92"
+ },
+ {
+  "file": "soil-ids.json",
+  "role": "layer:soil:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Soil_Sampling_Location/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:46+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 717,
+  "sha256": "d99db6bb7318119e0f85dbab7f21bed0227449f5078a3453063a5c96f62e5d62"
+ },
+ {
+  "file": "soil-rows.json",
+  "role": "layer:soil:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Soil_Sampling_Location/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:46+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 20985,
+  "sha256": "e14373e76d017e5e4783c2f6bfbfada19f0989e17538c4420647a7ddc45f4649"
+ },
+ {
+  "file": "legacy-meta.json",
+  "role": "layer:legacy:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Location/FeatureServer/1?f=pjson",
+  "utc": "2026-12-04T00:21:46+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11062,
+  "sha256": "0e61fcb85b939b299facff56415715ac490a9aa783973c0cd6da5525368ff8eb"
+ },
+ {
+  "file": "legacy-ids.json",
+  "role": "layer:legacy:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Location/FeatureServer/1/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:46+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 270,
+  "sha256": "8322c2787ebccbc9c808d3a017ea8044922f88da678760186b8016af0be4e2ef"
+ },
+ {
+  "file": "legacy-rows.json",
+  "role": "layer:legacy:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Location/FeatureServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:47+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 19246,
+  "sha256": "a2a69ef4b6a3c323192c650824749eec028b1428b3e0659275da8a8a20d298b7"
+ },
+ {
+  "file": "dust-meta.json",
+  "role": "layer:dust:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:47+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 13477,
+  "sha256": "69153e2975d4ee6ecf16364db79b4c09701ec2ef7b38f6afdd7390aec740f1ed"
+ },
+ {
+  "file": "dust-ids.json",
+  "role": "layer:dust:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:47+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 48,
+  "sha256": "1cdb82d29226b6f6577db63ec7ed10c00188e36164f977c46a4f35354a3ca105"
+ },
+ {
+  "file": "dust-rows.json",
+  "role": "layer:dust:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:47+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1014,
+  "sha256": "d493cc9f4357a3b0b97c559ea36cf734d47c42ca0aaccd1594d3c1e28f459d7d"
+ },
+ {
+  "file": "tap-meta.json",
+  "role": "layer:tap:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/1?f=pjson",
+  "utc": "2026-12-04T00:21:47+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 13473,
+  "sha256": "5208d113f28aa2f3d2329981c7c99624523fa6d02746d6b26a766d65c54681f5"
+ },
+ {
+  "file": "tap-ids.json",
+  "role": "layer:tap:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/1/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:48+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 48,
+  "sha256": "1cdb82d29226b6f6577db63ec7ed10c00188e36164f977c46a4f35354a3ca105"
+ },
+ {
+  "file": "tap-rows.json",
+  "role": "layer:tap:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:48+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1016,
+  "sha256": "82e513c21785be2e9089730c29359365d92b4781890066715d80d9cb6f7dd6e4"
+ },
+ {
+  "file": "water-meta.json",
+  "role": "layer:water:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Locations/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:48+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11446,
+  "sha256": "f9a431d231773c630cdc7b729aa3b9a275d875a33f5e9ed038bf87d4107c14f9"
+ },
+ {
+  "file": "water-ids.json",
+  "role": "layer:water:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Locations/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:48+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 765,
+  "sha256": "5505e4cfbfcae4b27431904f1d0ab9a14920e9567dc1f1f17e021a2ffb8ecd66"
+ },
+ {
+  "file": "water-rows.json",
+  "role": "layer:water:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Locations/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:49+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 30620,
+  "sha256": "57b45b30c4e10b9e92c80050787f0049ba3a21cb550fabb46dc18c49e64ab686"
+ },
+ {
+  "file": "cassette-meta.json",
+  "role": "layer:cassette:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Cassette_Sample_Results/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:49+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11290,
+  "sha256": "d76c2a7cf12c1c1e452fe1d2d9ff7a6e8a203401b7460fc540749ffe8df350e2"
+ },
+ {
+  "file": "cassette-ids.json",
+  "role": "layer:cassette:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Cassette_Sample_Results/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:49+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 445,
+  "sha256": "941b09784af9276bc658c8f718d7ec2feac9d17bad5d7414040fe84b80b5f136"
+ },
+ {
+  "file": "cassette-rows.json",
+  "role": "layer:cassette:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Cassette_Sample_Results/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:49+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 14502,
+  "sha256": "f0f2e7fab21d27a4b34e4c336e7bfd0f6d277dcd7a4f83012773d5ab9e740fd6"
+ },
+ {
+  "file": "soilloc2-meta.json",
+  "role": "layer:soilloc2:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Locations/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:50+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11751,
+  "sha256": "56f72ef3442e77ec99a11026fbc254bd98e6489996982c4d8e6b7ab1af716634"
+ },
+ {
+  "file": "soilloc2-ids.json",
+  "role": "layer:soilloc2:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Locations/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:50+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 665,
+  "sha256": "26d1ffbb9b7c880a866ab6909a152a3347a03e0fb691bea32eb14fbe50b00652"
+ },
+ {
+  "file": "soilloc2-rows.json",
+  "role": "layer:soilloc2:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Locations/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:50+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 25013,
+  "sha256": "e07856524d5c9e1712c474f2bea0d0d04f3aba13c1fd9b4ebee8aa80470d1b10"
+ },
+ {
+  "file": "soiltable-meta.json",
+  "role": "layer:soiltable:meta",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Table2/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:51+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11155,
+  "sha256": "907e36766c376e1e8da743cbf5fed27958f5430696bca59284700e06fdf58922"
+ },
+ {
+  "file": "soiltable-ids.json",
+  "role": "layer:soiltable:ids",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Table2/FeatureServer/0/query?where=1%3D1&returnIdsOnly=true&f=pjson",
+  "utc": "2026-12-04T00:21:51+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1250,
+  "sha256": "2b321c2426218db1712b1eb70e71d6c476307009ba5a9a2c7e8461e95001643d"
+ },
+ {
+  "file": "soiltable-rows.json",
+  "role": "layer:soiltable:rows",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Table2/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+  "utc": "2026-12-04T00:21:51+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 54107,
+  "sha256": "adeaad65c3edb0639dfc8c482bcc1e54253fa28924e0dc20f201175d7d00be79"
+ },
+ {
+  "file": "restricted-xact_parent.json",
+  "role": "restricted:xact_parent",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/service_d737c316d23944af868305c77c7ab45a/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:52+00:00",
+  "http": 200,
+  "api_error": 499,
+  "bytes": 170,
+  "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623"
+ },
+ {
+  "file": "restricted-air_parent.json",
+  "role": "restricted:air_parent",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Air_Sampling_and_Monitoring_Locations/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:52+00:00",
+  "http": 200,
+  "api_error": 499,
+  "bytes": 170,
+  "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623"
+ },
+ {
+  "file": "restricted-water_parent.json",
+  "role": "restricted:water_parent",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/112526_1200_S123_Water_Submissions/FeatureServer/1?f=pjson",
+  "utc": "2026-12-04T00:21:52+00:00",
+  "http": 200,
+  "api_error": 499,
+  "bytes": 170,
+  "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623"
+ },
+ {
+  "file": "restricted-soil_parent.json",
+  "role": "restricted:soil_parent",
+  "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/112526_1200_S123_Soil_Submissions/FeatureServer/0?f=pjson",
+  "utc": "2026-12-04T00:21:52+00:00",
+  "http": 200,
+  "api_error": 499,
+  "bytes": 170,
+  "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623"
+ },
+ {
+  "file": "item-1ddcf8b9d8314971b00dac8893ae9cd6.json",
+  "role": "item:1ddcf8b9d8314971b00dac8893ae9cd6",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/1ddcf8b9d8314971b00dac8893ae9cd6?f=pjson",
+  "utc": "2026-12-04T00:21:53+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1558,
+  "sha256": "fd4ccb0b5a5a8364efccb805df6dd0246e4f9b39a0b364c0388b6c0157f31289"
+ },
+ {
+  "file": "item-1ddcf8b9d8314971b00dac8893ae9cd6-data.json",
+  "role": "itemdata:1ddcf8b9d8314971b00dac8893ae9cd6",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/1ddcf8b9d8314971b00dac8893ae9cd6/data?f=pjson",
+  "utc": "2026-12-04T00:21:53+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 48712,
+  "sha256": "542bf6cbcfa91cafcce133a2059670a17da5e81f7870575e4d38fd5e1f83fe17"
+ },
+ {
+  "file": "item-911f4dee2cb74083b4a9818fb6d4bda8.json",
+  "role": "item:911f4dee2cb74083b4a9818fb6d4bda8",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/911f4dee2cb74083b4a9818fb6d4bda8?f=pjson",
+  "utc": "2026-12-04T00:21:53+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1582,
+  "sha256": "f78c2c2f226b3fa30c1005e34102d085a62be3e7b00d58a308fe3816b817a2a6"
+ },
+ {
+  "file": "item-911f4dee2cb74083b4a9818fb6d4bda8-data.json",
+  "role": "itemdata:911f4dee2cb74083b4a9818fb6d4bda8",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/911f4dee2cb74083b4a9818fb6d4bda8/data?f=pjson",
+  "utc": "2026-12-04T00:21:53+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 27304,
+  "sha256": "c1b1613b75deabe56e9a60630aa23a9ff2642fa70568f56e293cc06a08447da3"
+ },
+ {
+  "file": "item-13b2a59d0dc741a6a158d0131c21d0e9.json",
+  "role": "item:13b2a59d0dc741a6a158d0131c21d0e9",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/13b2a59d0dc741a6a158d0131c21d0e9?f=pjson",
+  "utc": "2026-12-04T00:21:53+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1547,
+  "sha256": "25f9a6e08e5560356d4792f9acd642b5d9cc01bd6a360ba54bd6b22d143c513a"
+ },
+ {
+  "file": "item-13b2a59d0dc741a6a158d0131c21d0e9-data.json",
+  "role": "itemdata:13b2a59d0dc741a6a158d0131c21d0e9",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/13b2a59d0dc741a6a158d0131c21d0e9/data?f=pjson",
+  "utc": "2026-12-04T00:21:53+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 13950,
+  "sha256": "3b6c7237dace18760bf93e6f93e5d61d81c86d6b5318b48d9a1c6cdecb56b6ba"
+ },
+ {
+  "file": "item-e8993680c69e44d0a647f8d7840d6558.json",
+  "role": "item:e8993680c69e44d0a647f8d7840d6558",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/e8993680c69e44d0a647f8d7840d6558?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1582,
+  "sha256": "a247e5df02583d0dc4d1c3306f275ebfe78c8cbf27353f7c13f6db2014a1b632"
+ },
+ {
+  "file": "item-e8993680c69e44d0a647f8d7840d6558-data.json",
+  "role": "itemdata:e8993680c69e44d0a647f8d7840d6558",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/e8993680c69e44d0a647f8d7840d6558/data?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 23614,
+  "sha256": "3a14832d37c1b550d5f2275bee991ebe614310c351c90fb4563ca5d58481a343"
+ },
+ {
+  "file": "item-c1e0b1616cf14059aca2647ed1d587bd.json",
+  "role": "item:c1e0b1616cf14059aca2647ed1d587bd",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/c1e0b1616cf14059aca2647ed1d587bd?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 1547,
+  "sha256": "afb0d7bffac727c1df9ac8b21c690095ed3c8ae3f01f4a3e4161090e1e7e5414"
+ },
+ {
+  "file": "item-c1e0b1616cf14059aca2647ed1d587bd-data.json",
+  "role": "itemdata:c1e0b1616cf14059aca2647ed1d587bd",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/c1e0b1616cf14059aca2647ed1d587bd/data?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 11534,
+  "sha256": "659693b6929e5a1026aafb9998a8d782ed6f2e4d29791e22538f6232c96e815e"
+ },
+ {
+  "file": "item-c051ea464de847b48cca68e7aa2de850.json",
+  "role": "item:c051ea464de847b48cca68e7aa2de850",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/c051ea464de847b48cca68e7aa2de850?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": 403,
+  "bytes": 165,
+  "sha256": "875a610ad073508137968cff34f828e6a5a3cb11390d92d0cab65e22cf558d3f"
+ },
+ {
+  "file": "item-c051ea464de847b48cca68e7aa2de850-data.json",
+  "role": "itemdata:c051ea464de847b48cca68e7aa2de850",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/c051ea464de847b48cca68e7aa2de850/data?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": 403,
+  "bytes": 165,
+  "sha256": "875a610ad073508137968cff34f828e6a5a3cb11390d92d0cab65e22cf558d3f"
+ },
+ {
+  "file": "item-eb35ee57ded04961b82803d93c4288e3.json",
+  "role": "item:eb35ee57ded04961b82803d93c4288e3",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/eb35ee57ded04961b82803d93c4288e3?f=pjson",
+  "utc": "2026-12-04T00:21:54+00:00",
+  "http": 200,
+  "api_error": 403,
+  "bytes": 165,
+  "sha256": "875a610ad073508137968cff34f828e6a5a3cb11390d92d0cab65e22cf558d3f"
+ },
+ {
+  "file": "item-eb35ee57ded04961b82803d93c4288e3-data.json",
+  "role": "itemdata:eb35ee57ded04961b82803d93c4288e3",
+  "url": "https://www.arcgis.com/sharing/rest/content/items/eb35ee57ded04961b82803d93c4288e3/data?f=pjson",
+  "utc": "2026-12-04T00:21:55+00:00",
+  "http": 200,
+  "api_error": 403,
+  "bytes": 165,
+  "sha256": "875a610ad073508137968cff34f828e6a5a3cb11390d92d0cab65e22cf558d3f"
+ },
+ {
+  "file": "search-org.json",
+  "role": "search:org",
+  "url": "https://www.arcgis.com/sharing/rest/search?q=orgid%3AcJ9YHowT8TU7DUyn+AND+IAAAP&num=100&sortField=modified&sortOrder=desc&f=pjson",
+  "utc": "2026-12-04T00:21:55+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 23278,
+  "sha256": "6dffc5beefa1ccea2f42d303f5dddf63c075ffa5fcc3c2bb10831eb8f669e110"
+ },
+ {
+  "file": "search-publisher.json",
+  "role": "search:publisher",
+  "url": "https://www.arcgis.com/sharing/rest/search?q=owner%3ARegion7.Start_EPAEXT&num=100&sortField=modified&sortOrder=desc&f=pjson",
+  "utc": "2026-12-04T00:21:55+00:00",
+  "http": 200,
+  "api_error": null,
+  "bytes": 177681,
+  "sha256": "d2818e6d1a5edf6ebc9ac7fad131fa59055495dccd3f6856872e43c47d52e145"
+ }
+]

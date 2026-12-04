@@ -149,6 +149,11 @@
  "posts": [
   {
    "d": "Dec 3, 2026",
+   "t": "EPA's viewer changed; no new results yet",
+   "b": "At about 4:47 p.m. Central on Dec 3, EPA's main data viewer was edited to embed two new pages. Both are still private, so we cannot say what they hold. We now check them on every capture and will post when they open. The public lab results are unchanged: 64 water, 61 air filters, 117 soil."
+  },
+  {
+   "d": "Dec 3, 2026",
    "t": "What the permit requires next",
    "b": "We read the full permit. It sets deadlines the public can track: wipe and soil tests in the highest-forecast area starting within 24 hours of the blast, a report on where lead dust went by about Dec 25, and a final report with lab data by Feb 11, 2027. None of these are public yet. They are now on the Fact check page."
   },
@@ -189,6 +194,10 @@
   }
  ],
  "changes": [
+  [
+   "Dec 3, 18:25",
+   "EPA changed its main data viewer at about 4:47 p.m.: it now embeds two new pages. Both pages currently answer \"no permission\", so they are not public yet. No new lab results: all 10 data layers are unchanged."
+  ],
   [
    "Dec 3, 17:50",
    "Read the full text of EPA's permit. Added three permit deadlines, the weather limits and the airport wind record for blast day."
@@ -1069,7 +1078,7 @@
   {
    "who": "EPA",
    "p": "Dashboard updated Nov 26 to include dust-wipe and tap-water sampling locations.",
-   "f": "In our saved copies, the dust and tap-water map layers each hold one empty test row.",
+   "f": "In our saved copies, the dust and tap-water map layers each hold one empty test row. On Dec 3 EPA added two new pages to its viewer; they are not public yet.",
    "v": "part",
    "s": [
     "S41"

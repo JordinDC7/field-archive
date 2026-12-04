@@ -1,0 +1,836 @@
+{
+  "objectIdFieldName" : "OBJECTID_1", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID_1", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "GlobalID", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 4326, 
+    "latestWkid" : 4326
+  }, 
+  "fields" : [
+    {
+      "name" : "OBJECTID_1", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID_1", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Sample_Start_Date_Time", 
+      "type" : "esriFieldTypeDate", 
+      "alias" : "Sample Start Date/Time", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 8, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "GlobalID", 
+      "type" : "esriFieldTypeGlobalID", 
+      "alias" : "GlobalID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 38, 
+      "domain" : null, 
+      "defaultValue" : "NEWID() WITH VALUES"
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "OBJECTID_1" : 1, 
+        "Sample_Start_Date_Time" : 1795365780000, 
+        "GlobalID" : "eccde298-9575-44d6-8cdb-dff34ffb1afe"
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.914739639999937, 
+        "y" : 40.294517670000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 2, 
+        "Sample_Start_Date_Time" : 1795365960000, 
+        "GlobalID" : "047bc801-3e10-4c49-9e27-563c713840d5"
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.914739639999937, 
+        "y" : 40.294517670000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 3, 
+        "Sample_Start_Date_Time" : 1795366860000, 
+        "GlobalID" : "28872915-da3a-422f-a8e0-fbac823d057f"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.272370639999963, 
+        "y" : 40.756372500000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 4, 
+        "Sample_Start_Date_Time" : 1795368120000, 
+        "GlobalID" : "a3ac8eff-a606-44a6-a4d8-c68a7a910dc1"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287516539999956, 
+        "y" : 40.769851170000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 5, 
+        "Sample_Start_Date_Time" : 1795452660000, 
+        "GlobalID" : "b869dd37-7fc8-4209-931e-51fc7bac895f"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.333220749999953, 
+        "y" : 40.741057570000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 6, 
+        "Sample_Start_Date_Time" : 1795452660000, 
+        "GlobalID" : "e56de81d-1898-41a7-96dd-b7e61a7d3f33"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.314789999999959, 
+        "y" : 40.790740000000028
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 7, 
+        "Sample_Start_Date_Time" : 1795453920000, 
+        "GlobalID" : "86affe8d-5fa8-415a-a1db-96ac6612dfeb"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.229840559999957, 
+        "y" : 40.711416690000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 8, 
+        "Sample_Start_Date_Time" : 1795453920000, 
+        "GlobalID" : "cec01be4-88ac-413e-afdd-7cc1851babd0"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.272370639999963, 
+        "y" : 40.756372500000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 9, 
+        "Sample_Start_Date_Time" : 1795455120000, 
+        "GlobalID" : "b5959ed1-0d04-46a6-a8ec-d467f4a4d012"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287516539999956, 
+        "y" : 40.769851170000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 10, 
+        "Sample_Start_Date_Time" : 1795454880000, 
+        "GlobalID" : "38dcd2fb-9640-4c86-a0af-a6b7f545f88b"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.318745569999976, 
+        "y" : 40.637908560000028
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 11, 
+        "Sample_Start_Date_Time" : 1795454940000, 
+        "GlobalID" : "81899918-18f8-468d-b4ab-b5fe75ee14e6"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.318745569999976, 
+        "y" : 40.637908560000028
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 12, 
+        "Sample_Start_Date_Time" : 1795457220000, 
+        "GlobalID" : "e6727679-5ff2-4d0e-991c-ba039f3109b5"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.377788389999978, 
+        "y" : 40.180974380000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 13, 
+        "Sample_Start_Date_Time" : 1795454220000, 
+        "GlobalID" : "933fb260-75df-464e-8fe1-4314d38241a7"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.428421639999954, 
+        "y" : 40.354497890000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 14, 
+        "Sample_Start_Date_Time" : 1795455840000, 
+        "GlobalID" : "ca1c64d1-3ccc-4ff6-aac9-c7b8be40d0d5"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.384959239999944, 
+        "y" : 40.544574670000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 15, 
+        "Sample_Start_Date_Time" : 1795457160000, 
+        "GlobalID" : "3a450cd3-e5e2-4154-a040-0202c41cecff"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.517815169999949, 
+        "y" : 40.125124300000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 16, 
+        "Sample_Start_Date_Time" : 1795458960000, 
+        "GlobalID" : "080b02c6-0979-445b-82e1-12ac8d49174c"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.328069999999968, 
+        "y" : 40.747220000000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 17, 
+        "Sample_Start_Date_Time" : 1795459680000, 
+        "GlobalID" : "990949ec-7fe6-4523-9812-b1f7284aa04e"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.31968999999998, 
+        "y" : 40.762250000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 18, 
+        "Sample_Start_Date_Time" : 1795460340000, 
+        "GlobalID" : "140f5541-10ce-4523-af66-0b068328f407"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.319299999999942, 
+        "y" : 40.774080000000026
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 19, 
+        "Sample_Start_Date_Time" : 1795461360000, 
+        "GlobalID" : "8e37c5b6-743c-44aa-84f8-0559dcf9b21d"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.325949999999978, 
+        "y" : 40.778580000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 20, 
+        "Sample_Start_Date_Time" : 1795462440000, 
+        "GlobalID" : "bc99aec3-2c5b-43e4-9e6d-bd4675670fb0"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.428421639999954, 
+        "y" : 40.354497890000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 21, 
+        "Sample_Start_Date_Time" : 1795463280000, 
+        "GlobalID" : "d545cabc-1a1d-4db1-9443-25ab838f85d7"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.368608199999983, 
+        "y" : 40.791638200000079
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 22, 
+        "Sample_Start_Date_Time" : 1795464300000, 
+        "GlobalID" : "74837cef-7bf1-4032-b81c-d4bfbb8172d8"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372479999999939, 
+        "y" : 40.784960000000069
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 23, 
+        "Sample_Start_Date_Time" : 1795465080000, 
+        "GlobalID" : "a099799e-f877-4116-8b82-edf591972ecf"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372409999999945, 
+        "y" : 40.775160000000028
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 24, 
+        "Sample_Start_Date_Time" : 1795466220000, 
+        "GlobalID" : "5ad5a041-8b91-4704-9ce5-654f63842631"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372539999999958, 
+        "y" : 40.755570000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 25, 
+        "Sample_Start_Date_Time" : 1795468200000, 
+        "GlobalID" : "8b10634d-46e2-462e-876d-30ecbc6f19b1"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.37230999999997, 
+        "y" : 40.750000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 26, 
+        "Sample_Start_Date_Time" : 1795469280000, 
+        "GlobalID" : "572dd984-d23d-45f1-87ad-cf63a4f71abd"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449099999999987, 
+        "y" : 40.772070000000042
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 27, 
+        "Sample_Start_Date_Time" : 1795469460000, 
+        "GlobalID" : "38c373b0-ebea-42df-a4ba-97d9f9af4693"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.36337999999995, 
+        "y" : 40.706330000000037
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 28, 
+        "Sample_Start_Date_Time" : 1795469880000, 
+        "GlobalID" : "5639f584-b9f7-4b56-bf72-d982d8c468aa"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449089999999956, 
+        "y" : 40.765830000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 29, 
+        "Sample_Start_Date_Time" : 1795470120000, 
+        "GlobalID" : "167f41a0-041c-40f9-be1f-115849c56828"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.37263999999999, 
+        "y" : 40.721180000000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 30, 
+        "Sample_Start_Date_Time" : 1795470420000, 
+        "GlobalID" : "9c088deb-e9b6-498a-a24e-729216d47519"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449069999999949, 
+        "y" : 40.747690000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 31, 
+        "Sample_Start_Date_Time" : 1795470780000, 
+        "GlobalID" : "096111b5-ead1-48f4-ae64-6a065cbfdceb"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372299999999939, 
+        "y" : 40.73455000000007
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 32, 
+        "Sample_Start_Date_Time" : 1795471140000, 
+        "GlobalID" : "0addd9d4-2a12-4e7e-83ae-3065b759bdfe"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.333220749999953, 
+        "y" : 40.741057570000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 33, 
+        "Sample_Start_Date_Time" : 1795472160000, 
+        "GlobalID" : "85fd06a8-b1e4-4b04-9db4-a3deada32124"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.447369999999978, 
+        "y" : 40.681240000000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 34, 
+        "Sample_Start_Date_Time" : 1795472580000, 
+        "GlobalID" : "da7fa84b-abca-4123-a2a2-6e7fc47242be"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.429889999999943, 
+        "y" : 40.671280000000024
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 35, 
+        "Sample_Start_Date_Time" : 1795454400000, 
+        "GlobalID" : "ae24e2cc-deaf-4a43-9c3a-0cd8c8e32635"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.638710999999944, 
+        "y" : 40.552422000000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 36, 
+        "Sample_Start_Date_Time" : 1795455960000, 
+        "GlobalID" : "4b8dc8d2-6a9b-47bb-8999-9c055df51477"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.63924899999995, 
+        "y" : 40.573227000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 37, 
+        "Sample_Start_Date_Time" : 1795456560000, 
+        "GlobalID" : "4086e696-c9ef-4246-a886-bf7dc5d60402"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.639013999999975, 
+        "y" : 40.583143000000064
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 38, 
+        "Sample_Start_Date_Time" : 1795457400000, 
+        "GlobalID" : "d7490748-a470-48ed-95aa-b5b521d54012"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.648183999999958, 
+        "y" : 40.598177000000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 39, 
+        "Sample_Start_Date_Time" : 1795458000000, 
+        "GlobalID" : "af763a50-b3d8-40ea-bfb3-6f8ebba75f3b"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.63854699999996, 
+        "y" : 40.61123200000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 40, 
+        "Sample_Start_Date_Time" : 1795458600000, 
+        "GlobalID" : "877a85f9-0c3c-4eb3-b519-de1496085404"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.636750999999947, 
+        "y" : 40.624384000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 41, 
+        "Sample_Start_Date_Time" : 1795459320000, 
+        "GlobalID" : "ff73e962-83cd-4d23-9815-35b210b33418"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.641422999999975, 
+        "y" : 40.639143000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 42, 
+        "Sample_Start_Date_Time" : 1795459800000, 
+        "GlobalID" : "ff2a3147-3056-4876-9bdc-8a8e99df2411"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.64155999999997, 
+        "y" : 40.65346500000004
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 43, 
+        "Sample_Start_Date_Time" : 1795462200000, 
+        "GlobalID" : "05c29cfe-0063-4e5c-a314-d894f1a17dff"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.56496199999998, 
+        "y" : 40.59044300000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 44, 
+        "Sample_Start_Date_Time" : 1795462500000, 
+        "GlobalID" : "4d1b9116-215e-4ab1-82d7-949e9edc27f7"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564195999999981, 
+        "y" : 40.597663000000068
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 45, 
+        "Sample_Start_Date_Time" : 1795462500000, 
+        "GlobalID" : "fef63998-929e-4b22-9432-690a832fbd94"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564195999999981, 
+        "y" : 40.597663000000068
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 46, 
+        "Sample_Start_Date_Time" : 1795463400000, 
+        "GlobalID" : "b8f6c415-bdcb-4bf2-bc8e-21c2d756baa3"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.563853999999935, 
+        "y" : 40.612217700000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 47, 
+        "Sample_Start_Date_Time" : 1795464000000, 
+        "GlobalID" : "5699ed6e-6075-4837-b658-58050291ed78"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.546504999999968, 
+        "y" : 40.638602000000049
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 48, 
+        "Sample_Start_Date_Time" : 1795464600000, 
+        "GlobalID" : "d3a52312-d16d-452a-9ddf-b2813d2ce586"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.563804999999945, 
+        "y" : 40.653504000000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 49, 
+        "Sample_Start_Date_Time" : 1795465800000, 
+        "GlobalID" : "4eaba56e-d057-41d3-8cd1-32f081b80508"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564637999999945, 
+        "y" : 40.668141000000048
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 50, 
+        "Sample_Start_Date_Time" : 1795466400000, 
+        "GlobalID" : "ea49abe3-ea18-4716-8b99-07fe26971994"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.583313999999973, 
+        "y" : 40.682643000000041
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 51, 
+        "Sample_Start_Date_Time" : 1795467300000, 
+        "GlobalID" : "8cd97b6d-ca1a-416c-98e8-9920a110548d"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.565648999999951, 
+        "y" : 40.697100000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 52, 
+        "Sample_Start_Date_Time" : 1795467300000, 
+        "GlobalID" : "ec1fab5f-a3c9-4f1d-b0d7-af3961b7b438"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.565648999999951, 
+        "y" : 40.697100000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 53, 
+        "Sample_Start_Date_Time" : 1795467600000, 
+        "GlobalID" : "2d22c3ec-9df7-4893-b2c9-09652a1cd2bb"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564123999999936, 
+        "y" : 40.71164200000004
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 54, 
+        "Sample_Start_Date_Time" : 1795468200000, 
+        "GlobalID" : "8b8565ec-3c21-4f4b-8666-c5d4a5d56fc9"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564792999999952, 
+        "y" : 40.726151000000073
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 55, 
+        "Sample_Start_Date_Time" : 1795469400000, 
+        "GlobalID" : "d60bfa5a-93b8-4a74-bc8a-d9cb235cd95f"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564750999999944, 
+        "y" : 40.744260000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 56, 
+        "Sample_Start_Date_Time" : 1795469400000, 
+        "GlobalID" : "3ac33f04-f6b2-4ad0-945e-1f3623702570"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564750999999944, 
+        "y" : 40.744260000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 57, 
+        "Sample_Start_Date_Time" : 1795470600000, 
+        "GlobalID" : "2c4f7cbd-d8f9-447c-a12c-214898f5f4bc"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.487435999999946, 
+        "y" : 40.740230000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 58, 
+        "Sample_Start_Date_Time" : 1795471200000, 
+        "GlobalID" : "8ad46225-05d3-4585-ba1b-379c8d78736b"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.487512999999979, 
+        "y" : 40.726000000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 59, 
+        "Sample_Start_Date_Time" : 1795471800000, 
+        "GlobalID" : "63077e42-55e0-4bc8-a9c2-a34580959034"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.487697999999966, 
+        "y" : 40.710844000000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 60, 
+        "Sample_Start_Date_Time" : 1795471020000, 
+        "GlobalID" : "a87ef718-ccc2-4043-9e1a-89acb488b21d"
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.914739639999937, 
+        "y" : 40.294517670000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 61, 
+        "Sample_Start_Date_Time" : 1795471980000, 
+        "GlobalID" : "22e1481c-8f93-46e7-aac6-949244dd40d3"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.272370639999963, 
+        "y" : 40.756372500000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 62, 
+        "Sample_Start_Date_Time" : 1795472280000, 
+        "GlobalID" : "0756ccaf-88ce-49b7-92d8-583b234290a4"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287516539999956, 
+        "y" : 40.769851170000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 63, 
+        "Sample_Start_Date_Time" : null, 
+        "GlobalID" : "065359bd-9224-468c-af59-f55b6d77f2b3"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.497408199999938, 
+        "y" : 40.641637400000036
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 64, 
+        "Sample_Start_Date_Time" : null, 
+        "GlobalID" : "2675e653-50f9-4243-badc-71fb4ad42e58"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.497474299999965, 
+        "y" : 40.657024700000079
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 65, 
+        "Sample_Start_Date_Time" : null, 
+        "GlobalID" : "e3748408-4fb7-4444-b6a6-fde3b96db328"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.50693739999997, 
+        "y" : 40.672717200000079
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID_1" : 66, 
+        "Sample_Start_Date_Time" : null, 
+        "GlobalID" : "66427e48-ca2b-4b52-b254-f7d2b68c577f"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.50664409999996, 
+        "y" : 40.686733600000025
+      }
+    }
+  ]
+}
