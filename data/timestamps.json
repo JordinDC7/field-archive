@@ -31,6 +31,14 @@
    "files": 21,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261204T205032Z.txt",
+   "utc": "2026-12-04T20:50:32+00:00",
+   "sha": "f3aff13a82ee8d1622169a346c6ff9b2998890517962d489cad5a27d3b36c31a",
+   "files": 23,
+   "proof": true,
+   "complete": false
   }
  ]
 }

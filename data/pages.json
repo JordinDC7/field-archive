@@ -15,6 +15,22 @@
      "removed": [],
      "n_added": 0,
      "n_removed": 0
+    },
+    {
+     "file": "20261204T205016Z",
+     "utc": "2026-12-04T20:50:16+00:00",
+     "sha": "973430cd2f4af579dc9337527634461667179e4b8e8050eef22e0d84a93bc540",
+     "raw_sha": "fa3530c3871635ad3fc89d2c7efb560a6bb159d432aa13e261c7eca27d0db2ac",
+     "lines": 102,
+     "first": false,
+     "added": [
+      "EPA's public dashboard will continue to be updated with sampling data as it becomes available."
+     ],
+     "removed": [
+      "EPA's public dashboard has been updated to include sampling locations for dust wipe samples; soil samples; tap water samples; and surface water sampling."
+     ],
+     "n_added": 1,
+     "n_removed": 1
     }
    ],
    "incident": "iaaap"
