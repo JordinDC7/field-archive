@@ -291,6 +291,10 @@
  ],
  "changes": [
   [
+   "Dec 4, 17:10",
+   "Map colours changed: red now marks only the blast site. Soil is brown; water sites where lead was reported are amber. A one-line key shows on phones. Archive downloads now explain every file inside."
+  ],
+  [
    "Dec 4, 16:40",
    "Archive rebuilt for everyday use: every saved copy of EPA's data downloads as one ZIP with spreadsheets and a README, and each copy says in plain words what changed."
   ],

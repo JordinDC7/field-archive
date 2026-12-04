@@ -22,7 +22,47 @@
    10,
    20
   ],
-  "legendNote": "Soil: red higher after, blue lower, grey not detected. Red-outlined square: filter result unpublished."
+  "key": [
+   [
+    "border-radius:50%;background:#7a5a36",
+    "soil"
+   ],
+   [
+    "icon:tri:#2e6f8e:#2e6f8e",
+    "water"
+   ],
+   [
+    "icon:tri:#c27400:#c27400",
+    "lead reported"
+   ],
+   [
+    "background:#121212",
+    "air filter"
+   ],
+   [
+    "icon:dia:#fff:#121212",
+    "air monitor"
+   ]
+  ],
+  "legend": [
+   [
+    "icon:tri:#c27400:#c27400",
+    "Amber triangle: lead reported in a water sample after the blast. Cause not shown."
+   ],
+   [
+    "icon:tri:#fff:#c27400",
+    "Amber outline: lead reported only in a sample before the blast. Cause not shown."
+   ],
+   [
+    "border-radius:50%;background:#d9c7a8;border:1px solid #7a5a36",
+    "Soil: dark brown read higher after the blast than before, light brown lower, grey not detected."
+   ],
+   [
+    "icon:sq:#fff:#121212",
+    "Hollow square: air-filter result not published."
+   ]
+  ],
+  "legendNote": "Colours are not a danger rating. The red dot is the blast site. Tap any point for its results."
  },
  "site": {
   "label": "Iowa Army Ammunition Plant"

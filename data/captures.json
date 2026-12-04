@@ -165,7 +165,7 @@
    ],
    "summary": "New: Water sampling sites (50 records); New: Water lab results (145 records); The agency edited the settings of its public data viewer.",
    "zip": "exports/capture-20261204T041739Z.zip",
-   "zip_bytes": 192357,
+   "zip_bytes": 198279,
    "changed": [
     "waterloc2",
     "watertable"
@@ -311,7 +311,7 @@
    ],
    "summary": "The agency edited the settings of its public data viewer.",
    "zip": "exports/capture-20261204T002144Z.zip",
-   "zip_bytes": 162740,
+   "zip_bytes": 168091,
    "changed": [],
    "first": false
   },
@@ -454,7 +454,7 @@
    ],
    "summary": "First capture we kept.",
    "zip": "exports/capture-20261203T105040Z.zip",
-   "zip_bytes": 141801,
+   "zip_bytes": 146823,
    "changed": [],
    "first": true
   }
