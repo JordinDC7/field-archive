@@ -158,3 +158,5 @@ button.lk{background:none;border:0;padding:6px 0;margin:-6px 0;font:inherit;colo
 .handle{min-height:32px}
 }
 @media(prefers-color-scheme:dark){.btn[type=submit],.cta,.basemaps button[aria-pressed=true]{outline:1px solid var(--ink)}}
+@media(max-width:760px){#layerlist{max-height:calc(54dvh - 190px);overflow-y:auto}}
+button.lk{min-height:44px;padding:10px 0;margin:-10px 0}
