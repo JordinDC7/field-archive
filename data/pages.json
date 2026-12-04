@@ -53,6 +53,22 @@
      "removed": [],
      "n_added": 0,
      "n_removed": 0
+    },
+    {
+     "file": "20261204T094023Z",
+     "utc": "2026-12-04T09:40:23+00:00",
+     "sha": "49821f75c37747ba750b74b2f3d86ff25fce741c1c0e7df1c609c77e00339d7b",
+     "raw_sha": "40e595381caacb8bdc1797fc5d3b275d32fabcce8b111e05c84d495bd498a011",
+     "lines": 88,
+     "first": false,
+     "added": [
+      "December 3, 2026, Update",
+      "EPA, the city and Ohio EPA are working with the Toledo Area Regional Transit Authority to develop a plan to stop the release of diesel, the confirmed oil product in the river. TARTA will begin pumping the diesel from two underground storage tanks believed to be the source of the spill. TARTA will also begin pumping diesel from the sewer leading to the outfall to the river. EPA will also continue to pump oil from the river. So far, more than 7,000 gallons of oil/water mix has been collected.",
+      "Now that the source has been identified, more boom will be placed around the outfall in the river to ensure any diesel that could leave the sewer is contained."
+     ],
+     "removed": [],
+     "n_added": 3,
+     "n_removed": 0
     }
    ],
    "incident": "ottawa-river"
@@ -75,6 +91,82 @@
     }
    ],
    "incident": "cottage-grove"
+  },
+  "uiowa-results": {
+   "title": "University of Iowa: lead azide detonation monitoring results",
+   "url": "https://iihr.uiowa.edu/lead-azide-detonation-monitoring-results",
+   "versions": [
+    {
+     "file": "20261204T094022Z",
+     "utc": "2026-12-04T09:40:22+00:00",
+     "sha": "a8d5d2c99efc7537b26dfde98d742690926195332fae6968601007c02ef234be",
+     "raw_sha": "d239988d9bf305c9fd00f8565581b774b837f3a7c1c482a46f72d9899b6a463c",
+     "lines": 172,
+     "first": true,
+     "added": [],
+     "removed": [],
+     "n_added": 0,
+     "n_removed": 0
+    }
+   ],
+   "incident": "iaaap"
+  },
+  "bessemer-55-profile": {
+   "title": "EPA response site: Bessemer 55 warehouse cleanup (Cleveland, OH)",
+   "url": "https://response.epa.gov/site/site_profile.aspx?site_id=17235",
+   "versions": [
+    {
+     "file": "20261204T094023Z",
+     "utc": "2026-12-04T09:40:23+00:00",
+     "sha": "f24be2a1bfd421d4869128379c83648840e23f1fafe92bf489e5363d00a7b2ec",
+     "raw_sha": "fd6e6df1a480b076a90310f51ea979a239a42e76780cd47c792bcea832cfac6d",
+     "lines": 89,
+     "first": true,
+     "added": [],
+     "removed": [],
+     "n_added": 0,
+     "n_removed": 0
+    }
+   ],
+   "incident": "bessemer-55"
+  },
+  "callahan-mine-profile": {
+   "title": "EPA response site: Callahan Mine Removal Action (Brooksville, ME)",
+   "url": "https://response.epa.gov/site/site_profile.aspx?site_id=17363",
+   "versions": [
+    {
+     "file": "20261204T094023Z",
+     "utc": "2026-12-04T09:40:23+00:00",
+     "sha": "0e51dc97f612bbd9104917614490c1bc07466dbfd3100aa97cb068b80b3c8f2f",
+     "raw_sha": "cf55e9025d51e1946230f816473e1757b160b9677abc1a66ab283c9b4b02392e",
+     "lines": 77,
+     "first": true,
+     "added": [],
+     "removed": [],
+     "n_added": 0,
+     "n_removed": 0
+    }
+   ],
+   "incident": "callahan-mine"
+  },
+  "bessemer-55-documents": {
+   "title": "EPA response site: Bessemer 55 document list",
+   "url": "https://response.epa.gov/site/doc_list.aspx?site_id=17235",
+   "versions": [
+    {
+     "file": "20261204T094023Z",
+     "utc": "2026-12-04T09:40:23+00:00",
+     "sha": "56afa6b395ecb09c62bb3147bca4725ae0c9e173a2940d618d870cb2d43d4017",
+     "raw_sha": "27790035e24bd33dd528450f9500d95186efb639f3849db36c8649ce39affad6",
+     "lines": 108,
+     "first": true,
+     "added": [],
+     "removed": [],
+     "n_added": 0,
+     "n_removed": 0
+    }
+   ],
+   "incident": "bessemer-55"
   }
  }
 }
