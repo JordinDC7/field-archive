@@ -1,6 +1,186 @@
 {
  "captures": [
   {
+   "name": "20261204T224437Z",
+   "utc": "2026-12-04T22:44:37+00:00",
+   "requests": 58,
+   "restricted": 12,
+   "files": [
+    {
+     "file": "xact-rows.json",
+     "layer": "xact",
+     "label": "Air monitor readings",
+     "csv": "exports/20261204T224437Z/air-monitor-readings.csv",
+     "rows": 415,
+     "bytes": 186991,
+     "utc": "2026-12-04T22:44:38+00:00",
+     "sha": "fd93940ae0c8be11088ddf832c8199f1e54c649f0b558202f5e21c1331f9a434",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "air-rows.json",
+     "layer": "air",
+     "label": "Air sampling sites",
+     "csv": "exports/20261204T224437Z/air-sampling-sites.csv",
+     "rows": 43,
+     "bytes": 16501,
+     "utc": "2026-12-04T22:44:38+00:00",
+     "sha": "fadf7a1959118b6a47df2d493a18b422dd8aaf799c6493b3f0fe48b4aa2f3d80",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "soil-rows.json",
+     "layer": "soil",
+     "label": "Soil sampling spots (older list)",
+     "csv": "exports/20261204T224437Z/soil-sampling-spots-older-list.csv",
+     "rows": 66,
+     "bytes": 20985,
+     "utc": "2026-12-04T22:44:39+00:00",
+     "sha": "e14373e76d017e5e4783c2f6bfbfada19f0989e17538c4420647a7ddc45f4649",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "legacy-rows.json",
+     "layer": "legacy",
+     "label": "Water sampling spots (older list)",
+     "csv": "exports/20261204T224437Z/water-sampling-spots-older-list.csv",
+     "rows": null,
+     "bytes": 170,
+     "utc": "2026-12-04T22:44:39+00:00",
+     "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+     "changed": true,
+     "new": false,
+     "delta": {
+      "added": 0,
+      "removed": 77,
+      "edited": 0
+     }
+    },
+    {
+     "file": "dust-rows.json",
+     "layer": "dust",
+     "label": "Dust sampling (placeholder, no results yet)",
+     "csv": "exports/20261204T224437Z/dust-sampling-placeholder-no-results-yet.csv",
+     "rows": 1,
+     "bytes": 1014,
+     "utc": "2026-12-04T22:44:39+00:00",
+     "sha": "d493cc9f4357a3b0b97c559ea36cf734d47c42ca0aaccd1594d3c1e28f459d7d",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "tap-rows.json",
+     "layer": "tap",
+     "label": "Tap water sampling (placeholder, no results yet)",
+     "csv": "exports/20261204T224437Z/tap-water-sampling-placeholder-no-results-yet.csv",
+     "rows": 1,
+     "bytes": 1016,
+     "utc": "2026-12-04T22:44:40+00:00",
+     "sha": "82e513c21785be2e9089730c29359365d92b4781890066715d80d9cb6f7dd6e4",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "water-rows.json",
+     "layer": "water",
+     "label": "Water results (older list, no numbers)",
+     "csv": "exports/20261204T224437Z/water-results-older-list-no-numbers.csv",
+     "rows": null,
+     "bytes": 170,
+     "utc": "2026-12-04T22:44:40+00:00",
+     "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+     "changed": true,
+     "new": false,
+     "delta": {
+      "added": 0,
+      "removed": 69,
+      "edited": 0
+     }
+    },
+    {
+     "file": "cassette-rows.json",
+     "layer": "cassette",
+     "label": "Air filter results",
+     "csv": "exports/20261204T224437Z/air-filter-results.csv",
+     "rows": 39,
+     "bytes": 14502,
+     "utc": "2026-12-04T22:44:40+00:00",
+     "sha": "f0f2e7fab21d27a4b34e4c336e7bfd0f6d277dcd7a4f83012773d5ab9e740fd6",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "soilloc2-rows.json",
+     "layer": "soilloc2",
+     "label": "Soil sampling spots",
+     "csv": "exports/20261204T224437Z/soil-sampling-spots.csv",
+     "rows": 61,
+     "bytes": 25013,
+     "utc": "2026-12-04T22:44:41+00:00",
+     "sha": "e07856524d5c9e1712c474f2bea0d0d04f3aba13c1fd9b4ebee8aa80470d1b10",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "soiltable-rows.json",
+     "layer": "soiltable",
+     "label": "Soil lab results",
+     "csv": "exports/20261204T224437Z/soil-lab-results.csv",
+     "rows": 117,
+     "bytes": 54107,
+     "utc": "2026-12-04T22:44:41+00:00",
+     "sha": "adeaad65c3edb0639dfc8c482bcc1e54253fa28924e0dc20f201175d7d00be79",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "waterloc2-rows.json",
+     "layer": "waterloc2",
+     "label": "Water sampling sites",
+     "csv": "exports/20261204T224437Z/water-sampling-sites.csv",
+     "rows": 50,
+     "bytes": 19535,
+     "utc": "2026-12-04T22:44:42+00:00",
+     "sha": "fafb62badff7ddf8d89cad6e7aec628394e289d30fd2b50bd94ca153366e7f3d",
+     "changed": false,
+     "new": false,
+     "delta": null
+    },
+    {
+     "file": "watertable-rows.json",
+     "layer": "watertable",
+     "label": "Water lab results",
+     "csv": "exports/20261204T224437Z/water-lab-results.csv",
+     "rows": 145,
+     "bytes": 59957,
+     "utc": "2026-12-04T22:44:42+00:00",
+     "sha": "9512f1c4cc5f022fe3a9eb4b7fb7eecc9ab5668de1be74ded43912a4bc017491",
+     "changed": false,
+     "new": false,
+     "delta": null
+    }
+   ],
+   "summary": "Water sampling spots (older list): 77 removed; Water results (older list, no numbers): 69 removed; The agency edited the settings of its public data viewer.",
+   "zip": "exports/capture-20261204T224437Z.zip",
+   "zip_bytes": 183491,
+   "changed": [
+    "legacy",
+    "water"
+   ],
+   "first": false
+  },
+  {
    "name": "20261204T041739Z",
    "utc": "2026-12-04T04:17:39+00:00",
    "requests": 58,
