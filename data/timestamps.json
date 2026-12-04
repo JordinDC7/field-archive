@@ -6,7 +6,7 @@
    "sha": "d2fccaa2120b167850afedf3cbbdd53855a4bbc31d681a8a79b9ad16b7257483",
    "files": 9,
    "proof": true,
-   "complete": false
+   "complete": true
   },
   {
    "file": "anchor-20261204T002212Z.txt",
@@ -14,7 +14,7 @@
    "sha": "ccc423f5d6b0c836049b75c61322d74c7491c715d1541aa19b819f1d7998db79",
    "files": 10,
    "proof": true,
-   "complete": false
+   "complete": true
   },
   {
    "file": "anchor-20261204T042058Z.txt",
@@ -22,7 +22,7 @@
    "sha": "9c3e0d0247840a229bbf52bdba96e24ecf599d48e8bfca32375ad04ff57d1afc",
    "files": 11,
    "proof": true,
-   "complete": false
+   "complete": true
   },
   {
    "file": "anchor-20261204T094032Z.txt",
@@ -30,7 +30,7 @@
    "sha": "0581bf24d0a37250e45a2e8a6cb5884c6d4008947880514af1512b319ea0a30a",
    "files": 21,
    "proof": true,
-   "complete": false
+   "complete": true
   }
  ]
 }

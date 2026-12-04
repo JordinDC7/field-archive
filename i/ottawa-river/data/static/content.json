@@ -18,8 +18,8 @@
  "answers": [
   {
    "q": "Where it came from",
-   "plain": "EPA said on Dec 2 that the source is the Toledo Area Regional Transit Authority, and that it is working with the agency to stop the spill.",
-   "expert": "EPA said on Dec 2 that the source is the Toledo Area Regional Transit Authority, and that it is working with the agency to stop the spill.",
+   "plain": "EPA said on Dec 2 that the source is the Toledo Area Regional Transit Authority. Its Dec 3 update says the oil is confirmed to be diesel, believed to come from two underground storage tanks, which the transit authority will begin pumping out.",
+   "expert": "EPA said on Dec 2 that the source is the Toledo Area Regional Transit Authority. Its Dec 3 update says the oil is confirmed to be diesel, believed to come from two underground storage tanks, which the transit authority will begin pumping out.",
    "s": [
     "S1"
    ],
@@ -149,6 +149,14 @@
   },
   {
    "d": "Dec 3",
+   "t": "EPA says the oil is confirmed as diesel, believed to come from two underground storage tanks at the transit authority. More boom to be placed at the river outfall.",
+   "s": [
+    "S1"
+   ],
+   "k": "key"
+  },
+  {
+   "d": "Dec 3",
    "t": "Field Archive begins saving EPA's page for this spill.",
    "s": [],
    "k": ""
@@ -161,7 +169,12 @@
    "b": "We began saving EPA's response page for this spill today. This record will show each change EPA makes to it. There is no sampling data to check yet."
   }
  ],
- "changes": [],
+ "changes": [
+  [
+   "Dec 4",
+   "EPA's Dec 3 update added: oil confirmed as diesel; two underground tanks believed to be the source."
+  ]
+ ],
  "corrections": [],
  "sources": [
   [
