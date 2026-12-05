@@ -31,6 +31,23 @@
      ],
      "n_added": 1,
      "n_removed": 1
+    },
+    {
+     "file": "20261205T202901Z",
+     "utc": "2026-12-05T20:29:01+00:00",
+     "sha": "049e0eefb5e72ca20d66bd4628a2b4db0420a505bb02f45cdf4521aed1e24512",
+     "raw_sha": "8fb4bef773947c0cad38d9e9f1f9a51c47b90d6c5d09b40e744bf09917bbe84a",
+     "lines": 106,
+     "first": false,
+     "added": [
+      "December 5 :",
+      "Request free soil lead sampling for properties within Davis, Des Moines, Henry, Jefferson, Lee, and Van Buren counties in Iowa.",
+      "For the latest environmental monitoring data, visit epa.gov/iowadata or call 1-833-649-9624.",
+      "To see EPA’s latest updates, please visit: epa.gov/newsreleases/search ."
+     ],
+     "removed": [],
+     "n_added": 4,
+     "n_removed": 0
     }
    ],
    "incident": "iaaap"

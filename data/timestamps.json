@@ -55,6 +55,14 @@
    "files": 27,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261205T202915Z.txt",
+   "utc": "2026-12-05T20:29:15+00:00",
+   "sha": "b406c841db7b01ae9e6b6f2b352f2bad0f1c30eb5c1a59b3c1bddec21a3e68b8",
+   "files": 30,
+   "proof": true,
+   "complete": false
   }
  ]
 }
