@@ -38,13 +38,21 @@
    "sha": "f3aff13a82ee8d1622169a346c6ff9b2998890517962d489cad5a27d3b36c31a",
    "files": 23,
    "proof": true,
-   "complete": false
+   "complete": true
   },
   {
    "file": "anchor-20261204T224453Z.txt",
    "utc": "2026-12-04T22:44:53+00:00",
    "sha": "9366780da8331f1a6e3c9ef59f141dba335e311765789977bc4c3f1584e698d0",
    "files": 24,
+   "proof": true,
+   "complete": true
+  },
+  {
+   "file": "anchor-20261205T074439Z.txt",
+   "utc": "2026-12-05T07:44:39+00:00",
+   "sha": "112234ea586fb574be688b1e93e35ca01d9de99f7965a357651c2e74779817c0",
+   "files": 27,
    "proof": true,
    "complete": false
   }

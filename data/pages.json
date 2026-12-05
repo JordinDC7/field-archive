@@ -85,6 +85,21 @@
      "removed": [],
      "n_added": 3,
      "n_removed": 0
+    },
+    {
+     "file": "20261205T074432Z",
+     "utc": "2026-12-05T07:44:32+00:00",
+     "sha": "60132afbbfb11686f076799b3eef940375ad849ddc397bc6f5cb63469b1505a1",
+     "raw_sha": "e4def8afa62b5baa63c8c2e96b803a23debf63271689eb2bff7c4200e2bb3171",
+     "lines": 90,
+     "first": false,
+     "added": [
+      "December 4, 2026, Update",
+      "EPA, the city, and Ohio EPA continue to work with the Toledo Area Regional Transit Authority to stop the diesel release. TARTA plugged the sewer and is preparing to install an interceptor trench to keep the fuel from entering the sewer system. Booms remain in place to collect the oil for vacuum truck removal. So far, about 6,500 gallons of oil/water mix have been collected from the river and about 12,700 gallons of oil/water mix has been collected from the sewer on-site. Crews will work through the weekend to stop the release and remove the remaining diesel from the river."
+     ],
+     "removed": [],
+     "n_added": 2,
+     "n_removed": 0
     }
    ],
    "incident": "ottawa-river"

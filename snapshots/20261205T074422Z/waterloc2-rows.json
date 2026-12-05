@@ -1,0 +1,820 @@
+{
+  "objectIdFieldName" : "ID", 
+  "uniqueIdField" : 
+  {
+    "name" : "ID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 4326, 
+    "latestWkid" : 4326
+  }, 
+  "fields" : [
+    {
+      "name" : "ID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "ID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 8, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Location_ID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Location_ID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "LocationDescription", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "LocationDescription", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 100, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "LocationType", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "LocationType", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Longitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Longitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Latitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Latitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "ID" : 1, 
+        "Location_ID" : "143", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -92.52, 
+        "Latitude" : 40.63
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.519999999999982, 
+        "y" : 40.630000000000052
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 2, 
+        "Location_ID" : "144", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -92.4, 
+        "Latitude" : 40.77
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.399999999999977, 
+        "y" : 40.770000000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 3, 
+        "Location_ID" : "145", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.99, 
+        "Latitude" : 40.72
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.989999999999952, 
+        "y" : 40.720000000000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 4, 
+        "Location_ID" : "146", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -92.67, 
+        "Latitude" : 40.42
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.669999999999959, 
+        "y" : 40.420000000000073
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 5, 
+        "Location_ID" : "153", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.38, 
+        "Latitude" : 40.83
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.379999999999939, 
+        "y" : 40.830000000000041
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 6, 
+        "Location_ID" : "155", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.37, 
+        "Latitude" : 40.79
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.369999999999948, 
+        "y" : 40.790000000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 7, 
+        "Location_ID" : "156", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.28, 
+        "Latitude" : 40.75
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.279999999999973, 
+        "y" : 40.750000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 8, 
+        "Location_ID" : "162", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.57, 
+        "Latitude" : 40.7
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.569999999999936, 
+        "y" : 40.700000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 9, 
+        "Location_ID" : "169", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.68, 
+        "Latitude" : 40.63
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.67999999999995, 
+        "y" : 40.630000000000052
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 10, 
+        "Location_ID" : "177", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.75, 
+        "Latitude" : 40.64
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.749999999999943, 
+        "y" : 40.640000000000043
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 11, 
+        "Location_ID" : "179", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.58, 
+        "Latitude" : 40.59
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.579999999999984, 
+        "y" : 40.590000000000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 12, 
+        "Location_ID" : "192", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.24, 
+        "Latitude" : 40.75
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.239999999999952, 
+        "y" : 40.750000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 13, 
+        "Location_ID" : "201", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -92.06, 
+        "Latitude" : 40.66
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.059999999999945, 
+        "y" : 40.660000000000025
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 14, 
+        "Location_ID" : "202", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.57, 
+        "Latitude" : 40.46
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.569999999999936, 
+        "y" : 40.460000000000036
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 15, 
+        "Location_ID" : "203", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.58, 
+        "Latitude" : 40.59
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.579999999999984, 
+        "y" : 40.590000000000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 16, 
+        "Location_ID" : "205", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.28, 
+        "Latitude" : 40.75
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.279999999999973, 
+        "y" : 40.750000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 17, 
+        "Location_ID" : "206", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.74, 
+        "Latitude" : 40.64
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.739999999999952, 
+        "y" : 40.640000000000043
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 18, 
+        "Location_ID" : "207", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.8, 
+        "Latitude" : 40.64
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.799999999999955, 
+        "y" : 40.640000000000043
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 19, 
+        "Location_ID" : "209", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.77, 
+        "Latitude" : 40.61
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.769999999999982, 
+        "y" : 40.61000000000007
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 20, 
+        "Location_ID" : "210", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.81, 
+        "Latitude" : 40.7
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.809999999999945, 
+        "y" : 40.700000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 21, 
+        "Location_ID" : "212", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.25, 
+        "Latitude" : 40.7
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.249999999999943, 
+        "y" : 40.700000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 22, 
+        "Location_ID" : "213", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.19, 
+        "Latitude" : 40.77
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.189999999999941, 
+        "y" : 40.770000000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 23, 
+        "Location_ID" : "221", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -92.86, 
+        "Latitude" : 40.79
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.859999999999957, 
+        "y" : 40.790000000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 24, 
+        "Location_ID" : "43", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.38, 
+        "Latitude" : 40.83
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.379999999999939, 
+        "y" : 40.830000000000041
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 25, 
+        "Location_ID" : "44", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.22, 
+        "Latitude" : 40.95
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.21999999999997, 
+        "y" : 40.950000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 26, 
+        "Location_ID" : "45", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.49, 
+        "Latitude" : 40.64
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.489999999999952, 
+        "y" : 40.640000000000043
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 27, 
+        "Location_ID" : "46", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.52, 
+        "Latitude" : 40.95
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.519999999999982, 
+        "y" : 40.950000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 28, 
+        "Location_ID" : "48", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.75, 
+        "Latitude" : 40.63
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.749999999999943, 
+        "y" : 40.630000000000052
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 29, 
+        "Location_ID" : "50", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.99, 
+        "Latitude" : 40.69
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.989999999999952, 
+        "y" : 40.690000000000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 30, 
+        "Location_ID" : "55", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.44, 
+        "Latitude" : 40.71
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.439999999999941, 
+        "y" : 40.710000000000036
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 31, 
+        "Location_ID" : "56", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -90.98, 
+        "Latitude" : 40.85
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.979999999999961, 
+        "y" : 40.85000000000008
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 32, 
+        "Location_ID" : "64", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.38, 
+        "Latitude" : 40.55
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.379999999999939, 
+        "y" : 40.550000000000068
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 33, 
+        "Location_ID" : "65", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -92.22, 
+        "Latitude" : 40.44
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.21999999999997, 
+        "y" : 40.440000000000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 34, 
+        "Location_ID" : "66", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.97, 
+        "Latitude" : 40.01
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.96999999999997, 
+        "y" : 40.010000000000048
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 35, 
+        "Location_ID" : "67", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.9, 
+        "Latitude" : 40.09
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.899999999999977, 
+        "y" : 40.090000000000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 36, 
+        "Location_ID" : "68", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.52, 
+        "Latitude" : 40
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.519999999999982, 
+        "y" : 40.000000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 37, 
+        "Location_ID" : "69", 
+        "LocationDescription" : null, 
+        "LocationType" : "SW", 
+        "Longitude" : -91.77, 
+        "Latitude" : 40.5
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.769999999999982, 
+        "y" : 40.500000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 38, 
+        "Location_ID" : "IA0400900", 
+        "LocationDescription" : "Rathbun Regional Water Association (Rathbun) Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.8, 
+        "Latitude" : 40.84
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.799999999999955, 
+        "y" : 40.840000000000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 39, 
+        "Location_ID" : "IA2909053", 
+        "LocationDescription" : "Burlington Municipal Waterworks Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.13, 
+        "Latitude" : 40.81
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.129999999999939, 
+        "y" : 40.810000000000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 40, 
+        "Location_ID" : "IA5640019", 
+        "LocationDescription" : "Keokuk Municipal Water Works", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.4, 
+        "Latitude" : 40.42
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.399999999999977, 
+        "y" : 40.420000000000073
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 41, 
+        "Location_ID" : "IA9083012", 
+        "LocationDescription" : "Ottumwa Water Works Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.42, 
+        "Latitude" : 41.03
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.419999999999959, 
+        "y" : 41.03000000000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 42, 
+        "Location_ID" : "IL0670400", 
+        "LocationDescription" : "Hamilton Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.34, 
+        "Latitude" : 40.39
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.339999999999975, 
+        "y" : 40.390000000000043
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 43, 
+        "Location_ID" : "IL0670500", 
+        "LocationDescription" : "Nauvoo Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.39, 
+        "Latitude" : 40.54
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.389999999999986, 
+        "y" : 40.540000000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 44, 
+        "Location_ID" : "IL0670650", 
+        "LocationDescription" : "Warsaw Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.44, 
+        "Latitude" : 40.35
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.439999999999941, 
+        "y" : 40.35000000000008
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 45, 
+        "Location_ID" : "MO2010429", 
+        "LocationDescription" : "Kirksville Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.58, 
+        "Latitude" : 40.2
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.579999999999984, 
+        "y" : 40.200000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 46, 
+        "Location_ID" : "MO2010487", 
+        "LocationDescription" : "Macon Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.47, 
+        "Latitude" : 39.74
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.46999999999997, 
+        "y" : 39.740000000000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 47, 
+        "Location_ID" : "MO2010513", 
+        "LocationDescription" : "Memphis Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.17, 
+        "Latitude" : 40.46
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.169999999999959, 
+        "y" : 40.460000000000036
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 48, 
+        "Location_ID" : "MO2010538", 
+        "LocationDescription" : "Monroe City Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.73, 
+        "Latitude" : 39.65
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.729999999999961, 
+        "y" : 39.650000000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 49, 
+        "Location_ID" : "MO2010736", 
+        "LocationDescription" : "Shelbina Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.04, 
+        "Latitude" : 39.69
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.039999999999964, 
+        "y" : 39.690000000000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "ID" : 50, 
+        "Location_ID" : "MO2020421", 
+        "LocationDescription" : "Clarence Cannon Wholesale Water Commission - Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.85, 
+        "Latitude" : 39.54
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.849999999999966, 
+        "y" : 39.540000000000077
+      }
+    }
+  ]
+}

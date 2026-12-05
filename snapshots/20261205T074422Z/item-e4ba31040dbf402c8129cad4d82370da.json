@@ -1,0 +1,69 @@
+{
+  "id": "e4ba31040dbf402c8129cad4d82370da",
+  "owner": "Region7.Start_EPAEXT",
+  "ownerId": "60bb3faa7ac54f27b6f65655fba20799",
+  "orgId": "cJ9YHowT8TU7DUyn",
+  "created": 1796233067000,
+  "modified": 1796354225000,
+  "guid": null,
+  "name": null,
+  "title": "Iowa Army Ammunition Plant Public Sample Viewer Web Map v6",
+  "type": "Web Map",
+  "typeKeywords": [
+    "ArcGIS API for JavaScript",
+    "ArcGIS Online",
+    "Explorer Web Map",
+    "Map",
+    "Online Map",
+    "Web Map"
+  ],
+  "description": "",
+  "tags": [
+    "Region 7",
+    "IAAAP",
+    "Samples"
+  ],
+  "snippet": "Iowa Army Ammunition Plant Public Sample Viewer Web Map version 6",
+  "thumbnail": "thumbnail/ago_downloaded.png",
+  "documentation": null,
+  "extent": [
+    [
+      -95.61275973968698,
+      38.414721877310406
+    ],
+    [
+      -87.74654880218736,
+      42.151054083307834
+    ]
+  ],
+  "categories": [],
+  "spatialReference": "",
+  "accessInformation": "",
+  "classification": null,
+  "licenseInfo": "",
+  "culture": "en-us",
+  "properties": null,
+  "advancedSettings": null,
+  "url": "",
+  "proxyFilter": null,
+  "access": "public",
+  "size": 44977,
+  "subInfo": 0,
+  "appCategories": [],
+  "industries": [],
+  "languages": [],
+  "largeThumbnail": null,
+  "banner": null,
+  "screenshots": [],
+  "listed": false,
+  "commentsEnabled": true,
+  "numComments": 0,
+  "numRatings": 0,
+  "avgRating": 0,
+  "numViews": 2286,
+  "scoreCompleteness": 66,
+  "groupDesignations": null,
+  "apiToken1ExpirationDate": -1,
+  "apiToken2ExpirationDate": -1,
+  "lastViewed": 1796454000000
+}
