@@ -131,6 +131,22 @@
      "removed": [],
      "n_added": 1,
      "n_removed": 0
+    },
+    {
+     "file": "20261208T213449Z",
+     "utc": "2026-12-08T21:34:49+00:00",
+     "sha": "44375cfd12d386e6e8b26e223becf427cb56227b37de0c9edabc940ec91fa50d",
+     "raw_sha": "43fefe9ce35e080f6a720a34f4fefbbd8d455abd99b48b4c05c4229674a38c94",
+     "lines": 94,
+     "first": false,
+     "added": [
+      "December 7, 2026, Update",
+      "EPA, the city and Ohio EPA continued to oversee Toledo Area Regional Transit Authority’s vacuum operations to remove the diesel from the sewer and river and maintain boom on the river. Over the weekend, TARTA pumped diesel/water mix from the sewer and observation wells surrounding the underground storage tanks where diesel had accumulated. TARTA also lowered a camera into the sewer to identify which stretch of the sewer the diesel was entering. Once identified, the portion of the sewer was excavated and removed creating a trench to recover the diesel. Oil/water entering the trench will continue to be pumped and stored in tanks on-site for disposal. Crews were mobilized to the site to begin working on repairing the sewer. Boom remains in place in the river.",
+      "To date, about 80,000 gallons of oil/water have been collected. Diesel impacted debris collected is about 40 cubic yards. Soil collected is about 80 cubic yards."
+     ],
+     "removed": [],
+     "n_added": 3,
+     "n_removed": 0
     }
    ],
    "incident": "ottawa-river"
