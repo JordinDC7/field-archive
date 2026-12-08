@@ -13,8 +13,8 @@
   ]
  },
  "headline": {
-  "plain": "Lead was reported in untreated water at three water systems after the blast, and at two sites before it. None was found in treated water at the plants that tested it. Park soil is below the level EPA uses to flag soil. Results for homes are not out yet.",
-  "expert": "Published air: max 0.010228 µg/m³; nonzero rate 3/82 before vs 16/239 in the five hours after (one-sided Fisher p = 0.24, our analysis). Open-ground soil: max 29.4 mg/kg vs 200 mg/kg screening level. EPA's water table (Dec 3): all 13 finished-water results non-detect at 1 µg/L; 5 post-detonation raw-water detections of 1.02–2.54 µg/L at Keokuk, Nauvoo and Warsaw; 2 pre-detonation detections up to 7.54 µg/L. Preliminary independent deposition data are far below the Army's forecast contours. EPA dust, wipe, tap and near-structure results are unpublished.",
+  "plain": "EPA reports no lead in treated drinking water at 30 water plants. Lead was reported in untreated water at five water systems after the blast, and at four sites before it. Park soil is below the level EPA uses to flag soil. Results for homes are not out yet.",
+  "expert": "Published air: max 0.010228 µg/m³; nonzero rate 3/82 before vs 16/239 in the five hours after (one-sided Fisher p = 0.24, our analysis). Open-ground soil: max 29.4 mg/kg vs 200 mg/kg screening level. EPA's water table (edited Dec 5): 57 finished-water results at 30 systems, none detected at 1 µg/L; 8 post-detonation raw-water detections of 1.02–7.47 µg/L at Hamilton, Keokuk, Macomb, Nauvoo and Warsaw; 4 pre-detonation detections up to 7.54 µg/L. Preliminary independent deposition data are far below the Army's forecast contours. EPA dust, wipe, tap and near-structure results are unpublished.",
   "s": [
    "S52",
    "S3",
@@ -35,11 +35,12 @@
   },
   {
    "q": "Water",
-   "plain": "Treated drinking water: no lead found in all 13 samples after the blast. Those came from three plants: Keokuk (7), Warsaw (4) and Kirksville, Mo. (2). EPA's table has no treated-water results for the other 10 public water systems it sampled, including Nauvoo. Untreated water is water before the plant cleans it. There, EPA's lab reported lead in 5 samples taken Nov 26 and 27 at the Keokuk, Nauvoo and Warsaw public water systems (1.02 to 2.54 micrograms per liter). At Keokuk and Warsaw, treated water sampled on the same days showed no lead. Lead was also reported in untreated water at two sites before the blast. The lab flagged two more before-blast readings (1.62 and 2.12) because lead was also in its blank, a clean sample it runs as a check. Counting those makes four, and one of them is Warsaw's 2.12. As of 10:30 p.m. on Dec 3 we had found no EPA statement about these readings. Tap water in homes and private wells are not in the data.",
-   "expert": "145 water results (39 pre, 106 post; 132 raw, 13 finished; 50 locations). Reporting limit 1 µg/L. Post: 5 unqualified raw detections (Warsaw 1.02, 1.1; Keokuk 2.54; Nauvoo 1.1, 1.81), 1 UJ, rest U; all finished U. Pre: 2 unqualified (site 206 1.62; Ottumwa 7.54), 2 UB (1.62, 2.12). The table's pre-detonation detections do not match the four in EPA's Nov 28 release (1.13–2.12 ppb).",
+   "plain": "Treated drinking water: no lead found in any of the 57 samples taken at 30 public water plants after the blast. Untreated water is water before the plant cleans it. There, EPA's lab reported lead in 8 samples taken after the blast at five public water systems: Hamilton (7.47 and 1.09 micrograms per liter), Keokuk (2.54), Nauvoo (1.1 and 1.81), Warsaw (1.02 and 1.1) and Macomb (1.59). Treated water at those five plants, sampled the same days, showed no lead. Before the blast, lead was reported in untreated water at four sites, up to 7.54. EPA says lead it detected is from background lead and normal variation. Tap water in homes and private wells are not in the data.",
+   "expert": "241 water results (68 pre, 173 post; 184 raw, 57 finished; 77 mapped locations, plus 3 rows at location 47 with no coordinates). Reporting limit 1 µg/L. Finished: 55 U, 2 UJ, none detected. Post raw, unqualified: Hamilton 7.47 (Nov 26), 1.09 (Nov 27); Keokuk 2.54 (Nov 26); Nauvoo 1.1, 1.81; Warsaw 1.02, 1.1; Macomb 1.59 (Nov 30). Blast day: 83 results, none detected. Pre, unqualified: site 47 7.54, East Lake Park 1.62, Lake Odessa 1.35, Lake Darling 1.01; UB: Warsaw 2.12, Clarence Cannon 1.62, Hamilton 1.36, IL American-Peoria 1.13 (the four values in EPA's Nov 28 release).",
    "s": [
     "S52",
-    "S18"
+    "S54",
+    "S55"
    ],
    "status": "part"
   },
@@ -68,10 +69,10 @@
  ],
  "steps": [
   {
-   "t": "Want your property tested? Call EPA at 1-833-649-9624. Say you have a sampling request and give your name, phone number and address. Or email R7-IAAAP@epa.gov.",
+   "t": "Want your property tested? EPA offers free soil lead sampling for properties in Davis, Des Moines, Henry, Jefferson, Lee and Van Buren counties. Call EPA at 1-833-649-9624. Say you have a sampling request and give your name, phone number and address. Or email R7-IAAAP@epa.gov.",
    "s": [
-    "S41",
-    "S34"
+    "S34",
+    "S41"
    ]
   },
   {
@@ -120,10 +121,11 @@
    "q": "Is my drinking water affected?",
    "status": "part",
    "label": "Partly answered",
-   "shows": "Treated water: no lead found in 13 samples after the blast. Treated water was tested at three plants only: Keokuk, Warsaw and Kirksville, Mo. Untreated water (before the plant cleans it): lead was reported at the Keokuk, Nauvoo and Warsaw public water systems on Nov 26 and 27, at 1.02 to 2.54 micrograms per liter. Tap-water results from homes are not released. Private wells are not in the public data.",
-   "settle": "Tap-water results, treated-water results for Nauvoo and the other plants, EPA's explanation of the untreated-water readings, and results from before the blast at Keokuk.",
+   "shows": "Treated water: no lead found in 57 samples at 30 public water plants after the blast. Untreated water (before the plant cleans it): lead was reported at five public water systems after the blast: Hamilton, Keokuk, Nauvoo, Warsaw and Macomb, at 1.02 to 7.47 micrograms per liter. EPA says pre-blast sampling found two homes with lead above its drinking-water action level, which it expects comes from household plumbing. Other tap-water results from homes are not released. Private wells are not in the public data.",
+   "settle": "Tap-water results from homes, and an EPA explanation of each untreated-water reading, including Hamilton's 7.47.",
    "s": [
-    "S52"
+    "S52",
+    "S55"
    ]
   },
   {
@@ -180,21 +182,33 @@
    ]
   },
   {
-   "q": "What explains the lead reported in untreated water at three public water systems?",
+   "q": "What explains the lead reported in untreated water at five public water systems?",
    "status": "no",
    "label": "Not answered",
-   "shows": "EPA's table reports lead in untreated water on Nov 26 and 27 at three systems. Warsaw: 1.02 and 1.1 micrograms per liter. Keokuk: 2.54. Nauvoo: 1.1 and 1.81. On Nov 25, blast day, untreated water at Warsaw and Nauvoo was below 1. The table has no untreated result for Keokuk that day. On Nov 27 Keokuk's untreated water was below 1. Before the blast, Nauvoo was below 1 and Keokuk has no result. Warsaw read 2.12 before the blast, which the lab flagged because lead was also in its blank, a clean sample it runs as a check. The table also reports lead in untreated water at two other sites before the blast (1.62 and 7.54). Treated water at Keokuk and Warsaw showed no lead on the same days. The data alone cannot say whether the blast, normal variation in the untreated water, or the lab explains these readings.",
+   "shows": "EPA's table reports lead in untreated water after the blast at Hamilton (7.47 on Nov 26, 1.09 on Nov 27), Keokuk (2.54 on Nov 26), Nauvoo (1.1 and 1.81), Warsaw (1.02 and 1.1) and Macomb (1.59 on Nov 30). On blast day, every water result was below 1. Before the blast, Hamilton read 1.36 and Warsaw 2.12, both flagged by the lab because lead was also in its blank, a clean sample it runs as a check. Lead was also reported before the blast at four other sites, up to 7.54. EPA says detected lead comes from background lead and normal variation. Its Dec 5 release describes one intake slightly above non-detect among 17 newly reported systems. We have not found Hamilton's 7.47 described in an EPA release. The data alone cannot show the cause.",
    "settle": "A statement from EPA, the lab's quality-control report, and more samples from the same places.",
    "s": [
-    "S52"
+    "S52",
+    "S54",
+    "S55"
    ]
   }
  ],
  "posts": [
   {
+   "d": "Dec 8, 2026",
+   "t": "EPA's water data grew and changed",
+   "b": "On Dec 5 EPA edited its water table. It now holds 241 results at 77 mapped places. Treated drinking water: no lead in any of the 57 samples at 30 plants. Untreated water: lead reported after the blast at five public water systems, now including Hamilton (7.47 micrograms per liter on Nov 26) and Macomb. EPA says detected lead is background and normal variation, and that its scientists conclude the blast was not a lead deposition event. EPA also moved, relabelled and removed some earlier results, and made its older water layer private. Our copies keep every version. Our site text lagged the new data from Dec 5 to Dec 8; see Corrections.",
+   "s": [
+    "S52",
+    "S54",
+    "S2"
+   ]
+  },
+  {
    "d": "Dec 3, 2026",
    "t": "EPA publishes water results with numbers",
-   "b": "Late on Dec 3 EPA published 145 water lab results, the first with actual values. Treated drinking water showed no lead in all 13 samples. In untreated source water, lead was reported in 5 samples after the blast at the Keokuk, Nauvoo and Warsaw public water systems (1.02 to 2.54 micrograms per liter), and in 2 samples before the blast. As of 10:30 p.m. on Dec 3 we had found no EPA statement about them. We do not know the cause and give no safety verdict. Every result is on the map and in the downloads.",
+   "b": "Late on Dec 3 EPA published 145 water lab results, the first with actual values. Treated drinking water showed no lead in all 13 samples. In untreated source water, lead was reported in 5 samples after the blast at the Keokuk, Nauvoo and Warsaw public water systems (1.02 to 2.54 micrograms per liter), and in 2 samples before the blast. As of 10:30 p.m. on Dec 3 we had found no EPA statement about them. We do not know the cause and give no safety verdict. Every result is on the map and in the downloads. (Superseded Dec 5, when EPA edited the table: see the Dec 8 post.)",
    "s": [
     "S52"
    ]
@@ -290,6 +304,10 @@
   }
  ],
  "changes": [
+  [
+   "Dec 8, 06:45",
+   "Updated for EPA's Dec 5 water data (241 results, five systems with untreated-water detections), EPA's Dec 5 conclusion (added to Fact check), the free soil sampling offer, and the older water layer going private."
+  ],
   [
    "Dec 4, 17:10",
    "Map colours changed: red now marks only the blast site. Soil is brown; water sites where lead was reported are amber. A one-line key shows on phones. Archive downloads now explain every file inside."
@@ -397,6 +415,10 @@
  ],
  "corrections": [
   [
+   "Dec 8, 2026",
+   "From Dec 5 to Dec 8 our map and downloads showed EPA's new water data while our written summary still described the Dec 3 version (145 results, three systems). Our checks flagged it but the site kept publishing. Fixed, and the site now says so on screen when this happens. EPA's Dec 5 edit also changed earlier results we described: the 7.54 before-blast reading we placed at Ottumwa is now at a site EPA gives no location for; the 1.62 at site 206 is now at East Lake Park; Keokuk now has an untreated result on blast day (below 1); and 12 results were relabelled between untreated and treated."
+  ],
+  [
    "Dec 4, 2026",
    "Team review round 2: Updates posts now carry source numbers. We reworded entries that stated as fact something we cannot know (for example \"EPA has not named its lab\" is now \"We have not found the lab's name in EPA's releases\"), labelled three of our own readings as ours, and attributed two timeline entries to EPA's statements. The Privacy text now lists everything the visit counter records."
   ],
@@ -442,7 +464,7 @@
   ],
   [
    "S2",
-   "EPA Region 7, water source results",
+   "EPA Region 7, water source results (older layer; answers \"Token Required\" since Dec 4, 2026)",
    "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Locations/FeatureServer/0",
    "water"
   ],
@@ -730,7 +752,7 @@
   ],
   [
    "S52",
-   "EPA Region 7: water lab results table (Prioirty_Water_Sample_Results) and water sampling locations, published Dec 3, 2026",
+   "EPA Region 7: water lab results table (Prioirty_Water_Sample_Results) and water sampling locations. First published Dec 3, 2026; edited Dec 5",
    "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Prioirty_Water_Sample_Results/FeatureServer/0",
    ""
   ],
@@ -738,6 +760,18 @@
    "S53",
    "EPA Region 7: Response Sample Data Viewer v6 (made public Dec 3, 2026)",
    "https://experience.arcgis.com/experience/c051ea464de847b48cca68e7aa2de850",
+   ""
+  ],
+  [
+   "S54",
+   "EPA news release, Dec 5, 2026: EPA scientists conclude the detonation was not a lead deposition event; new water data",
+   "https://www.epa.gov/node/301978",
+   ""
+  ],
+  [
+   "S55",
+   "EPA news release, Dec 3, 2026: NEW DATA SET: EPA releases robust water data set",
+   "https://www.epa.gov/newsreleases/new-data-set-epa-releases-robust-water-data-set-following-armys-controlled-detonation",
    ""
   ]
  ],
@@ -792,9 +826,10 @@
   },
   {
    "q": "What about city tap water?",
-   "a": "EPA's table shows no lead in treated water at the three plants where treated water was tested (Keokuk, Warsaw and Kirksville, Mo.). Other cities' plants have untreated-water results only. Results from taps in homes have not been released.",
+   "a": "EPA's table shows no lead in treated water at the 30 public water plants where it was tested after the blast. EPA says pre-blast sampling found two homes above its drinking-water action level; it expects the cause is household plumbing, and it gave those homeowners a water filter. Other results from taps in homes have not been released.",
    "s": [
-    "S52"
+    "S52",
+    "S55"
    ]
   },
   {
@@ -863,13 +898,13 @@
   }
  ],
  "progress": {
-  "collected": 3377,
+  "collected": 3486,
   "pre": 1634,
-  "post": 1743,
+  "post": 1852,
   "released": [
    [
     "Water",
-    145
+    241
    ],
    [
     "Air filters",
@@ -887,8 +922,8 @@
    "More air samples (canisters)"
   ],
   "s": [
-   "S34",
-   "S18",
+   "S55",
+   "S52",
    "S4",
    "S3"
   ],
@@ -993,7 +1028,7 @@
   {
    "d": "Nov 26",
    "c": "A second drinking-water round was sampled Nov 26.",
-   "f": "Now public: the Dec 3 table has 7 results from public water systems on Nov 26. They include three of the five untreated-water detections.",
+   "f": "The table now has 12 results from Nov 26, all at public water systems, with four untreated-water detections (Hamilton, Keokuk, Nauvoo, Warsaw).",
    "v": "ok",
    "s": [
     "S19",
@@ -1012,22 +1047,22 @@
   {
    "d": "Nov 28",
    "c": "No lead in 38 post-blast samples at public water supplies, plus 26 recreational.",
-   "f": "In the Dec 3 table all 78 results from blast day are non-detect (34 at public water systems, 44 at other surface-water sites), which does not match EPA's 38 and 26. Later rounds differ: 5 of the 28 results from Nov 26 to 29 report lead, all in untreated water.",
+   "f": "In the current table all 83 results from blast day are non-detect. Later rounds differ: 8 results from Nov 26 to 30 report lead, all in untreated water.",
    "v": "part",
    "s": [
-    "S7",
     "S18",
-    "S52"
+    "S52",
+    "S7"
    ]
   },
   {
    "d": "Nov 28",
    "c": "35 baseline water sources, all untreated and outside the plume.",
-   "f": "The Dec 3 table has 39 before-blast results at 27 locations, all untreated. It does not say which are inside the plume.",
+   "f": "The table now has 68 before-blast results at 54 locations, all untreated. It does not say which are inside the plume.",
    "v": "part",
    "s": [
-    "S7",
-    "S52"
+    "S52",
+    "S7"
    ]
   },
   {
@@ -1036,8 +1071,8 @@
    "f": "The table shows four before-blast readings above 1: 1.62 twice, 2.12 and 7.54. It has no 1.13 or 1.36, and 7.54 is above the range EPA gave.",
    "v": "part",
    "s": [
-    "S7",
-    "S52"
+    "S52",
+    "S7"
    ]
   },
   {
@@ -1131,6 +1166,26 @@
    "v": "ok",
    "s": [
     "S41"
+   ]
+  },
+  {
+   "c": "The detonation \"did not produce an increase of lead in air, soil, water, or dust outside of IAAAP.\" (Dec 5)",
+   "v": "part",
+   "f": "Public air and soil data show no rise EPA would flag. Lead was reported in untreated water at five systems after the blast; EPA attributes this to background lead and normal variation. EPA's dust results are not public, so the dust part cannot be checked.",
+   "s": [
+    "S54",
+    "S52",
+    "S1",
+    "S3"
+   ]
+  },
+  {
+   "c": "Only four samples from three locations had detectable lead in the water data. (Dec 3)",
+   "v": "no",
+   "f": "The table EPA published that evening (our copy of Dec 3, 10:17 p.m.) had seven unqualified detections: five after the blast at three systems and two before it.",
+   "s": [
+    "S55",
+    "S52"
    ]
   }
  ],
@@ -1322,11 +1377,12 @@
   {
    "who": "EPA and Army",
    "p": "Offer public water systems extra lead testing, and filters for customers of any system above the lead action level.",
-   "f": "EPA's Dec 3 table reports lead in untreated water at three public water systems after the blast, at most 2.54 micrograms per liter, and none in treated water. We have found no public statement on whether extra testing was offered.",
+   "f": "EPA's table reports lead in untreated water at five public water systems after the blast (at most 7.47 micrograms per liter) and none in treated water at 30 plants. EPA compares results with its 15 ppb action level. We have found no public statement on whether extra testing was offered to these systems.",
    "v": "wait",
    "s": [
     "S38",
-    "S52"
+    "S52",
+    "S54"
    ]
   }
  ],
@@ -1618,6 +1674,24 @@
    "k": "key"
   },
   {
+   "d": "Dec 4",
+   "t": "EPA's older water layer starts answering \"Token Required\" (not public). Our copies from Dec 3 and 4 keep it.",
+   "s": [
+    "S2"
+   ],
+   "k": ""
+  },
+  {
+   "d": "Dec 5",
+   "t": "EPA edits its water table: 27 new locations and 104 new results, including detections at Hamilton and Macomb. It says its scientists conclude the blast was not a lead deposition event, and offers free soil lead sampling for properties in Davis, Des Moines, Henry, Jefferson, Lee and Van Buren counties.",
+   "s": [
+    "S52",
+    "S54",
+    "S41"
+   ],
+   "k": "key"
+  },
+  {
    "d": "About Dec 25",
    "t": "The Army's report to EPA on where lead dust went is due (30 days after the blast).",
    "s": [
@@ -1697,7 +1771,7 @@
    {
     "t": "Before-the-event results are published",
     "v": "part",
-    "f": "Before-blast soil and water results are public. The water table's before-blast detections do not match the four EPA described on Nov 28.",
+    "f": "Before-blast soil and water results are public. Since EPA's Dec 5 edit, the four before-blast values EPA described on Nov 28 match four readings the lab flagged for its blank.",
     "s": [
      "S3",
      "S52",
@@ -1715,7 +1789,7 @@
    {
     "t": "Results are published for every sample collected",
     "v": "no",
-    "f": "301 of 3,377 samples have public lab results (EPA says it tested 61 air filters; 39 location-level results are public).",
+    "f": "397 of 3,486 samples have public lab results (EPA says it tested 61 air filters; 39 location-level results are public).",
     "s": [
      "S34"
     ]
@@ -1723,7 +1797,7 @@
    {
     "t": "The agency publishes its own log of changes",
     "v": "no",
-    "f": "Edit times are not included in the public data. Two water points moved between our captures; we found no public note of the change.",
+    "f": "Edit times are not included in the public data. Between Dec 3 and Dec 5 EPA moved, relabelled and removed water results without a public note we have found (see Corrections, Dec 8).",
     "s": [
      "S2"
     ]
