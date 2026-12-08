@@ -50,13 +50,16 @@
      "layer": "legacy",
      "label": "Water sampling spots (older list)",
      "csv": "exports/20261205T202850Z/water-sampling-spots-older-list.csv",
-     "rows": null,
+     "rows": 77,
      "bytes": 170,
      "utc": "2026-12-05T20:28:51+00:00",
      "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
      "changed": false,
      "new": false,
-     "delta": null
+     "delta": null,
+     "restricted": "Token Required (499)",
+     "restricted_since": "2026-12-04T22:44:39+00:00",
+     "from_capture": "20261204T041739Z"
     },
     {
      "file": "dust-rows.json",
@@ -89,13 +92,16 @@
      "layer": "water",
      "label": "Water results (older list, no numbers)",
      "csv": "exports/20261205T202850Z/water-results-older-list-no-numbers.csv",
-     "rows": null,
+     "rows": 69,
      "bytes": 170,
      "utc": "2026-12-05T20:28:51+00:00",
      "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
      "changed": false,
      "new": false,
-     "delta": null
+     "delta": null,
+     "restricted": "Token Required (499)",
+     "restricted_since": "2026-12-04T22:44:40+00:00",
+     "from_capture": "20261204T041739Z"
     },
     {
      "file": "cassette-rows.json",
@@ -150,7 +156,14 @@
      "delta": {
       "added": 27,
       "removed": 0,
-      "edited": 50
+      "edited": 50,
+      "fields": {
+       "ID": 50,
+       "Latitude": 50,
+       "LocationDescription": 37,
+       "Longitude": 50,
+       "__geometry__": 50
+      }
      }
     },
     {
@@ -167,17 +180,27 @@
      "delta": {
       "added": 105,
       "removed": 8,
-      "edited": 21
+      "edited": 16,
+      "fields": {
+       "Location_ID": 4,
+       "Activity": 12
+      }
      }
     }
    ],
-   "summary": "Water sampling sites: 27 added, 50 edited; Water lab results: 105 added, 8 removed, 21 edited; The agency edited the settings of its public data viewer.",
+   "summary": "Water sampling sites: 27 added, 50 edited (50 ID changed; 50 map position changed; 37 LocationDescription changed); Water lab results: 105 added, 8 removed, 16 edited (12 relabelled untreated/treated: Raw\u2192Finished \u00d711, Finished\u2192Raw; 4 moved to another location: 145\u219256, 206\u219246, 202\u219260, IA0400900\u219262); The agency edited the settings of its public data viewer.",
    "zip": "exports/capture-20261205T202850Z.zip",
-   "zip_bytes": 194798,
+   "zip_bytes": 204113,
    "changed": [
     "waterloc2",
     "watertable"
    ],
+   "went_private": [],
+   "restricted_layers": {
+    "legacy": "2026-12-04T22:44:39+00:00",
+    "water": "2026-12-04T22:44:40+00:00"
+   },
+   "changes_csv": "exports/20261205T202850Z/what-changed.csv",
    "first": false
   },
   {
@@ -230,13 +253,16 @@
      "layer": "legacy",
      "label": "Water sampling spots (older list)",
      "csv": "exports/20261205T074422Z/water-sampling-spots-older-list.csv",
-     "rows": null,
+     "rows": 77,
      "bytes": 170,
      "utc": "2026-12-05T07:44:23+00:00",
      "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
      "changed": false,
      "new": false,
-     "delta": null
+     "delta": null,
+     "restricted": "Token Required (499)",
+     "restricted_since": "2026-12-04T22:44:39+00:00",
+     "from_capture": "20261204T041739Z"
     },
     {
      "file": "dust-rows.json",
@@ -269,13 +295,16 @@
      "layer": "water",
      "label": "Water results (older list, no numbers)",
      "csv": "exports/20261205T074422Z/water-results-older-list-no-numbers.csv",
-     "rows": null,
+     "rows": 69,
      "bytes": 170,
      "utc": "2026-12-05T07:44:24+00:00",
      "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
      "changed": false,
      "new": false,
-     "delta": null
+     "delta": null,
+     "restricted": "Token Required (499)",
+     "restricted_since": "2026-12-04T22:44:40+00:00",
+     "from_capture": "20261204T041739Z"
     },
     {
      "file": "cassette-rows.json",
@@ -343,16 +372,23 @@
      "delta": {
       "added": 0,
       "removed": 1,
-      "edited": 0
+      "edited": 0,
+      "fields": {}
      }
     }
    ],
    "summary": "Water lab results: 1 removed.",
    "zip": "exports/capture-20261205T074422Z.zip",
-   "zip_bytes": 183455,
+   "zip_bytes": 187089,
    "changed": [
     "watertable"
    ],
+   "went_private": [],
+   "restricted_layers": {
+    "legacy": "2026-12-04T22:44:39+00:00",
+    "water": "2026-12-04T22:44:40+00:00"
+   },
+   "changes_csv": "exports/20261205T074422Z/what-changed.csv",
    "first": false
   },
   {
@@ -405,17 +441,16 @@
      "layer": "legacy",
      "label": "Water sampling spots (older list)",
      "csv": "exports/20261204T224437Z/water-sampling-spots-older-list.csv",
-     "rows": null,
+     "rows": 77,
      "bytes": 170,
      "utc": "2026-12-04T22:44:39+00:00",
      "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
-     "changed": true,
+     "changed": false,
      "new": false,
-     "delta": {
-      "added": 0,
-      "removed": 77,
-      "edited": 0
-     }
+     "delta": null,
+     "restricted": "Token Required (499)",
+     "restricted_since": "2026-12-04T22:44:39+00:00",
+     "from_capture": "20261204T041739Z"
     },
     {
      "file": "dust-rows.json",
@@ -448,17 +483,16 @@
      "layer": "water",
      "label": "Water results (older list, no numbers)",
      "csv": "exports/20261204T224437Z/water-results-older-list-no-numbers.csv",
-     "rows": null,
+     "rows": 69,
      "bytes": 170,
      "utc": "2026-12-04T22:44:40+00:00",
      "sha": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
-     "changed": true,
+     "changed": false,
      "new": false,
-     "delta": {
-      "added": 0,
-      "removed": 69,
-      "edited": 0
-     }
+     "delta": null,
+     "restricted": "Token Required (499)",
+     "restricted_since": "2026-12-04T22:44:40+00:00",
+     "from_capture": "20261204T041739Z"
     },
     {
      "file": "cassette-rows.json",
@@ -526,13 +560,19 @@
      "delta": null
     }
    ],
-   "summary": "Water sampling spots (older list): 77 removed; Water results (older list, no numbers): 69 removed; The agency edited the settings of its public data viewer.",
+   "summary": "Water sampling spots (older list) became private (Token Required); we keep the last public copy; Water results (older list, no numbers) became private (Token Required); we keep the last public copy; The agency edited the settings of its public data viewer.",
    "zip": "exports/capture-20261204T224437Z.zip",
-   "zip_bytes": 183491,
-   "changed": [
+   "zip_bytes": 186607,
+   "changed": [],
+   "went_private": [
     "legacy",
     "water"
    ],
+   "restricted_layers": {
+    "legacy": "2026-12-04T22:44:39+00:00",
+    "water": "2026-12-04T22:44:40+00:00"
+   },
+   "changes_csv": null,
    "first": false
   },
   {
@@ -705,6 +745,9 @@
     "waterloc2",
     "watertable"
    ],
+   "went_private": [],
+   "restricted_layers": {},
+   "changes_csv": null,
    "first": false
   },
   {
@@ -848,6 +891,9 @@
    "zip": "exports/capture-20261204T002144Z.zip",
    "zip_bytes": 168091,
    "changed": [],
+   "went_private": [],
+   "restricted_layers": {},
+   "changes_csv": null,
    "first": false
   },
   {
@@ -991,6 +1037,9 @@
    "zip": "exports/capture-20261203T105040Z.zip",
    "zip_bytes": 146823,
    "changed": [],
+   "went_private": [],
+   "restricted_layers": {},
+   "changes_csv": null,
    "first": true
   }
  ]

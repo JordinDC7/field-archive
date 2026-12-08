@@ -83,7 +83,7 @@
   "claimsTitle": "EPA's statements vs EPA's data",
   "claimsIntro": "We tested {n} public EPA statements against EPA's own data files. Most of the numbers hold up.",
   "defaultWho": "EPA",
-  "claimsNote": "Statements are paraphrased from EPA news releases and its dashboard, Nov 25 – Dec 2.",
+  "claimsNote": "Statements are quoted or paraphrased from EPA news releases and its dashboard, Nov 25 – Dec 5. The numbers after each finding are its sources.",
   "claimsSources": [
    "S7",
    "S8",

@@ -1,0 +1,394 @@
+﻿dataset,key,change,field,old,new
+Water sampling sites,49,added,,,"{""Latitude"": 41.1887568, ""LocationDescription"": ""Lake Darling "", ""LocationType"": ""SW"", ""Location_ID"": ""49"", ""Longitude"": -91.8894632}"
+Water sampling sites,52,added,,,"{""Latitude"": 41.7254485, ""LocationDescription"": ""Coralville Lake "", ""LocationType"": ""SW"", ""Location_ID"": ""52"", ""Longitude"": -91.5315581}"
+Water sampling sites,53,added,,,"{""Latitude"": 41.5235389, ""LocationDescription"": ""West Lake "", ""LocationType"": ""SW"", ""Location_ID"": ""53"", ""Longitude"": -90.6756398}"
+Water sampling sites,54,added,,,"{""Latitude"": 41.1998161, ""LocationDescription"": ""Lake Odessa "", ""LocationType"": ""SW"", ""Location_ID"": ""54"", ""Longitude"": -91.1138525}"
+Water sampling sites,57,added,,,"{""Latitude"": 40.9882858, ""LocationDescription"": ""Lake Storey "", ""LocationType"": ""SW"", ""Location_ID"": ""57"", ""Longitude"": -90.3835714}"
+Water sampling sites,58,added,,,"{""Latitude"": 40.5743994, ""LocationDescription"": ""Canton Lake"", ""LocationType"": ""SW"", ""Location_ID"": ""58"", ""Longitude"": -89.9861551}"
+Water sampling sites,60,added,,,"{""Latitude"": 41.4312017, ""LocationDescription"": ""Lake George "", ""LocationType"": ""SW"", ""Location_ID"": ""60"", ""Longitude"": -90.8296022}"
+Water sampling sites,61,added,,,"{""Latitude"": 40.4568696, ""LocationDescription"": ""Argyle Lake "", ""LocationType"": ""SW"", ""Location_ID"": ""61"", ""Longitude"": -90.7982464}"
+Water sampling sites,62,added,,,"{""Latitude"": 40.5930142, ""LocationDescription"": ""La Harpe Reservoir "", ""LocationType"": ""SW"", ""Location_ID"": ""62"", ""Longitude"": -90.9609806}"
+Water sampling sites,63,added,,,"{""Latitude"": 40.4239783, ""LocationDescription"": ""Carthage Lake "", ""LocationType"": ""SW"", ""Location_ID"": ""63"", ""Longitude"": -91.1529521}"
+Water sampling sites,IA5225079,added,,,"{""Latitude"": 41.65456154, ""LocationDescription"": ""Iowa City Water Department Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IA5225079"", ""Longitude"": -91.52840213}"
+Water sampling sites,IA5225101,added,,,"{""Latitude"": 41.66300015, ""LocationDescription"": ""University Water System Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IA5225101"", ""Longitude"": -91.56513322}"
+Water sampling sites,IA8222001,added,,,"{""Latitude"": 41.55458741, ""LocationDescription"": ""Iowa-American Water CO-Davenport Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IA8222001"", ""Longitude"": -90.55672224}"
+Water sampling sites,IL0010650,added,,,"{""Latitude"": 39.93924682, ""LocationDescription"": ""Quincy Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL0010650"", ""Longitude"": -91.37978406}"
+Water sampling sites,IL0570950,added,,,"{""Latitude"": 40.29598782, ""LocationDescription"": ""Vermont Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL0570950"", ""Longitude"": -90.43111058}"
+Water sampling sites,IL1090100,added,,,"{""Latitude"": 40.55422733, ""LocationDescription"": ""Blandinsville Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1090100"", ""Longitude"": -90.8678726}"
+Water sampling sites,IL1090350,added,,,"{""Latitude"": 40.46032732, ""LocationDescription"": ""Macomb Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1090350"", ""Longitude"": -90.6754517}"
+Water sampling sites,IL1370200,added,,,"{""Latitude"": 39.73047247, ""LocationDescription"": ""Jacksonville Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1370200"", ""Longitude"": -90.23588285}"
+Water sampling sites,IL1435030,added,,,"{""Latitude"": 40.74268955, ""LocationDescription"": ""IL American-Peoria Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1435030"", ""Longitude"": -89.63327653}"
+Water sampling sites,IL1610250,added,,,"{""Latitude"": 41.50942853, ""LocationDescription"": ""East Moline Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1610250"", ""Longitude"": -90.43145726}"
+Water sampling sites,IL1610450,added,,,"{""Latitude"": 41.4865814, ""LocationDescription"": ""Moline Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1610450"", ""Longitude"": -90.49388988}"
+Water sampling sites,IL1610650,added,,,"{""Latitude"": 41.47639344, ""LocationDescription"": ""Rock Island Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1610650"", ""Longitude"": -90.5758275}"
+Water sampling sites,IL1615387,added,,,"{""Latitude"": 41.52214508, ""LocationDescription"": ""Rock Island Arsenal, US Army Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""IL1615387"", ""Longitude"": -90.54446982}"
+Water sampling sites,MO2010093,added,,,"{""Latitude"": 39.3420057, ""LocationDescription"": ""Bowling Green Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""MO2010093"", ""Longitude"": -91.19584207}"
+Water sampling sites,MO2010344,added,,,"{""Latitude"": 39.70738486, ""LocationDescription"": ""Hannibal Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""MO2010344"", ""Longitude"": -91.38616966}"
+Water sampling sites,MO2010479,added,,,"{""Latitude"": 39.44332896, ""LocationDescription"": ""Louisiana Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""MO2010479"", ""Longitude"": -91.06390615}"
+Water sampling sites,MO2010812,added,,,"{""Latitude"": 39.30603809, ""LocationDescription"": ""Vandalia Public Water System"", ""LocationType"": ""PW"", ""Location_ID"": ""MO2010812"", ""Longitude"": -91.48997995}"
+Water sampling sites,143,edited,ID,1,
+Water sampling sites,143,edited,Latitude,40.63,40.632193
+Water sampling sites,143,edited,LocationDescription,,North Fabius Lake
+Water sampling sites,143,edited,Longitude,-92.52,-92.523422
+Water sampling sites,143,edited,__geometry__,"{""x"": -92.51999999999998, ""y"": 40.63000000000005}","{""x"": -92.52342199999998, ""y"": 40.63219300000003}"
+Water sampling sites,144,edited,ID,2,
+Water sampling sites,144,edited,Latitude,40.77,40.766803
+Water sampling sites,144,edited,LocationDescription,,Fox River
+Water sampling sites,144,edited,Longitude,-92.4,-92.404562
+Water sampling sites,144,edited,__geometry__,"{""x"": -92.39999999999998, ""y"": 40.77000000000004}","{""x"": -92.40456199999994, ""y"": 40.76680300000004}"
+Water sampling sites,145,edited,ID,3,
+Water sampling sites,145,edited,Latitude,40.72,40.718391
+Water sampling sites,145,edited,LocationDescription,,Des Moines River
+Water sampling sites,145,edited,Longitude,-91.99,-91.98791
+Water sampling sites,145,edited,__geometry__,"{""x"": -91.98999999999995, ""y"": 40.72000000000003}","{""x"": -91.98790999999994, ""y"": 40.718391000000054}"
+Water sampling sites,146,edited,ID,4,
+Water sampling sites,146,edited,Latitude,40.42,40.418439
+Water sampling sites,146,edited,LocationDescription,,Chariton River
+Water sampling sites,146,edited,Longitude,-92.67,-92.671592
+Water sampling sites,146,edited,__geometry__,"{""x"": -92.66999999999996, ""y"": 40.42000000000007}","{""x"": -92.67159199999998, ""y"": 40.418439000000035}"
+Water sampling sites,153,edited,ID,5,
+Water sampling sites,153,edited,Latitude,40.83,40.8286151
+Water sampling sites,153,edited,LocationDescription,,Cedar Creek
+Water sampling sites,153,edited,Longitude,-91.38,-91.3817785
+Water sampling sites,153,edited,__geometry__,"{""x"": -91.37999999999994, ""y"": 40.83000000000004}","{""x"": -91.38177849999994, ""y"": 40.828615100000036}"
+Water sampling sites,155,edited,ID,6,
+Water sampling sites,155,edited,Latitude,40.79,40.791858
+Water sampling sites,155,edited,LocationDescription,,Skunk River; 280th Ave
+Water sampling sites,155,edited,Longitude,-91.37,-91.367106
+Water sampling sites,155,edited,__geometry__,"{""x"": -91.36999999999995, ""y"": 40.79000000000008}","{""x"": -91.36710599999998, ""y"": 40.79185800000005}"
+Water sampling sites,156,edited,ID,7,
+Water sampling sites,156,edited,Latitude,40.75,40.7539
+Water sampling sites,156,edited,LocationDescription,,Skunk River
+Water sampling sites,156,edited,Longitude,-91.28,-91.275334
+Water sampling sites,156,edited,__geometry__,"{""x"": -91.27999999999997, ""y"": 40.75000000000006}","{""x"": -91.27533399999999, ""y"": 40.753900000000044}"
+Water sampling sites,162,edited,ID,8,
+Water sampling sites,162,edited,Latitude,40.7,40.6971626
+Water sampling sites,162,edited,LocationDescription,,Bonnell Creek
+Water sampling sites,162,edited,Longitude,-91.57,-91.5677107
+Water sampling sites,162,edited,__geometry__,"{""x"": -91.56999999999994, ""y"": 40.700000000000045}","{""x"": -91.56771069999996, ""y"": 40.69716260000007}"
+Water sampling sites,169,edited,ID,9,
+Water sampling sites,169,edited,Latitude,40.63,40.62727
+Water sampling sites,169,edited,LocationDescription,,Lick Creek
+Water sampling sites,169,edited,Longitude,-91.68,-91.68374
+Water sampling sites,169,edited,__geometry__,"{""x"": -91.67999999999995, ""y"": 40.63000000000005}","{""x"": -91.68373999999994, ""y"": 40.62727000000007}"
+Water sampling sites,177,edited,ID,10,
+Water sampling sites,177,edited,Latitude,40.64,40.640469
+Water sampling sites,177,edited,LocationDescription,,Des Moines River
+Water sampling sites,177,edited,Longitude,-91.75,-91.745259
+Water sampling sites,177,edited,__geometry__,"{""x"": -91.74999999999994, ""y"": 40.64000000000004}","{""x"": -91.74525899999998, ""y"": 40.64046900000005}"
+Water sampling sites,179,edited,ID,11,
+Water sampling sites,179,edited,Latitude,40.59,40.5904477
+Water sampling sites,179,edited,LocationDescription,,Sugar Creek
+Water sampling sites,179,edited,Longitude,-91.58,-91.5839611
+Water sampling sites,179,edited,__geometry__,"{""x"": -91.57999999999998, ""y"": 40.59000000000003}","{""x"": -91.58396109999995, ""y"": 40.59044770000003}"
+Water sampling sites,192,edited,ID,12,
+Water sampling sites,192,edited,Latitude,40.75,40.74963906
+Water sampling sites,192,edited,LocationDescription,,Long Creek
+Water sampling sites,192,edited,Longitude,-91.24,-91.24290253
+Water sampling sites,192,edited,__geometry__,"{""x"": -91.23999999999995, ""y"": 40.75000000000006}","{""x"": -91.24290252999998, ""y"": 40.74963906000005}"
+Water sampling sites,201,edited,ID,13,
+Water sampling sites,201,edited,Latitude,40.66,40.65913
+Water sampling sites,201,edited,LocationDescription,,Fox River
+Water sampling sites,201,edited,Longitude,-92.06,-92.06139
+Water sampling sites,201,edited,__geometry__,"{""x"": -92.05999999999995, ""y"": 40.660000000000025}","{""x"": -92.06138999999996, ""y"": 40.65913000000006}"
+Water sampling sites,202,edited,ID,14,
+Water sampling sites,202,edited,Latitude,40.46,40.4612
+Water sampling sites,202,edited,LocationDescription,,Des Moines River
+Water sampling sites,202,edited,Longitude,-91.57,-91.5671
+Water sampling sites,202,edited,__geometry__,"{""x"": -91.56999999999994, ""y"": 40.460000000000036}","{""x"": -91.56709999999998, ""y"": 40.461200000000076}"
+Water sampling sites,203,edited,ID,15,
+Water sampling sites,203,edited,Latitude,40.59,40.5904
+Water sampling sites,203,edited,LocationDescription,,Sugar Creek
+Water sampling sites,203,edited,Longitude,-91.58,-91.5841
+Water sampling sites,203,edited,__geometry__,"{""x"": -91.57999999999998, ""y"": 40.59000000000003}","{""x"": -91.58409999999998, ""y"": 40.590400000000045}"
+Water sampling sites,205,edited,ID,16,
+Water sampling sites,205,edited,Latitude,40.75,40.75367
+Water sampling sites,205,edited,LocationDescription,,Skunk River
+Water sampling sites,205,edited,Longitude,-91.28,-91.27543
+Water sampling sites,205,edited,__geometry__,"{""x"": -91.27999999999997, ""y"": 40.75000000000006}","{""x"": -91.27542999999997, ""y"": 40.75367000000006}"
+Water sampling sites,206,edited,ID,17,
+Water sampling sites,206,edited,Latitude,40.64,40.6389
+Water sampling sites,206,edited,LocationDescription,,Des Moines River
+Water sampling sites,206,edited,Longitude,-91.74,-91.7439
+Water sampling sites,206,edited,__geometry__,"{""x"": -91.73999999999995, ""y"": 40.64000000000004}","{""x"": -91.74389999999994, ""y"": 40.638900000000035}"
+Water sampling sites,207,edited,ID,18,
+Water sampling sites,207,edited,Latitude,40.64,40.63638
+Water sampling sites,207,edited,LocationDescription,,Big Indian Creek
+Water sampling sites,207,edited,Longitude,-91.8,-91.8011
+Water sampling sites,207,edited,__geometry__,"{""x"": -91.79999999999995, ""y"": 40.64000000000004}","{""x"": -91.80109999999996, ""y"": 40.63638000000003}"
+Water sampling sites,209,edited,ID,19,
+Water sampling sites,209,edited,Latitude,40.61,40.61354
+Water sampling sites,209,edited,LocationDescription,,Little Rollins Creek
+Water sampling sites,209,edited,Longitude,-91.77,-91.7662
+Water sampling sites,209,edited,__geometry__,"{""x"": -91.76999999999998, ""y"": 40.61000000000007}","{""x"": -91.76619999999997, ""y"": 40.61354000000006}"
+Water sampling sites,210,edited,ID,20,
+Water sampling sites,210,edited,Latitude,40.7,40.6983
+Water sampling sites,210,edited,LocationDescription,,Honey Creek
+Water sampling sites,210,edited,Longitude,-91.81,-91.8065
+Water sampling sites,210,edited,__geometry__,"{""x"": -91.80999999999995, ""y"": 40.700000000000045}","{""x"": -91.80649999999997, ""y"": 40.698300000000074}"
+Water sampling sites,212,edited,ID,21,
+Water sampling sites,212,edited,Latitude,40.7,40.6962
+Water sampling sites,212,edited,LocationDescription,,Lost Creek
+Water sampling sites,212,edited,Longitude,-91.25,-91.2484
+Water sampling sites,212,edited,__geometry__,"{""x"": -91.24999999999994, ""y"": 40.700000000000045}","{""x"": -91.24839999999995, ""y"": 40.69620000000003}"
+Water sampling sites,213,edited,ID,22,
+Water sampling sites,213,edited,Latitude,40.77,40.77079
+Water sampling sites,213,edited,LocationDescription,,Spring Creek
+Water sampling sites,213,edited,Longitude,-91.19,-91.1857
+Water sampling sites,213,edited,__geometry__,"{""x"": -91.18999999999994, ""y"": 40.77000000000004}","{""x"": -91.18569999999994, ""y"": 40.770790000000034}"
+Water sampling sites,221,edited,ID,23,
+Water sampling sites,221,edited,Latitude,40.79,40.79018296
+Water sampling sites,221,edited,LocationDescription,,Chariton River
+Water sampling sites,221,edited,Longitude,-92.86,-92.85811209
+Water sampling sites,221,edited,__geometry__,"{""x"": -92.85999999999996, ""y"": 40.79000000000008}","{""x"": -92.85811208999996, ""y"": 40.79018296000004}"
+Water sampling sites,43,edited,ID,24,
+Water sampling sites,43,edited,Latitude,40.83,40.8282077
+Water sampling sites,43,edited,LocationDescription,,Lake Geode
+Water sampling sites,43,edited,Longitude,-91.38,-91.3846862
+Water sampling sites,43,edited,__geometry__,"{""x"": -91.37999999999994, ""y"": 40.83000000000004}","{""x"": -91.38468619999998, ""y"": 40.828207700000064}"
+Water sampling sites,44,edited,ID,25,
+Water sampling sites,44,edited,Latitude,40.95,40.9526249
+Water sampling sites,44,edited,LocationDescription,,Big Hollow Lake
+Water sampling sites,44,edited,Longitude,-91.22,-91.2224727
+Water sampling sites,44,edited,__geometry__,"{""x"": -91.21999999999997, ""y"": 40.950000000000045}","{""x"": -91.22247269999997, ""y"": 40.952624900000046}"
+Water sampling sites,45,edited,ID,26,
+Water sampling sites,45,edited,Latitude,40.64,40.6435405
+Water sampling sites,45,edited,LocationDescription,,Wilson Lake 
+Water sampling sites,45,edited,Longitude,-91.49,-91.4889388
+Water sampling sites,45,edited,__geometry__,"{""x"": -91.48999999999995, ""y"": 40.64000000000004}","{""x"": -91.48893879999997, ""y"": 40.64354050000003}"
+Water sampling sites,46,edited,ID,27,
+Water sampling sites,46,edited,Latitude,40.95,40.9478387
+Water sampling sites,46,edited,LocationDescription,,East Lake Park 
+Water sampling sites,46,edited,Longitude,-91.52,-91.5187703
+Water sampling sites,46,edited,__geometry__,"{""x"": -91.51999999999998, ""y"": 40.950000000000045}","{""x"": -91.51877029999997, ""y"": 40.947838700000034}"
+Water sampling sites,48,edited,ID,28,
+Water sampling sites,48,edited,Latitude,40.63,40.6314907
+Water sampling sites,48,edited,LocationDescription,,Indian Lake 
+Water sampling sites,48,edited,Longitude,-91.75,-91.7513565
+Water sampling sites,48,edited,__geometry__,"{""x"": -91.74999999999994, ""y"": 40.63000000000005}","{""x"": -91.75135649999999, ""y"": 40.63149070000003}"
+Water sampling sites,50,edited,ID,29,
+Water sampling sites,50,edited,Latitude,40.69,40.6873285
+Water sampling sites,50,edited,LocationDescription,,Lake Sugema 
+Water sampling sites,50,edited,Longitude,-91.99,-91.9939023
+Water sampling sites,50,edited,__geometry__,"{""x"": -91.98999999999995, ""y"": 40.690000000000055}","{""x"": -91.99390229999995, ""y"": 40.687328500000035}"
+Water sampling sites,55,edited,ID,30,
+Water sampling sites,55,edited,Latitude,40.71,40.7138971
+Water sampling sites,55,edited,LocationDescription,,Chatfield Lake / PollMiller Park 
+Water sampling sites,55,edited,Longitude,-91.44,-91.4372626
+Water sampling sites,55,edited,__geometry__,"{""x"": -91.43999999999994, ""y"": 40.710000000000036}","{""x"": -91.43726259999994, ""y"": 40.713897100000054}"
+Water sampling sites,56,edited,ID,31,
+Water sampling sites,56,edited,Latitude,40.85,40.8541128
+Water sampling sites,56,edited,LocationDescription,,Gladstone 
+Water sampling sites,56,edited,Longitude,-90.98,-90.9779813
+Water sampling sites,56,edited,__geometry__,"{""x"": -90.97999999999996, ""y"": 40.85000000000008}","{""x"": -90.97798129999995, ""y"": 40.85411280000005}"
+Water sampling sites,64,edited,ID,32,
+Water sampling sites,64,edited,Latitude,40.55,40.5453462
+Water sampling sites,64,edited,LocationDescription,,Lake Horton 
+Water sampling sites,64,edited,Longitude,-91.38,-91.3817887
+Water sampling sites,64,edited,__geometry__,"{""x"": -91.37999999999994, ""y"": 40.55000000000007}","{""x"": -91.38178869999996, ""y"": 40.54534620000004}"
+Water sampling sites,65,edited,ID,33,
+Water sampling sites,65,edited,Latitude,40.44,40.44178
+Water sampling sites,65,edited,LocationDescription,,Lake Showme
+Water sampling sites,65,edited,Longitude,-92.22,-92.219925
+Water sampling sites,65,edited,__geometry__,"{""x"": -92.21999999999997, ""y"": 40.440000000000055}","{""x"": -92.21992499999999, ""y"": 40.44178000000005}"
+Water sampling sites,66,edited,ID,34,
+Water sampling sites,66,edited,Latitude,40.01,40.0078339
+Water sampling sites,66,edited,LocationDescription,,Henry Sever Lake 
+Water sampling sites,66,edited,Longitude,-91.97,-91.9745493
+Water sampling sites,66,edited,__geometry__,"{""x"": -91.96999999999997, ""y"": 40.01000000000005}","{""x"": -91.97454929999998, ""y"": 40.00783390000004}"
+Water sampling sites,67,edited,ID,35,
+Water sampling sites,67,edited,Latitude,40.09,40.0919375
+Water sampling sites,67,edited,LocationDescription,,LaBelle Lake 
+Water sampling sites,67,edited,Longitude,-91.9,-91.8979151
+Water sampling sites,67,edited,__geometry__,"{""x"": -91.89999999999998, ""y"": 40.09000000000003}","{""x"": -91.89791509999998, ""y"": 40.09193750000003}"
+Water sampling sites,68,edited,ID,36,
+Water sampling sites,68,edited,Latitude,40,40.0000234
+Water sampling sites,68,edited,LocationDescription,,Wakonda Lake 
+Water sampling sites,68,edited,Longitude,-91.52,-91.5197362
+Water sampling sites,68,edited,__geometry__,"{""x"": -91.51999999999998, ""y"": 40.00000000000006}","{""x"": -91.51973619999995, ""y"": 40.00002340000003}"
+Water sampling sites,69,edited,ID,37,
+Water sampling sites,69,edited,Latitude,40.5,40.5025087
+Water sampling sites,69,edited,LocationDescription,, Fox Valley Lake 
+Water sampling sites,69,edited,Longitude,-91.77,-91.7699302
+Water sampling sites,69,edited,__geometry__,"{""x"": -91.76999999999998, ""y"": 40.50000000000006}","{""x"": -91.76993019999998, ""y"": 40.50250870000008}"
+Water sampling sites,IA0400900,edited,ID,38,
+Water sampling sites,IA0400900,edited,Latitude,40.84,40.83972095
+Water sampling sites,IA0400900,edited,Longitude,-92.8,-92.80493106
+Water sampling sites,IA0400900,edited,__geometry__,"{""x"": -92.79999999999995, ""y"": 40.84000000000003}","{""x"": -92.80493105999994, ""y"": 40.83972095000007}"
+Water sampling sites,IA2909053,edited,ID,39,
+Water sampling sites,IA2909053,edited,Latitude,40.81,40.80953368
+Water sampling sites,IA2909053,edited,Longitude,-91.13,-91.12566981
+Water sampling sites,IA2909053,edited,__geometry__,"{""x"": -91.12999999999994, ""y"": 40.81000000000006}","{""x"": -91.12566980999998, ""y"": 40.80953368000007}"
+Water sampling sites,IA5640019,edited,ID,40,
+Water sampling sites,IA5640019,edited,Latitude,40.42,40.415186
+Water sampling sites,IA5640019,edited,Longitude,-91.4,-91.40176216
+Water sampling sites,IA5640019,edited,__geometry__,"{""x"": -91.39999999999998, ""y"": 40.42000000000007}","{""x"": -91.40176215999998, ""y"": 40.41518600000006}"
+Water sampling sites,IA9083012,edited,ID,41,
+Water sampling sites,IA9083012,edited,Latitude,41.03,41.02825192
+Water sampling sites,IA9083012,edited,Longitude,-92.42,-92.41677664
+Water sampling sites,IA9083012,edited,__geometry__,"{""x"": -92.41999999999996, ""y"": 41.03000000000003}","{""x"": -92.41677663999997, ""y"": 41.02825192000006}"
+Water sampling sites,IL0670400,edited,ID,42,
+Water sampling sites,IL0670400,edited,Latitude,40.39,40.39466611
+Water sampling sites,IL0670400,edited,Longitude,-91.34,-91.34047536
+Water sampling sites,IL0670400,edited,__geometry__,"{""x"": -91.33999999999997, ""y"": 40.39000000000004}","{""x"": -91.34047535999997, ""y"": 40.39466611000006}"
+Water sampling sites,IL0670500,edited,ID,43,
+Water sampling sites,IL0670500,edited,Latitude,40.54,40.54474183
+Water sampling sites,IL0670500,edited,Longitude,-91.39,-91.38777109
+Water sampling sites,IL0670500,edited,__geometry__,"{""x"": -91.38999999999999, ""y"": 40.54000000000008}","{""x"": -91.38777108999994, ""y"": 40.54474183000008}"
+Water sampling sites,IL0670650,edited,ID,44,
+Water sampling sites,IL0670650,edited,Latitude,40.35,40.3499732
+Water sampling sites,IL0670650,edited,Longitude,-91.44,-91.4357318
+Water sampling sites,IL0670650,edited,__geometry__,"{""x"": -91.43999999999994, ""y"": 40.35000000000008}","{""x"": -91.43573179999999, ""y"": 40.34997320000008}"
+Water sampling sites,MO2010429,edited,ID,45,
+Water sampling sites,MO2010429,edited,Latitude,40.2,40.19827944
+Water sampling sites,MO2010429,edited,Longitude,-92.58,-92.5800051
+Water sampling sites,MO2010429,edited,__geometry__,"{""x"": -92.57999999999998, ""y"": 40.200000000000045}","{""x"": -92.58000509999994, ""y"": 40.19827944000008}"
+Water sampling sites,MO2010487,edited,ID,46,
+Water sampling sites,MO2010487,edited,Latitude,39.74,39.7393475
+Water sampling sites,MO2010487,edited,Longitude,-92.47,-92.47043701
+Water sampling sites,MO2010487,edited,__geometry__,"{""x"": -92.46999999999997, ""y"": 39.740000000000066}","{""x"": -92.47043700999996, ""y"": 39.739347500000065}"
+Water sampling sites,MO2010513,edited,ID,47,
+Water sampling sites,MO2010513,edited,Latitude,40.46,40.46131578
+Water sampling sites,MO2010513,edited,Longitude,-92.17,-92.17012299
+Water sampling sites,MO2010513,edited,__geometry__,"{""x"": -92.16999999999996, ""y"": 40.460000000000036}","{""x"": -92.17012298999998, ""y"": 40.461315780000064}"
+Water sampling sites,MO2010538,edited,ID,48,
+Water sampling sites,MO2010538,edited,Latitude,39.65,39.65463429
+Water sampling sites,MO2010538,edited,Longitude,-91.73,-91.73149129
+Water sampling sites,MO2010538,edited,__geometry__,"{""x"": -91.72999999999996, ""y"": 39.650000000000034}","{""x"": -91.73149128999995, ""y"": 39.65463429000005}"
+Water sampling sites,MO2010736,edited,ID,49,
+Water sampling sites,MO2010736,edited,Latitude,39.69,39.69259128
+Water sampling sites,MO2010736,edited,Longitude,-92.04,-92.03853731
+Water sampling sites,MO2010736,edited,__geometry__,"{""x"": -92.03999999999996, ""y"": 39.690000000000055}","{""x"": -92.03853730999998, ""y"": 39.692591280000045}"
+Water sampling sites,MO2020421,edited,ID,50,
+Water sampling sites,MO2020421,edited,Latitude,39.54,39.5425939
+Water sampling sites,MO2020421,edited,Longitude,-91.85,-91.84921271
+Water sampling sites,MO2020421,edited,__geometry__,"{""x"": -91.84999999999997, ""y"": 39.54000000000008}","{""x"": -91.84921270999996, ""y"": 39.54259390000004}"
+Water lab results,2600620-06,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""57"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-06"", ""Units"": ""ug/L""}"
+Water lab results,2600620-07,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""61"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-07"", ""Units"": ""ug/L""}"
+Water lab results,2600620-08,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""63"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-08"", ""Units"": ""ug/L""}"
+Water lab results,2600620-21,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""49"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": null, ""Result"": 1.01, ""Sample_ID"": ""2600620-21"", ""Units"": ""ug/L""}"
+Water lab results,2600620-23,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""52"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-23"", ""Units"": ""ug/L""}"
+Water lab results,2600620-24,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""53"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-24"", ""Units"": ""ug/L""}"
+Water lab results,2600620-26,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""54"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": null, ""Result"": 1.35, ""Sample_ID"": ""2600620-26"", ""Units"": ""ug/L""}"
+Water lab results,2600620-27,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""44"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-27"", ""Units"": ""ug/L""}"
+Water lab results,2600624-03,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""MO2010344"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-03"", ""Units"": ""ug/L""}"
+Water lab results,2600624-04,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""MO2010093"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-04"", ""Units"": ""ug/L""}"
+Water lab results,2600624-05,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""MO2010093"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-05"", ""Units"": ""ug/L""}"
+Water lab results,2600624-06,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""MO2010812"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-06"", ""Units"": ""ug/L""}"
+Water lab results,2600624-07,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""MO2010479"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-07"", ""Units"": ""ug/L""}"
+Water lab results,2600624-08,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""IL1370200"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-08"", ""Units"": ""ug/L""}"
+Water lab results,2600624-09,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1435030"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""UB"", ""Result"": 1.13, ""Sample_ID"": ""2600624-09"", ""Units"": ""ug/L""}"
+Water lab results,2600624-10,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""58"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-10"", ""Units"": ""ug/L""}"
+Water lab results,2600624-11,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL0570950"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-11"", ""Units"": ""ug/L""}"
+Water lab results,2600624-12,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL0570950"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-12"", ""Units"": ""ug/L""}"
+Water lab results,2600624-13,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1090350"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-13"", ""Units"": ""ug/L""}"
+Water lab results,2600624-14,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1090100"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-14"", ""Units"": ""ug/L""}"
+Water lab results,2600624-15,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1090100"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-15"", ""Units"": ""ug/L""}"
+Water lab results,2600624-19,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1610450"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-19"", ""Units"": ""ug/L""}"
+Water lab results,2600624-20,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""UB"", ""Result"": 1.36, ""Sample_ID"": ""2600624-20"", ""Units"": ""ug/L""}"
+Water lab results,2600624-23,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IA8222001"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-23"", ""Units"": ""ug/L""}"
+Water lab results,2600624-26,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1615387"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-26"", ""Units"": ""ug/L""}"
+Water lab results,2600624-27,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1610650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-27"", ""Units"": ""ug/L""}"
+Water lab results,2600624-28,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1610450"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-28"", ""Units"": ""ug/L""}"
+Water lab results,2600624-29,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IL1610250"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-29"", ""Units"": ""ug/L""}"
+Water lab results,2600624-31,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/21/2026"", ""Location_ID"": ""IL0010650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-31"", ""Units"": ""ug/L""}"
+Water lab results,2600624-42,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/20/2026"", ""Location_ID"": ""IA5225101"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-42"", ""Units"": ""ug/L""}"
+Water lab results,2600624-44,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""IA5225079"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600624-44"", ""Units"": ""ug/L""}"
+Water lab results,2600624-45,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""47"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": null, ""Result"": 7.54, ""Sample_ID"": ""2600624-45"", ""Units"": ""ug/L""}"
+Water lab results,2600627-43,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/25/2026"", ""Location_ID"": ""169"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600627-43"", ""Units"": ""ug/L""}"
+Water lab results,2600627-63,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/25/2026"", ""Location_ID"": ""169"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600627-63"", ""Units"": ""ug/L""}"
+Water lab results,2600627-69,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/25/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600627-69"", ""Units"": ""ug/L""}"
+Water lab results,2600627-70,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/25/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600627-70"", ""Units"": ""ug/L""}"
+Water lab results,2600627-80,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/25/2026"", ""Location_ID"": ""47"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600627-80"", ""Units"": ""ug/L""}"
+Water lab results,2600628-19,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": null, ""Result"": 7.47, ""Sample_ID"": ""2600628-19"", ""Units"": ""ug/L""}"
+Water lab results,2600628-20,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600628-20"", ""Units"": ""ug/L""}"
+Water lab results,2600628-21,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600628-21"", ""Units"": ""ug/L""}"
+Water lab results,2600628-29,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""IL0670500"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600628-29"", ""Units"": ""ug/L""}"
+Water lab results,2600628-30,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""IL0670500"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600628-30"", ""Units"": ""ug/L""}"
+Water lab results,2600633-10,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": null, ""Result"": 1.09, ""Sample_ID"": ""2600633-10"", ""Units"": ""ug/L""}"
+Water lab results,2600633-11,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600633-11"", ""Units"": ""ug/L""}"
+Water lab results,2600633-12,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600633-12"", ""Units"": ""ug/L""}"
+Water lab results,2600633-20,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""IL0670500"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600633-20"", ""Units"": ""ug/L""}"
+Water lab results,2600633-21,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""IL0670500"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""UJ"", ""Result"": 1, ""Sample_ID"": ""2600633-21"", ""Units"": ""ug/L""}"
+Water lab results,2600634-01,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""63"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-01"", ""Units"": ""ug/L""}"
+Water lab results,2600634-02,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""63"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-02"", ""Units"": ""ug/L""}"
+Water lab results,2600634-03,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""61"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-03"", ""Units"": ""ug/L""}"
+Water lab results,2600634-04,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""62"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-04"", ""Units"": ""ug/L""}"
+Water lab results,2600634-05,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""47"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-05"", ""Units"": ""ug/L""}"
+Water lab results,2600634-06,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""57"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-06"", ""Units"": ""ug/L""}"
+Water lab results,2600634-07,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1435030"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-07"", ""Units"": ""ug/L""}"
+Water lab results,2600634-08,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1435030"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-08"", ""Units"": ""ug/L""}"
+Water lab results,2600634-09,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1370200"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-09"", ""Units"": ""ug/L""}"
+Water lab results,2600634-10,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1370200"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-10"", ""Units"": ""ug/L""}"
+Water lab results,2600634-11,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1370200"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-11"", ""Units"": ""ug/L""}"
+Water lab results,2600634-12,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""MO2010479"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-12"", ""Units"": ""ug/L""}"
+Water lab results,2600634-13,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""MO2010479"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-13"", ""Units"": ""ug/L""}"
+Water lab results,2600634-14,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""IL0570950"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-14"", ""Units"": ""ug/L""}"
+Water lab results,2600634-15,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""IL0570950"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-15"", ""Units"": ""ug/L""}"
+Water lab results,2600634-16,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""IL0570950"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-16"", ""Units"": ""ug/L""}"
+Water lab results,2600634-19,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IL0010650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-19"", ""Units"": ""ug/L""}"
+Water lab results,2600634-20,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IL0010650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-20"", ""Units"": ""ug/L""}"
+Water lab results,2600634-21,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IL0010650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-21"", ""Units"": ""ug/L""}"
+Water lab results,2600634-22,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""MO2010344"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-22"", ""Units"": ""ug/L""}"
+Water lab results,2600634-23,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""MO2010344"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-23"", ""Units"": ""ug/L""}"
+Water lab results,2600634-25,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""54"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-25"", ""Units"": ""ug/L""}"
+Water lab results,2600634-26,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1090100"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-26"", ""Units"": ""ug/L""}"
+Water lab results,2600634-27,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1090100"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-27"", ""Units"": ""ug/L""}"
+Water lab results,2600634-28,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1090100"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-28"", ""Units"": ""ug/L""}"
+Water lab results,2600634-29,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1090100"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-29"", ""Units"": ""ug/L""}"
+Water lab results,2600634-30,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1090350"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": null, ""Result"": 1.59, ""Sample_ID"": ""2600634-30"", ""Units"": ""ug/L""}"
+Water lab results,2600634-31,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1090350"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-31"", ""Units"": ""ug/L""}"
+Water lab results,2600634-32,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""MO2010812"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-32"", ""Units"": ""ug/L""}"
+Water lab results,2600634-33,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""MO2010812"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-33"", ""Units"": ""ug/L""}"
+Water lab results,2600634-37,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""49"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-37"", ""Units"": ""ug/L""}"
+Water lab results,2600634-38,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IA5225079"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-38"", ""Units"": ""ug/L""}"
+Water lab results,2600634-39,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IA5225079"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-39"", ""Units"": ""ug/L""}"
+Water lab results,2600634-40,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IA5225079"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-40"", ""Units"": ""ug/L""}"
+Water lab results,2600634-41,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IA5225101"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-41"", ""Units"": ""ug/L""}"
+Water lab results,2600634-42,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""IA5225101"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-42"", ""Units"": ""ug/L""}"
+Water lab results,2600634-43,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""52"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-43"", ""Units"": ""ug/L""}"
+Water lab results,2600634-44,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/29/2026"", ""Location_ID"": ""49"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-44"", ""Units"": ""ug/L""}"
+Water lab results,2600634-45,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""60"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-45"", ""Units"": ""ug/L""}"
+Water lab results,2600634-46,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""53"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-46"", ""Units"": ""ug/L""}"
+Water lab results,2600634-47,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-47"", ""Units"": ""ug/L""}"
+Water lab results,2600634-48,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-48"", ""Units"": ""ug/L""}"
+Water lab results,2600634-49,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610650"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-49"", ""Units"": ""ug/L""}"
+Water lab results,2600634-50,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1615387"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-50"", ""Units"": ""ug/L""}"
+Water lab results,2600634-51,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1615387"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-51"", ""Units"": ""ug/L""}"
+Water lab results,2600634-52,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1615387"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-52"", ""Units"": ""ug/L""}"
+Water lab results,2600634-53,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IA8222001"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-53"", ""Units"": ""ug/L""}"
+Water lab results,2600634-54,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IA8222001"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-54"", ""Units"": ""ug/L""}"
+Water lab results,2600634-55,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610450"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-55"", ""Units"": ""ug/L""}"
+Water lab results,2600634-56,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610450"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-56"", ""Units"": ""ug/L""}"
+Water lab results,2600634-57,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610250"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-57"", ""Units"": ""ug/L""}"
+Water lab results,2600634-58,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""11/30/2026"", ""Location_ID"": ""IL1610250"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-58"", ""Units"": ""ug/L""}"
+Water lab results,2600634-59,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""58"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-59"", ""Units"": ""ug/L""}"
+Water lab results,2600634-73,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""MO2010093"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-73"", ""Units"": ""ug/L""}"
+Water lab results,2600634-74,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""12/1/2026"", ""Location_ID"": ""MO2010093"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600634-74"", ""Units"": ""ug/L""}"
+Water lab results,2600637-01,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""12/2/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600637-01"", ""Units"": ""ug/L""}"
+Water lab results,2600637-02,added,,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""12/2/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600637-02"", ""Units"": ""ug/L""}"
+Water lab results,2600637-03,added,,,"{""Activity"": ""Finished"", ""Analyte"": ""Lead"", ""Date"": ""12/2/2026"", ""Location_ID"": ""IL0670400"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600637-03"", ""Units"": ""ug/L""}"
+Water lab results,2600620-22,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/22/2026"", ""Location_ID"": ""177"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600620-22"", ""Units"": ""ug/L""}",
+Water lab results,2600628-07,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/24/2026"", ""Location_ID"": ""212"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Pre"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600628-07"", ""Units"": ""ug/L""}",
+Water lab results,2600629-63,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""50"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600629-63"", ""Units"": ""ug/L""}",
+Water lab results,2600629-66,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""50"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600629-66"", ""Units"": ""ug/L""}",
+Water lab results,2600629-71,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""55"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600629-71"", ""Units"": ""ug/L""}",
+Water lab results,2600629-72,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/26/2026"", ""Location_ID"": ""55"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600629-72"", ""Units"": ""ug/L""}",
+Water lab results,2600633-05,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""66"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600633-05"", ""Units"": ""ug/L""}",
+Water lab results,2600633-06,removed,,"{""Activity"": ""Raw"", ""Analyte"": ""Lead"", ""Date"": ""11/27/2026"", ""Location_ID"": ""66"", ""Matrix"": ""Water"", ""Pre_Post_Detonation"": ""Post"", ""Qualifier"": ""U"", ""Result"": 1, ""Sample_ID"": ""2600633-06"", ""Units"": ""ug/L""}",
+Water lab results,2600620-17,edited,Location_ID,145,56
+Water lab results,2600620-20,edited,Location_ID,206,46
+Water lab results,2600620-25,edited,Location_ID,202,60
+Water lab results,2600624-16,edited,Location_ID,IA0400900,62
+Water lab results,2600627-23,edited,Activity,Raw,Finished
+Water lab results,2600627-24,edited,Activity,Raw,Finished
+Water lab results,2600627-27,edited,Activity,Raw,Finished
+Water lab results,2600627-37,edited,Activity,Raw,Finished
+Water lab results,2600627-40,edited,Activity,Raw,Finished
+Water lab results,2600627-57,edited,Activity,Raw,Finished
+Water lab results,2600627-72,edited,Activity,Finished,Raw
+Water lab results,2600628-62,edited,Activity,Raw,Finished
+Water lab results,2600628-64,edited,Activity,Raw,Finished
+Water lab results,2600628-65,edited,Activity,Raw,Finished
+Water lab results,2600635-01,edited,Activity,Raw,Finished
+Water lab results,2600635-02,edited,Activity,Raw,Finished

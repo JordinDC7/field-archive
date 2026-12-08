@@ -39,6 +39,7 @@
    "expert": "241 water results (68 pre, 173 post; 184 raw, 57 finished; 77 mapped locations, plus 3 rows at location 47 with no coordinates). Reporting limit 1 µg/L. Finished: 55 U, 2 UJ, none detected. Post raw, unqualified: Hamilton 7.47 (Nov 26), 1.09 (Nov 27); Keokuk 2.54 (Nov 26); Nauvoo 1.1, 1.81; Warsaw 1.02, 1.1; Macomb 1.59 (Nov 30). Blast day: 83 results, none detected. Pre, unqualified: site 47 7.54, East Lake Park 1.62, Lake Odessa 1.35, Lake Darling 1.01; UB: Warsaw 2.12, Clarence Cannon 1.62, Hamilton 1.36, IL American-Peoria 1.13 (the four values in EPA's Nov 28 release).",
    "s": [
     "S52",
+    "S18",
     "S54",
     "S55"
    ],
@@ -156,7 +157,7 @@
    "shows": "The Army's quality plan lists metals, explosives residues, and two groups of organic chemicals (VOCs and SVOCs). Only lead results are public.",
    "settle": "Full results from the Army data packages.",
    "s": [
-    "S40"
+    "S39"
    ]
   },
   {
@@ -185,7 +186,7 @@
    "q": "What explains the lead reported in untreated water at five public water systems?",
    "status": "no",
    "label": "Not answered",
-   "shows": "EPA's table reports lead in untreated water after the blast at Hamilton (7.47 on Nov 26, 1.09 on Nov 27), Keokuk (2.54 on Nov 26), Nauvoo (1.1 and 1.81), Warsaw (1.02 and 1.1) and Macomb (1.59 on Nov 30). On blast day, every water result was below 1. Before the blast, Hamilton read 1.36 and Warsaw 2.12, both flagged by the lab because lead was also in its blank, a clean sample it runs as a check. Lead was also reported before the blast at four other sites, up to 7.54. EPA says detected lead comes from background lead and normal variation. Its Dec 5 release describes one intake slightly above non-detect among 17 newly reported systems. We have not found Hamilton's 7.47 described in an EPA release. The data alone cannot show the cause.",
+   "shows": "EPA's table reports lead in untreated water after the blast at Hamilton (7.47 on Nov 26, 1.09 on Nov 27), Keokuk (2.54 on Nov 26), Nauvoo (1.1 and 1.81), Warsaw (1.02 and 1.1) and Macomb (1.59 on Nov 30). On blast day, every water result was below 1. Before the blast, Hamilton read 1.36 and Warsaw 2.12, both flagged by the lab because lead was also in its blank, a clean sample it runs as a check. Lead was also reported before the blast at four other sites, up to 7.54. EPA says detected lead comes from background lead and normal variation. Its Dec 5 release describes one intake slightly above non-detect among 17 newly reported systems. Hamilton was already in the table before Dec 5, so it is not one of those 17; among them, only Macomb reports lead. We have not found Hamilton's 7.47 described in an EPA release. The data alone cannot show the cause.",
    "settle": "A statement from EPA, the lab's quality-control report, and more samples from the same places.",
    "s": [
     "S52",
@@ -416,7 +417,7 @@
  "corrections": [
   [
    "Dec 8, 2026",
-   "From Dec 5 to Dec 8 our map and downloads showed EPA's new water data while our written summary still described the Dec 3 version (145 results, three systems). Our checks flagged it but the site kept publishing. Fixed, and the site now says so on screen when this happens. EPA's Dec 5 edit also changed earlier results we described: the 7.54 before-blast reading we placed at Ottumwa is now at a site EPA gives no location for; the 1.62 at site 206 is now at East Lake Park; Keokuk now has an untreated result on blast day (below 1); and 12 results were relabelled between untreated and treated."
+   "From Dec 5 to Dec 8 our map and downloads showed EPA's new water data while our written summary still described the Dec 3 version (145 results, three systems). Our checks flagged it but the site kept publishing. Fixed, and the site now says so on screen when this happens. EPA's edits of Dec 4 and 5 also changed earlier results we described: the 7.54 before-blast reading we placed at Ottumwa is now at a site EPA gives no location for; the 1.62 at site 206 is now at East Lake Park; Keokuk now has an untreated result on blast day (below 1); and 12 results were relabelled between untreated and treated."
   ],
   [
    "Dec 4, 2026",
@@ -614,7 +615,7 @@
   ],
   [
    "S28",
-   "KCRG, Nov 28, 2026: EPA drinking water results",
+   "KTTC (kttc.com), Nov 28, 2026: EPA drinking water results",
    "https://www.kttc.com/2026/11/28/epa-releases-drinking-water-results-after-middletown-detonation/",
    ""
   ],
@@ -734,7 +735,7 @@
   ],
   [
    "S49",
-   "EPA emergency permit (final), conditions IV.G, IV.O.3, IV.Q.2, IV.U.2 and V.G (pages 10 to 17 of 25)",
+   "EPA emergency permit (final): introduction (printed page 3), conditions IV.G (pages 10 to 11), IV.O.3 (page 13), IV.Q.2 (page 14), IV.U.2 (page 16) and V.G (page 18), Appendix B (page 22). Pages are numbered 1 to 25; the PDF file has 26 pages, the last one blank",
    "https://www.epa.gov/system/files/documents/2026-11/iaaap-emergency-permit-for-treatment-and-storage-final_redacted.pdf",
    ""
   ],
@@ -794,7 +795,7 @@
   },
   {
    "q": "Why was lead azide stored there, and since when?",
-   "a": "According to the Army's application, the stockpile was made in the Vietnam era, stored at Lone Star Army Ammunition Plant until 2009, then moved to Iowa in its original cotton bags and put in new drums. EPA was told on March 12, 2026 that it had become unstable.",
+   "a": "According to the Army's application, production rose sharply in the Vietnam era and declined from the early 1980s. What remained was stored at Lone Star Army Ammunition Plant until 2009, then moved to Iowa in its original cotton bags and put in new drums. EPA was told on March 12, 2026 that it had become unstable.",
    "s": [
     "S42",
     "S38"
@@ -802,11 +803,12 @@
   },
   {
    "q": "Was my home tested? When will I see results?",
-   "a": "EPA sampled more than 130 buildings before the blast and again after. By its latest update it had re-sampled 88% of homes sampled beforehand; some were missed because no one was home. No home results are public yet. EPA says you can request a free soil sample by emailing your name, phone and address to R7-IAAAP@epa.gov.",
+   "a": "EPA sampled more than 130 buildings before the blast and again after. By its latest update it had re-sampled 88% of homes sampled beforehand; some were missed because no one was home. No home results are public yet. EPA offers free soil lead sampling for properties in Davis, Des Moines, Henry, Jefferson, Lee and Van Buren counties: call 1-833-649-9624, or email your name, phone and address to R7-IAAAP@epa.gov.",
    "s": [
     "S20",
     "S21",
-    "S34"
+    "S34",
+    "S41"
    ]
   },
   {
@@ -999,7 +1001,7 @@
   {
    "d": "Nov 28",
    "c": "Data is reported in practically real time.",
-   "f": "Creation and edit times are not included in the public data.",
+   "f": "Per-record creation and edit times are not public; only each layer's last-edit time is.",
    "v": "na",
    "s": [
     "S7",
@@ -1068,7 +1070,7 @@
   {
    "d": "Nov 28",
    "c": "Four baseline detections, 1.13–2.12 ppb.",
-   "f": "The table shows four before-blast readings above 1: 1.62 twice, 2.12 and 7.54. It has no 1.13 or 1.36, and 7.54 is above the range EPA gave.",
+   "f": "Since EPA's Dec 5 edit, the table has all four values (1.13, 1.36, 1.62 and 2.12), each flagged by the lab because lead was also in its blank. It also reports four other before-blast results with lead that the release did not list: 7.54, 1.62, 1.35 and 1.01.",
    "v": "part",
    "s": [
     "S52",
@@ -1169,24 +1171,26 @@
    ]
   },
   {
-   "c": "The detonation \"did not produce an increase of lead in air, soil, water, or dust outside of IAAAP.\" (Dec 5)",
+   "c": "The detonation \"did not produce an increase of lead in air, soil, water, or dust outside of IAAAP.\"",
    "v": "part",
-   "f": "Public air and soil data show no rise EPA would flag. Lead was reported in untreated water at five systems after the blast; EPA attributes this to background lead and normal variation. EPA's dust results are not public, so the dust part cannot be checked.",
+   "f": "All public soil results are below EPA's 200 mg/kg screening level, and the highest air reading is far below the lead air standard (a 3-month average, so for scale only). Soil was slightly higher after at most paired spots; our analysis points to a lab batch shift. Lead was reported in untreated water at five systems after the blast; EPA attributes this to background lead and normal variation. EPA's dust results are not public, so the dust part cannot be checked.",
    "s": [
     "S54",
     "S52",
     "S1",
     "S3"
-   ]
+   ],
+   "d": "Dec 5"
   },
   {
-   "c": "Only four samples from three locations had detectable lead in the water data. (Dec 3)",
+   "c": "Only four samples from three locations had detectable lead in the water data.",
    "v": "no",
    "f": "The table EPA published that evening (our copy of Dec 3, 10:17 p.m.) had seven unqualified detections: five after the blast at three systems and two before it.",
    "s": [
     "S55",
     "S52"
-   ]
+   ],
+   "d": "Dec 3"
   }
  ],
  "documents": {
@@ -1317,7 +1321,7 @@
   },
   {
    "who": "Army (permit condition)",
-   "p": "Send EPA a modeling report within 24 hours of each published dust forecast, showing the settings used.",
+   "p": "Send EPA a modeling report within 24 hours of publishing the five-day, 48-hour and after-blast dust forecasts, showing the settings used.",
    "f": "The maps are public. The modeling reports are not.",
    "v": "wait",
    "s": [
@@ -1367,7 +1371,7 @@
   {
    "who": "EPA",
    "p": "Dashboard updated Nov 26 to include dust-wipe and tap-water sampling locations.",
-   "f": "In our saved copies, the dust and tap-water map layers each hold one row with no results. On Dec 3 EPA added two new pages to its viewer: one (viewer v6) is now public, the other is still private.",
+   "f": "EPA's response page said this in our Dec 3 copy; in our Dec 4 copy the Nov 26 entry no longer mentions sampling locations. In our saved copies, the dust and tap-water map layers each hold one row with no results. On Dec 3 EPA added two new pages to its viewer: one (viewer v6) is now public, the other is still private.",
    "v": "part",
    "s": [
     "S41",
@@ -1427,7 +1431,7 @@
    ]
   },
   {
-   "t": "The Army's air plan called for 40 day-long filter samples: five spots on the plant and five in Middletown, three times before the blast and once starting on blast day. It also planned five quick samples in Middletown, checked on site with a handheld device and \"intended only for qualitative field screening\".",
+   "t": "The Army's air plan called for 40 day-long filter samples: five spots on the plant and up to five in Middletown, three times before the blast and once starting on blast day. It also planned five quick samples in Middletown, checked on site with a handheld device and \"intended only for qualitative field screening\".",
    "s": [
     "S42"
    ]
@@ -1675,7 +1679,7 @@
   },
   {
    "d": "Dec 4",
-   "t": "EPA's older water layer starts answering \"Token Required\" (not public). Our copies from Dec 3 and 4 keep it.",
+   "t": "EPA's older water layer answers \"Token Required\" (not public) in our capture at 4:44 p.m. It was public in our copy of Dec 3, 10:17 p.m., and our copies up to then keep it.",
    "s": [
     "S2"
    ],
@@ -1789,15 +1793,19 @@
    {
     "t": "Results are published for every sample collected",
     "v": "no",
-    "f": "397 of 3,486 samples have public lab results (EPA says it tested 61 air filters; 39 location-level results are public).",
+    "f": "397 of 3,486 samples have public lab results (3,486 is the total EPA gave on Dec 3; EPA says it tested 61 air filters; 39 location-level results are public).",
     "s": [
+     "S55",
+     "S52",
+     "S4",
+     "S3",
      "S34"
     ]
    },
    {
     "t": "The agency publishes its own log of changes",
     "v": "no",
-    "f": "Edit times are not included in the public data. Between Dec 3 and Dec 5 EPA moved, relabelled and removed water results without a public note we have found (see Corrections, Dec 8).",
+    "f": "Per-result edit times are not public; only each layer's last-edit time is. Between Dec 3 and Dec 5 EPA moved, relabelled and removed water results without a public note we have found (see Corrections, Dec 8).",
     "s": [
      "S2"
     ]

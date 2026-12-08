@@ -196,3 +196,5 @@ sup.s:first-of-type a::after{left:-6px}sup.s:last-of-type a::after{right:-8px}
 }
 @supports selector(:has(a)){@media(max-width:760px){.mapui:has(.layers[open]){z-index:5}#layerlist{max-height:calc(100dvh - 300px)}}}
 @media(prefers-color-scheme:dark){#layerlist .sw,#mapkey .sw{filter:drop-shadow(0 0 1px #fff)}}
+.brand{min-height:44px}
+.ans>b>a{display:inline-block;padding:10px 0;margin:-7px 0}
