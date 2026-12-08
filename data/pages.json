@@ -117,6 +117,20 @@
      "removed": [],
      "n_added": 2,
      "n_removed": 0
+    },
+    {
+     "file": "20261208T015924Z",
+     "utc": "2026-12-08T01:59:24+00:00",
+     "sha": "1bb90f98f2ae457ee3080c029c2fa5808306d659adf7d9bde475721a8d10d90c",
+     "raw_sha": "8e902d6e197595c86c44f9aefb03b6eeda57d3d869e4a9a5698cdb84d1dfe55c",
+     "lines": 91,
+     "first": false,
+     "added": [
+      "NRC#: 1479645"
+     ],
+     "removed": [],
+     "n_added": 1,
+     "n_removed": 0
     }
    ],
    "incident": "ottawa-river"
