@@ -306,6 +306,10 @@
  ],
  "changes": [
   [
+   "Dec 8, 07:00",
+   "The \"Checked\" time at the top had been stuck since Dec 4: when EPA made its older water layer private, our check stopped recording. Fixed; the data was still being checked several times a day."
+  ],
+  [
    "Dec 8, 06:45",
    "Updated for EPA's Dec 5 water data (241 results, five systems with untreated-water detections), EPA's Dec 5 conclusion (added to Fact check), the free soil sampling offer, and the older water layer going private."
   ],
