@@ -1,0 +1,84 @@
+{
+ "about": "Short, dated rundowns of what changed in each event, before you dig into the data. Every fact links to its source.",
+ "posts": [
+  {
+   "slug": "2026-12-08-iowa-water-update",
+   "incident": "iaaap",
+   "date": "2026-12-08",
+   "title": "Iowa update: what changed in EPA's water results",
+   "summary": "EPA added and changed water results on Dec 5. Treated drinking water: no lead found. Untreated water: lead reported at five systems after the blast. EPA says it is background lead.",
+   "points": [
+    {
+     "t": "EPA added and changed its water results on Dec 5. The public table now has 241 results from 77 places.",
+     "s": [
+      "S52"
+     ]
+    },
+    {
+     "t": "Treated drinking water: no lead found in any of the 57 samples from 30 water plants after the blast.",
+     "s": [
+      "S52"
+     ]
+    },
+    {
+     "t": "Untreated water (before a plant cleans it): lead was reported after the blast at five public water systems: Hamilton, Keokuk, Nauvoo, Warsaw and Macomb. The highest was 7.47 micrograms per liter at Hamilton on Nov 26. Hamilton's latest untreated sample, Dec 2, showed none.",
+     "s": [
+      "S52"
+     ]
+    },
+    {
+     "t": "EPA says its scientists concluded the blast \"did not produce an increase of lead in air, soil, water, or dust outside of IAAAP.\" Its dust results aren't public yet, so we can't check that part.",
+     "s": [
+      "S54"
+     ]
+    },
+    {
+     "t": "EPA says detected lead \"is attributable to background levels of lead in the environment that existed prior to the controlled detonation.\"",
+     "s": [
+      "S55"
+     ]
+    },
+    {
+     "t": "EPA says sampling before the blast found two homes above its drinking-water action level. It expects household plumbing is the cause and gave those homeowners a water filter.",
+     "s": [
+      "S55"
+     ]
+    },
+    {
+     "t": "Want your soil tested? EPA offers free soil lead sampling for properties in Davis, Des Moines, Henry, Jefferson, Lee and Van Buren counties. Call 1-833-649-9624 or email R7-IAAAP@epa.gov.",
+     "s": [
+      "S41"
+     ]
+    },
+    {
+     "t": "EPA also moved, relabelled and removed some earlier water results, and made an older water dataset private. We haven't found a public note explaining why. Our saved copies keep every version.",
+     "s": [
+      "S52",
+      "S2"
+     ]
+    },
+    {
+     "t": "A correction from us: from Dec 5 to Dec 8 our written summary lagged behind EPA's new data. It's fixed and listed on the record's Corrections page.",
+     "s": []
+    }
+   ],
+   "missing": "Tap water from homes, dust, and soil at homes are still not public. We'll post again when they are.",
+   "links": [
+    [
+     "Check your ZIP code",
+     "#area"
+    ],
+    [
+     "Open questions",
+     "#questions"
+    ],
+    [
+     "Download the data",
+     "#archive"
+    ]
+   ],
+   "author": "Field Archive",
+   "intro": "Here's the quick rundown of what changed since our last update, before you dig into the data."
+  }
+ ]
+}
