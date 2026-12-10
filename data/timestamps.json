@@ -94,6 +94,14 @@
    "sha": "27c82fcaafff4b0431e15156146d5d157e501348fb5f9a85dad32484e763df52",
    "files": 41,
    "proof": true,
+   "complete": true
+  },
+  {
+   "file": "anchor-20261210T224133Z.txt",
+   "utc": "2026-12-10T22:41:33+00:00",
+   "sha": "3028fe893f5038a7669373b41657f37d89df87994072c3f69090efabbc51c612",
+   "files": 43,
+   "proof": true,
    "complete": false
   }
  ]

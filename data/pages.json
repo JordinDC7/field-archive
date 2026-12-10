@@ -179,6 +179,28 @@
      "removed": [],
      "n_added": 2,
      "n_removed": 0
+    },
+    {
+     "file": "20261210T224121Z",
+     "utc": "2026-12-10T22:41:21+00:00",
+     "sha": "a6cb0b9d2291671a8fa55c959bce23649a37453133f00bddeefc1c40dd1adc99",
+     "raw_sha": "ca91d7fb05e81c51c5e4e08e52e26c8c6d958a2d4c164a33b1569bbeb5087666",
+     "lines": 104,
+     "first": false,
+     "added": [
+      "Images",
+      "December 9, 2026, Update",
+      "EPA, the city and Ohio EPA continue to oversee Toledo Area Regional Transit Authority’s response operations. At the site, on December 9, TARTA and its contractors began removing two underground storage tanks which were emptied yesterday. Crews also began assessing the shoreline for oil. TARTA and its contractors also continue to remove segments of the impacted storm sewer, and continue to maintain the onsite interceptor trench and observation wells by vacuuming and pumping out water. Inflatable plugs remain in the sewer to prevent further discharges into the river.",
+      "On the river, workers continue to maintain booms while collecting a mix of water and oil as well as oiled debris. Crews continue to assess the shoreline for impacts from the release.",
+      "Workers have collected approximately 750,000 gallons of diesel/water mix, continuing to store the liquid on site in large blue tanks known as frac tanks, pending proper disposal. Most of the mixture is stormwater following heavy rains over the weekend. Additionally, crews have collected approximately 50 cubic yards of contaminated debris, 161 cubic yards of soil, and 50 cubic yards of concrete. The collected materials will be transported to appropriate facilities for disposal.",
+      "EPA continues to closely coordinate with Ohio EPA and has started transitioning oversight of the remaining cleanup and restoration to the State."
+     ],
+     "removed": [
+      "Rachel Linduska",
+      "(Linduska.rachel@epa.gov)"
+     ],
+     "n_added": 6,
+     "n_removed": 2
     }
    ],
    "incident": "ottawa-river"
