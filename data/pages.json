@@ -147,6 +147,23 @@
      "removed": [],
      "n_added": 3,
      "n_removed": 0
+    },
+    {
+     "file": "20261210T002229Z",
+     "utc": "2026-12-10T00:22:29+00:00",
+     "sha": "c8978c59bacae91e0c451864fa9af7f604ba2f228b5254c206384efd0871be32",
+     "raw_sha": "b24496e203977e857319ee4dadd9fb707d279cae017ec17de80ab7f13302f050",
+     "lines": 98,
+     "first": false,
+     "added": [
+      "December 8, 2026, Update",
+      "EPA, the city and Ohio EPA continued to oversee Toledo Area Regional Transit Authority’s vacuum operations to remove diesel from the sewer and river and maintain boom on the river. TARTA and its contractors continued pumping diesel/water mixture from observation wells surrounding the underground storage tanks, the impacted sewer and the interceptor trench used to recover diesel. Two inflatable plugs remain in the impacted storm sewer to prevent additional diesel from reaching the river. Oil skimmers with vacuum pumps and trucks were used to collect recoverable oil from the river. Recovered oil/water continues to be stored in on-site tanks for disposal. Any water that could have been impacted by diesel onsite was collected and stored in frac tanks onsite for waste disposal. A plan is in place to replace the impacted sewer line. Part of the sewer has already been removed and the remaining section will be removed and replaced this week. The tanks have been emptied of all diesel and are no longer leaking.",
+      "To date, approximately 350,000 gallons of oil/water have been collected, the majority of which is stormwater. Approximately 400,000 gallons of oil/water mix has been removed from the river. Approximately 161 cubic yards of contaminated soil has been excavated on site.",
+      "EPA continues to closely coordinate with Ohio EPA and will soon complete its activities at the site. Ohio EPA will continue to oversee and direct the remaining cleanup, restoration and regulatory actions on site under their authority."
+     ],
+     "removed": [],
+     "n_added": 4,
+     "n_removed": 0
     }
    ],
    "incident": "ottawa-river"
@@ -184,6 +201,21 @@
      "added": [],
      "removed": [],
      "n_added": 0,
+     "n_removed": 0
+    },
+    {
+     "file": "20261210T002229Z",
+     "utc": "2026-12-10T00:22:29+00:00",
+     "sha": "193b5435a02b3e7287de2aaa4fbc94319ba62fc79bf63e90fca84405076fae26",
+     "raw_sha": "18c32ee4f6222620f62906f110ea00c1b5c8ad30cb1d1a80de6598337998e327",
+     "lines": 174,
+     "first": false,
+     "added": [
+      "Frequently Asked Questions",
+      "University of Iowa researchers respond to questions about initial report findings."
+     ],
+     "removed": [],
+     "n_added": 2,
      "n_removed": 0
     }
    ],

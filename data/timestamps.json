@@ -79,6 +79,14 @@
    "files": 34,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261210T002239Z.txt",
+   "utc": "2026-12-10T00:22:39+00:00",
+   "sha": "3b8aa8c493b58e4e07c8eb3dcb2e8833a6385d82464990864da6ec7d7b628db0",
+   "files": 39,
+   "proof": true,
+   "complete": false
   }
  ]
 }
