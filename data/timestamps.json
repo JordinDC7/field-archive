@@ -103,6 +103,14 @@
    "files": 43,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261211T151349Z.txt",
+   "utc": "2026-12-11T15:13:49+00:00",
+   "sha": "1477160b07cef92891c858cc1ff94826b6f0f21b1fd00ceaaf76fe2393272032",
+   "files": 44,
+   "proof": true,
+   "complete": false
   }
  ]
 }

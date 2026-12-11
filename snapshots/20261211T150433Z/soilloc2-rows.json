@@ -1,0 +1,1016 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 4326, 
+    "latestWkid" : 4326
+  }, 
+  "fields" : [
+    {
+      "name" : "OBJECTID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Location_ID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Location_ID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Latitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Latitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Longitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Longitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Result_Available", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Result_Available", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : 
+      {
+        "type" : "codedValue", 
+        "name" : "Non Structures Soil Sampling Locations_Result_Available_ba864025-933e-4185-9a78-d1600717b36a", 
+        "codedValues" : [
+          {
+            "name" : "Yes", 
+            "code" : "Yes"
+          }, 
+          {
+            "name" : "No", 
+            "code" : "No"
+          }
+        ]
+      }, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Below_Background", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Below_Background", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : 
+      {
+        "type" : "codedValue", 
+        "name" : "Non Structures Soil Sampling Locations_Below_Background_3930db27-9a16-4fb6-bdba-b7204abad9e3", 
+        "codedValues" : [
+          {
+            "name" : "Yes", 
+            "code" : "Yes"
+          }, 
+          {
+            "name" : "No", 
+            "code" : "No"
+          }, 
+          {
+            "name" : "Pending", 
+            "code" : "Pending"
+          }
+        ]
+      }, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "OBJECTID" : 1, 
+        "Location_ID" : "SS-01-A", 
+        "Latitude" : 40.29452, 
+        "Longitude" : -90.9147, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.914699999999982, 
+        "y" : 40.294520000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 2, 
+        "Location_ID" : "SS-02-A", 
+        "Latitude" : 40.75637, 
+        "Longitude" : -91.2724, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.272399999999948, 
+        "y" : 40.756370000000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 3, 
+        "Location_ID" : "SS-03-A", 
+        "Latitude" : 40.76985, 
+        "Longitude" : -91.2875, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287499999999966, 
+        "y" : 40.769850000000076
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 4, 
+        "Location_ID" : "SS-D-1-T1", 
+        "Latitude" : 40.641637, 
+        "Longitude" : -91.497408, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.49740799999995, 
+        "y" : 40.64163700000006
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 5, 
+        "Location_ID" : "SS-D-2-T1", 
+        "Latitude" : 40.657025, 
+        "Longitude" : -91.497474, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.497473999999954, 
+        "y" : 40.657025000000033
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 6, 
+        "Location_ID" : "SS-D-3-T1", 
+        "Latitude" : 40.672717, 
+        "Longitude" : -91.506937, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.506936999999937, 
+        "y" : 40.672717000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 7, 
+        "Location_ID" : "SS-D-4-T1", 
+        "Latitude" : 40.686734, 
+        "Longitude" : -91.506644, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.506643999999937, 
+        "y" : 40.686734000000058
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 8, 
+        "Location_ID" : "SS-D-1-2", 
+        "Latitude" : 40.77207, 
+        "Longitude" : -91.4491, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449099999999987, 
+        "y" : 40.772070000000042
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 9, 
+        "Location_ID" : "SS-D-2-2", 
+        "Latitude" : 40.76583, 
+        "Longitude" : -91.44909, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449089999999956, 
+        "y" : 40.765830000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 10, 
+        "Location_ID" : "SS-D-3-2", 
+        "Latitude" : 40.74769, 
+        "Longitude" : -91.44907, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449069999999949, 
+        "y" : 40.747690000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 11, 
+        "Location_ID" : "SS-D-4-2", 
+        "Latitude" : 40.741058, 
+        "Longitude" : -91.333221, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.33322099999998, 
+        "y" : 40.741058000000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 12, 
+        "Location_ID" : "SS-D-5-2", 
+        "Latitude" : 40.68124, 
+        "Longitude" : -91.44737, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.447369999999978, 
+        "y" : 40.681240000000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 13, 
+        "Location_ID" : "SS-D-6-2", 
+        "Latitude" : 40.67128, 
+        "Longitude" : -91.42989, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.429889999999943, 
+        "y" : 40.671280000000024
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 14, 
+        "Location_ID" : "SS-D-1-03", 
+        "Latitude" : 40.29452, 
+        "Longitude" : -91.2298, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.229799999999955, 
+        "y" : 40.294520000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 15, 
+        "Location_ID" : "SS-D-2-03", 
+        "Latitude" : 40.75637, 
+        "Longitude" : -91.2724, 
+        "Result_Available" : "No", 
+        "Below_Background" : "Pending"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.272399999999948, 
+        "y" : 40.756370000000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 16, 
+        "Location_ID" : "SS-D-3-03", 
+        "Latitude" : 40.76985, 
+        "Longitude" : -91.2875, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287499999999966, 
+        "y" : 40.769850000000076
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 17, 
+        "Location_ID" : "SS-D-4-03", 
+        "Latitude" : 40.74722, 
+        "Longitude" : -91.32807, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.328069999999968, 
+        "y" : 40.747220000000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 18, 
+        "Location_ID" : "SS-D-5-03", 
+        "Latitude" : 40.76225, 
+        "Longitude" : -91.31969, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.31968999999998, 
+        "y" : 40.762250000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 19, 
+        "Location_ID" : "SS-D-6-03", 
+        "Latitude" : 40.77408, 
+        "Longitude" : -91.3193, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.319299999999942, 
+        "y" : 40.774080000000026
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 20, 
+        "Location_ID" : "SS-D-7-03", 
+        "Latitude" : 40.77858, 
+        "Longitude" : -91.32595, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.325949999999978, 
+        "y" : 40.778580000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 21, 
+        "Location_ID" : "SS-D-8-03", 
+        "Latitude" : 40.3545, 
+        "Longitude" : -91.42842164, 
+        "Result_Available" : "No", 
+        "Below_Background" : "Pending"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.428421639999954, 
+        "y" : 40.35450000000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 22, 
+        "Location_ID" : "SS-D-9-03", 
+        "Latitude" : 40.791638, 
+        "Longitude" : -91.368608, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.368607999999938, 
+        "y" : 40.791638000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 23, 
+        "Location_ID" : "SS-D-10-03", 
+        "Latitude" : 40.78496, 
+        "Longitude" : -91.37248, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372479999999939, 
+        "y" : 40.784960000000069
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 24, 
+        "Location_ID" : "SS-D-11-03", 
+        "Latitude" : 40.77516, 
+        "Longitude" : -91.37241, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372409999999945, 
+        "y" : 40.775160000000028
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 25, 
+        "Location_ID" : "SS-D-12-03", 
+        "Latitude" : 40.75557, 
+        "Longitude" : -91.37254, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372539999999958, 
+        "y" : 40.755570000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 26, 
+        "Location_ID" : "SS-D-13-03", 
+        "Latitude" : 40.75, 
+        "Longitude" : -91.37231, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.37230999999997, 
+        "y" : 40.750000000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 27, 
+        "Location_ID" : "SS-D-14-03", 
+        "Latitude" : 40.70633, 
+        "Longitude" : -91.36338, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.36337999999995, 
+        "y" : 40.706330000000037
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 28, 
+        "Location_ID" : "SS-D-15-03", 
+        "Latitude" : 40.72118, 
+        "Longitude" : -91.37264, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.37263999999999, 
+        "y" : 40.721180000000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 29, 
+        "Location_ID" : "SS-D-16-03", 
+        "Latitude" : 40.73455, 
+        "Longitude" : -91.3723, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372299999999939, 
+        "y" : 40.73455000000007
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 30, 
+        "Location_ID" : "SS-D-1-T4", 
+        "Latitude" : 40.552422, 
+        "Longitude" : -91.638711, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.638710999999944, 
+        "y" : 40.552422000000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 31, 
+        "Location_ID" : "SS-D-2-T4", 
+        "Latitude" : 40.573227, 
+        "Longitude" : -91.639249, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.63924899999995, 
+        "y" : 40.573227000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 32, 
+        "Location_ID" : "SS-D-3-T4", 
+        "Latitude" : 40.583143, 
+        "Longitude" : -91.639014, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.639013999999975, 
+        "y" : 40.583143000000064
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 33, 
+        "Location_ID" : "SS-D-4-T4", 
+        "Latitude" : 40.598177, 
+        "Longitude" : -91.648184, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.648183999999958, 
+        "y" : 40.598177000000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 34, 
+        "Location_ID" : "SS-D-5-T4", 
+        "Latitude" : 40.611232, 
+        "Longitude" : -91.638547, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.63854699999996, 
+        "y" : 40.61123200000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 35, 
+        "Location_ID" : "SS-D-6-T4", 
+        "Latitude" : 40.624384, 
+        "Longitude" : -91.636751, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.636750999999947, 
+        "y" : 40.624384000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 36, 
+        "Location_ID" : "SS-D-7-T4", 
+        "Latitude" : 40.639143, 
+        "Longitude" : -91.641423, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.641422999999975, 
+        "y" : 40.639143000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 37, 
+        "Location_ID" : "SS-D-8-T4", 
+        "Latitude" : 40.653465, 
+        "Longitude" : -91.64156, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.64155999999997, 
+        "y" : 40.65346500000004
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 38, 
+        "Location_ID" : "SS-D-9-T4", 
+        "Latitude" : 40.590443, 
+        "Longitude" : -91.564962, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.56496199999998, 
+        "y" : 40.59044300000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 39, 
+        "Location_ID" : "SS-D-10-T4", 
+        "Latitude" : 40.597663, 
+        "Longitude" : -91.564196, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564195999999981, 
+        "y" : 40.597663000000068
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 40, 
+        "Location_ID" : "SS-D-11-T4", 
+        "Latitude" : 40.612218, 
+        "Longitude" : -91.563854, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.563853999999935, 
+        "y" : 40.612218000000041
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 41, 
+        "Location_ID" : "SS-D-12-T4", 
+        "Latitude" : 40.638602, 
+        "Longitude" : -91.546505, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.546504999999968, 
+        "y" : 40.638602000000049
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 42, 
+        "Location_ID" : "SS-D-13-T4", 
+        "Latitude" : 40.653504, 
+        "Longitude" : -91.563805, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.563804999999945, 
+        "y" : 40.653504000000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 43, 
+        "Location_ID" : "SS-D-14-T4", 
+        "Latitude" : 40.668141, 
+        "Longitude" : -91.564638, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564637999999945, 
+        "y" : 40.668141000000048
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 44, 
+        "Location_ID" : "SS-D-15-T4", 
+        "Latitude" : 40.682643, 
+        "Longitude" : -91.583314, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.583313999999973, 
+        "y" : 40.682643000000041
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 45, 
+        "Location_ID" : "SS-D-16-T4", 
+        "Latitude" : 40.6971, 
+        "Longitude" : -91.565649, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.565648999999951, 
+        "y" : 40.697100000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 46, 
+        "Location_ID" : "SS-D-17-T4", 
+        "Latitude" : 40.711642, 
+        "Longitude" : -91.564124, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564123999999936, 
+        "y" : 40.71164200000004
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 47, 
+        "Location_ID" : "SS-D-18-T4", 
+        "Latitude" : 40.726151, 
+        "Longitude" : -91.564793, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564792999999952, 
+        "y" : 40.726151000000073
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 48, 
+        "Location_ID" : "SS-D-19-T4", 
+        "Latitude" : 40.74426, 
+        "Longitude" : -91.564751, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564750999999944, 
+        "y" : 40.744260000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 49, 
+        "Location_ID" : "SS-D-20-T4", 
+        "Latitude" : 40.74023, 
+        "Longitude" : -91.487436, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.487435999999946, 
+        "y" : 40.740230000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 50, 
+        "Location_ID" : "SS-D-21-T4", 
+        "Latitude" : 40.726, 
+        "Longitude" : -91.487513, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.487512999999979, 
+        "y" : 40.726000000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 51, 
+        "Location_ID" : "SS-D-22-T4", 
+        "Latitude" : 40.710844, 
+        "Longitude" : -91.487698, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.487697999999966, 
+        "y" : 40.710844000000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 52, 
+        "Location_ID" : "SS-04-A", 
+        "Latitude" : 40.76985, 
+        "Longitude" : -91.2875, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287499999999966, 
+        "y" : 40.769850000000076
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 53, 
+        "Location_ID" : "SS-05-A", 
+        "Latitude" : 40.71142, 
+        "Longitude" : -91.2298, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.229799999999955, 
+        "y" : 40.711420000000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 54, 
+        "Location_ID" : "SS-06-A", 
+        "Latitude" : 40.63791, 
+        "Longitude" : -91.3187, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.318699999999978, 
+        "y" : 40.637910000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 55, 
+        "Location_ID" : "SS-07-A", 
+        "Latitude" : 40.18097, 
+        "Longitude" : -91.3778, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.377799999999979, 
+        "y" : 40.180970000000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 56, 
+        "Location_ID" : "SS-08", 
+        "Latitude" : 40.3545, 
+        "Longitude" : -91.4284, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.428399999999954, 
+        "y" : 40.35450000000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 57, 
+        "Location_ID" : "SS-09", 
+        "Latitude" : 40.54457, 
+        "Longitude" : -91.385, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.384999999999991, 
+        "y" : 40.544570000000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 58, 
+        "Location_ID" : "SS-10", 
+        "Latitude" : 40.12512, 
+        "Longitude" : -91.5178, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.517799999999966, 
+        "y" : 40.125120000000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 59, 
+        "Location_ID" : "SS-D-1-T5", 
+        "Latitude" : 40.23201, 
+        "Longitude" : -90.949283, 
+        "Result_Available" : "No", 
+        "Below_Background" : "Pending"
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.94928299999998, 
+        "y" : 40.232010000000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 60, 
+        "Location_ID" : "SS-D-2-T5", 
+        "Latitude" : 40.756379, 
+        "Longitude" : -91.272485, 
+        "Result_Available" : "Yes", 
+        "Below_Background" : "Yes"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.272484999999961, 
+        "y" : 40.756379000000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 61, 
+        "Location_ID" : "SS-D-3-T5", 
+        "Latitude" : 40.769917, 
+        "Longitude" : -91.287538, 
+        "Result_Available" : "No", 
+        "Below_Background" : "Pending"
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.287537999999984, 
+        "y" : 40.769917000000078
+      }
+    }
+  ]
+}
