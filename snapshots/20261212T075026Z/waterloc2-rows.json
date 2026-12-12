@@ -1,0 +1,1224 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 4326, 
+    "latestWkid" : 4326
+  }, 
+  "fields" : [
+    {
+      "name" : "OBJECTID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Location_ID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Location_ID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 50, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "LocationDescription", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "LocationDescription", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 100, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "LocationType", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "LocationType", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 2, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Longitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Longitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Latitude", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Latitude", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "OBJECTID" : 1, 
+        "Location_ID" : "143", 
+        "LocationDescription" : "North Fabius Lake", 
+        "LocationType" : "SW", 
+        "Longitude" : -92.523422, 
+        "Latitude" : 40.632193
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.523421999999982, 
+        "y" : 40.632193000000029
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 2, 
+        "Location_ID" : "144", 
+        "LocationDescription" : "Fox River", 
+        "LocationType" : "SW", 
+        "Longitude" : -92.404562, 
+        "Latitude" : 40.766803
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.404561999999942, 
+        "y" : 40.766803000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 3, 
+        "Location_ID" : "145", 
+        "LocationDescription" : "Des Moines River", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.98791, 
+        "Latitude" : 40.718391
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.987909999999943, 
+        "y" : 40.718391000000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 4, 
+        "Location_ID" : "146", 
+        "LocationDescription" : "Chariton River", 
+        "LocationType" : "SW", 
+        "Longitude" : -92.671592, 
+        "Latitude" : 40.418439
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.671591999999976, 
+        "y" : 40.418439000000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 5, 
+        "Location_ID" : "153", 
+        "LocationDescription" : "Cedar Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.3817785, 
+        "Latitude" : 40.8286151
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.381778499999939, 
+        "y" : 40.828615100000036
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 6, 
+        "Location_ID" : "155", 
+        "LocationDescription" : "Skunk River; 280th Ave", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.367106, 
+        "Latitude" : 40.791858
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.367105999999978, 
+        "y" : 40.791858000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 7, 
+        "Location_ID" : "156", 
+        "LocationDescription" : "Skunk River", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.275334, 
+        "Latitude" : 40.7539
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.275333999999987, 
+        "y" : 40.753900000000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 8, 
+        "Location_ID" : "162", 
+        "LocationDescription" : "Bonnell Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5677107, 
+        "Latitude" : 40.6971626
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.567710699999964, 
+        "y" : 40.69716260000007
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 9, 
+        "Location_ID" : "169", 
+        "LocationDescription" : "Lick Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.68374, 
+        "Latitude" : 40.62727
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.683739999999943, 
+        "y" : 40.627270000000067
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 10, 
+        "Location_ID" : "177", 
+        "LocationDescription" : "Des Moines River", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.745259, 
+        "Latitude" : 40.640469
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.745258999999976, 
+        "y" : 40.640469000000053
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 11, 
+        "Location_ID" : "179", 
+        "LocationDescription" : "Sugar Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5839611, 
+        "Latitude" : 40.5904477
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.583961099999954, 
+        "y" : 40.590447700000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 12, 
+        "Location_ID" : "192", 
+        "LocationDescription" : "Long Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.24290253, 
+        "Latitude" : 40.74963906
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.242902529999981, 
+        "y" : 40.74963906000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 13, 
+        "Location_ID" : "201", 
+        "LocationDescription" : "Fox River", 
+        "LocationType" : "SW", 
+        "Longitude" : -92.06139, 
+        "Latitude" : 40.65913
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.06138999999996, 
+        "y" : 40.659130000000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 14, 
+        "Location_ID" : "202", 
+        "LocationDescription" : "Des Moines River", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5671, 
+        "Latitude" : 40.4612
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.567099999999982, 
+        "y" : 40.461200000000076
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 15, 
+        "Location_ID" : "203", 
+        "LocationDescription" : "Sugar Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5841, 
+        "Latitude" : 40.5904
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.584099999999978, 
+        "y" : 40.590400000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 16, 
+        "Location_ID" : "205", 
+        "LocationDescription" : "Skunk River", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.27543, 
+        "Latitude" : 40.75367
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.275429999999972, 
+        "y" : 40.753670000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 17, 
+        "Location_ID" : "206", 
+        "LocationDescription" : "Des Moines River", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.7439, 
+        "Latitude" : 40.6389
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.74389999999994, 
+        "y" : 40.638900000000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 18, 
+        "Location_ID" : "207", 
+        "LocationDescription" : "Big Indian Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.8011, 
+        "Latitude" : 40.63638
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.801099999999963, 
+        "y" : 40.636380000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 19, 
+        "Location_ID" : "209", 
+        "LocationDescription" : "Little Rollins Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.7662, 
+        "Latitude" : 40.61354
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.766199999999969, 
+        "y" : 40.613540000000057
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 20, 
+        "Location_ID" : "210", 
+        "LocationDescription" : "Honey Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.8065, 
+        "Latitude" : 40.6983
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.806499999999971, 
+        "y" : 40.698300000000074
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 21, 
+        "Location_ID" : "212", 
+        "LocationDescription" : "Lost Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.2484, 
+        "Latitude" : 40.6962
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.248399999999947, 
+        "y" : 40.696200000000033
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 22, 
+        "Location_ID" : "213", 
+        "LocationDescription" : "Spring Creek", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.1857, 
+        "Latitude" : 40.77079
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.18569999999994, 
+        "y" : 40.770790000000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 23, 
+        "Location_ID" : "221", 
+        "LocationDescription" : "Chariton River", 
+        "LocationType" : "SW", 
+        "Longitude" : -92.85811209, 
+        "Latitude" : 40.79018296
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.858112089999963, 
+        "y" : 40.790182960000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 24, 
+        "Location_ID" : "43", 
+        "LocationDescription" : "Lake Geode", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.3846862, 
+        "Latitude" : 40.8282077
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.384686199999976, 
+        "y" : 40.828207700000064
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 25, 
+        "Location_ID" : "44", 
+        "LocationDescription" : "Big Hollow Lake", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.2224727, 
+        "Latitude" : 40.9526249
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.222472699999969, 
+        "y" : 40.952624900000046
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 26, 
+        "Location_ID" : "45", 
+        "LocationDescription" : "Wilson Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.4889388, 
+        "Latitude" : 40.6435405
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.488938799999971, 
+        "y" : 40.643540500000029
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 27, 
+        "Location_ID" : "46", 
+        "LocationDescription" : "East Lake Park ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5187703, 
+        "Latitude" : 40.9478387
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.518770299999971, 
+        "y" : 40.947838700000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 28, 
+        "Location_ID" : "48", 
+        "LocationDescription" : "Indian Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.7513565, 
+        "Latitude" : 40.6314907
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.751356499999986, 
+        "y" : 40.631490700000029
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 29, 
+        "Location_ID" : "49", 
+        "LocationDescription" : "Lake Darling ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.8894632, 
+        "Latitude" : 41.1887568
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.889463199999966, 
+        "y" : 41.188756800000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 30, 
+        "Location_ID" : "50", 
+        "LocationDescription" : "Lake Sugema ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.9939023, 
+        "Latitude" : 40.6873285
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.993902299999945, 
+        "y" : 40.687328500000035
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 31, 
+        "Location_ID" : "52", 
+        "LocationDescription" : "Coralville Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5315581, 
+        "Latitude" : 41.7254485
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.531558099999984, 
+        "y" : 41.725448500000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 32, 
+        "Location_ID" : "53", 
+        "LocationDescription" : "West Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -90.6756398, 
+        "Latitude" : 41.5235389
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.675639799999942, 
+        "y" : 41.523538900000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 33, 
+        "Location_ID" : "54", 
+        "LocationDescription" : "Lake Odessa ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.1138525, 
+        "Latitude" : 41.1998161
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.11385249999995, 
+        "y" : 41.199816100000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 34, 
+        "Location_ID" : "55", 
+        "LocationDescription" : "Chatfield Lake / PollMiller Park ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.4372626, 
+        "Latitude" : 40.7138971
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.43726259999994, 
+        "y" : 40.713897100000054
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 35, 
+        "Location_ID" : "56", 
+        "LocationDescription" : "Gladstone ", 
+        "LocationType" : "SW", 
+        "Longitude" : -90.9779813, 
+        "Latitude" : 40.8541128
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.977981299999954, 
+        "y" : 40.854112800000053
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 36, 
+        "Location_ID" : "57", 
+        "LocationDescription" : "Lake Storey ", 
+        "LocationType" : "SW", 
+        "Longitude" : -90.3835714, 
+        "Latitude" : 40.9882858
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.383571399999937, 
+        "y" : 40.988285800000028
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 37, 
+        "Location_ID" : "58", 
+        "LocationDescription" : "Canton Lake", 
+        "LocationType" : "SW", 
+        "Longitude" : -89.9861551, 
+        "Latitude" : 40.5743994
+      }, 
+      "geometry" : 
+      {
+        "x" : -89.986155099999962, 
+        "y" : 40.574399400000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 38, 
+        "Location_ID" : "60", 
+        "LocationDescription" : "Lake George ", 
+        "LocationType" : "SW", 
+        "Longitude" : -90.8296022, 
+        "Latitude" : 41.4312017
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.829602199999954, 
+        "y" : 41.431201700000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 39, 
+        "Location_ID" : "61", 
+        "LocationDescription" : "Argyle Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -90.7982464, 
+        "Latitude" : 40.4568696
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.798246399999982, 
+        "y" : 40.456869600000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 40, 
+        "Location_ID" : "62", 
+        "LocationDescription" : "La Harpe Reservoir ", 
+        "LocationType" : "SW", 
+        "Longitude" : -90.9609806, 
+        "Latitude" : 40.5930142
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.960980599999971, 
+        "y" : 40.593014200000027
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 41, 
+        "Location_ID" : "63", 
+        "LocationDescription" : "Carthage Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.1529521, 
+        "Latitude" : 40.4239783
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.152952099999936, 
+        "y" : 40.423978300000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 42, 
+        "Location_ID" : "64", 
+        "LocationDescription" : "Lake Horton ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.3817887, 
+        "Latitude" : 40.5453462
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.381788699999959, 
+        "y" : 40.54534620000004
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 43, 
+        "Location_ID" : "65", 
+        "LocationDescription" : "Lake Showme", 
+        "LocationType" : "SW", 
+        "Longitude" : -92.219925, 
+        "Latitude" : 40.44178
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.219924999999989, 
+        "y" : 40.441780000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 44, 
+        "Location_ID" : "66", 
+        "LocationDescription" : "Henry Sever Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.9745493, 
+        "Latitude" : 40.0078339
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.974549299999978, 
+        "y" : 40.007833900000037
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 45, 
+        "Location_ID" : "67", 
+        "LocationDescription" : "LaBelle Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.8979151, 
+        "Latitude" : 40.0919375
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.897915099999977, 
+        "y" : 40.091937500000029
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 46, 
+        "Location_ID" : "68", 
+        "LocationDescription" : "Wakonda Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.5197362, 
+        "Latitude" : 40.0000234
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.519736199999954, 
+        "y" : 40.000023400000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 47, 
+        "Location_ID" : "69", 
+        "LocationDescription" : " Fox Valley Lake ", 
+        "LocationType" : "SW", 
+        "Longitude" : -91.7699302, 
+        "Latitude" : 40.5025087
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.769930199999976, 
+        "y" : 40.502508700000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 48, 
+        "Location_ID" : "IA0400900", 
+        "LocationDescription" : "Rathbun Regional Water Association (Rathbun) Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.80493106, 
+        "Latitude" : 40.83972095
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.804931059999944, 
+        "y" : 40.839720950000071
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 49, 
+        "Location_ID" : "IA2909053", 
+        "LocationDescription" : "Burlington Municipal Waterworks Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.12566981, 
+        "Latitude" : 40.80953368
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.125669809999977, 
+        "y" : 40.809533680000072
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 50, 
+        "Location_ID" : "IA5225079", 
+        "LocationDescription" : "Iowa City Water Department Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.52840213, 
+        "Latitude" : 41.65456154
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.528402129999961, 
+        "y" : 41.654561540000032
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 51, 
+        "Location_ID" : "IA5225101", 
+        "LocationDescription" : "University Water System Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.56513322, 
+        "Latitude" : 41.66300015
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.56513321999995, 
+        "y" : 41.663000150000073
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 52, 
+        "Location_ID" : "IA5640019", 
+        "LocationDescription" : "Keokuk Municipal Water Works", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.40176216, 
+        "Latitude" : 40.415186
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.401762159999976, 
+        "y" : 40.415186000000062
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 53, 
+        "Location_ID" : "IA8222001", 
+        "LocationDescription" : "Iowa-American Water CO-Davenport Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.55672224, 
+        "Latitude" : 41.55458741
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.556722239999942, 
+        "y" : 41.554587410000067
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 54, 
+        "Location_ID" : "IA9083012", 
+        "LocationDescription" : "Ottumwa Water Works Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.41677664, 
+        "Latitude" : 41.02825192
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.416776639999966, 
+        "y" : 41.028251920000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 55, 
+        "Location_ID" : "IL0010650", 
+        "LocationDescription" : "Quincy Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.37978406, 
+        "Latitude" : 39.93924682
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.379784059999963, 
+        "y" : 39.939246820000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 56, 
+        "Location_ID" : "IL0570950", 
+        "LocationDescription" : "Vermont Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.43111058, 
+        "Latitude" : 40.29598782
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.431110579999938, 
+        "y" : 40.29598782000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 57, 
+        "Location_ID" : "IL0670400", 
+        "LocationDescription" : "Hamilton Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.34047536, 
+        "Latitude" : 40.39466611
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.340475359999971, 
+        "y" : 40.39466611000006
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 58, 
+        "Location_ID" : "IL0670500", 
+        "LocationDescription" : "Nauvoo Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.38777109, 
+        "Latitude" : 40.54474183
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.387771089999944, 
+        "y" : 40.544741830000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 59, 
+        "Location_ID" : "IL0670650", 
+        "LocationDescription" : "Warsaw Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.4357318, 
+        "Latitude" : 40.3499732
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.435731799999985, 
+        "y" : 40.349973200000079
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 60, 
+        "Location_ID" : "IL1090100", 
+        "LocationDescription" : "Blandinsville Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.8678726, 
+        "Latitude" : 40.55422733
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.867872599999941, 
+        "y" : 40.55422733000006
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 61, 
+        "Location_ID" : "IL1090350", 
+        "LocationDescription" : "Macomb Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.6754517, 
+        "Latitude" : 40.46032732
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.67545169999994, 
+        "y" : 40.460327320000033
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 62, 
+        "Location_ID" : "IL1370200", 
+        "LocationDescription" : "Jacksonville Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.23588285, 
+        "Latitude" : 39.73047247
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.235882849999939, 
+        "y" : 39.730472470000052
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 63, 
+        "Location_ID" : "IL1435030", 
+        "LocationDescription" : "IL American-Peoria Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -89.63327653, 
+        "Latitude" : 40.74268955
+      }, 
+      "geometry" : 
+      {
+        "x" : -89.633276529999989, 
+        "y" : 40.74268955000008
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 64, 
+        "Location_ID" : "IL1610250", 
+        "LocationDescription" : "East Moline Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.43145726, 
+        "Latitude" : 41.50942853
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.431457259999945, 
+        "y" : 41.509428530000037
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 65, 
+        "Location_ID" : "IL1610450", 
+        "LocationDescription" : "Moline Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.49388988, 
+        "Latitude" : 41.4865814
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.493889879999983, 
+        "y" : 41.486581400000034
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 66, 
+        "Location_ID" : "IL1610650", 
+        "LocationDescription" : "Rock Island Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.5758275, 
+        "Latitude" : 41.47639344
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.575827499999946, 
+        "y" : 41.476393440000038
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 67, 
+        "Location_ID" : "IL1615387", 
+        "LocationDescription" : "Rock Island Arsenal, US Army Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -90.54446982, 
+        "Latitude" : 41.52214508
+      }, 
+      "geometry" : 
+      {
+        "x" : -90.544469819999961, 
+        "y" : 41.52214508000003
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 68, 
+        "Location_ID" : "MO2010093", 
+        "LocationDescription" : "Bowling Green Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.19584207, 
+        "Latitude" : 39.3420057
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.195842069999969, 
+        "y" : 39.342005700000072
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 69, 
+        "Location_ID" : "MO2010344", 
+        "LocationDescription" : "Hannibal Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.38616966, 
+        "Latitude" : 39.70738486
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.38616965999995, 
+        "y" : 39.707384860000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 70, 
+        "Location_ID" : "MO2010429", 
+        "LocationDescription" : "Kirksville Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.5800051, 
+        "Latitude" : 40.19827944
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.580005099999937, 
+        "y" : 40.198279440000078
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 71, 
+        "Location_ID" : "MO2010479", 
+        "LocationDescription" : "Louisiana Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.06390615, 
+        "Latitude" : 39.44332896
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.06390614999998, 
+        "y" : 39.443328960000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 72, 
+        "Location_ID" : "MO2010487", 
+        "LocationDescription" : "Macon Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.47043701, 
+        "Latitude" : 39.7393475
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.470437009999955, 
+        "y" : 39.739347500000065
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 73, 
+        "Location_ID" : "MO2010513", 
+        "LocationDescription" : "Memphis Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.17012299, 
+        "Latitude" : 40.46131578
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.170122989999982, 
+        "y" : 40.461315780000064
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 74, 
+        "Location_ID" : "MO2010538", 
+        "LocationDescription" : "Monroe City Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.73149129, 
+        "Latitude" : 39.65463429
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.731491289999951, 
+        "y" : 39.654634290000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 75, 
+        "Location_ID" : "MO2010736", 
+        "LocationDescription" : "Shelbina Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -92.03853731, 
+        "Latitude" : 39.69259128
+      }, 
+      "geometry" : 
+      {
+        "x" : -92.038537309999981, 
+        "y" : 39.692591280000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 76, 
+        "Location_ID" : "MO2010812", 
+        "LocationDescription" : "Vandalia Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.48997995, 
+        "Latitude" : 39.30603809
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.489979949999963, 
+        "y" : 39.306038090000072
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 77, 
+        "Location_ID" : "MO2020421", 
+        "LocationDescription" : "Clarence Cannon Wholesale Water Commission - Public Water System", 
+        "LocationType" : "PW", 
+        "Longitude" : -91.84921271, 
+        "Latitude" : 39.5425939
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.849212709999961, 
+        "y" : 39.542593900000043
+      }
+    }
+  ]
+}
