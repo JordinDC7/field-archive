@@ -201,6 +201,28 @@
      ],
      "n_added": 6,
      "n_removed": 2
+    },
+    {
+     "file": "20261216T043237Z",
+     "utc": "2026-12-16T04:32:37+00:00",
+     "sha": "419856d0e857842764719a61b01fc980183e4751d23048fb00f4b55e2b6fa1f4",
+     "raw_sha": "751c2ef02fa9016f1099eef4ee8070f0fbfb3b2368c2a156bb1e6caa32a48e04",
+     "lines": 113,
+     "first": false,
+     "added": [
+      "December 15, 2026, Update",
+      "Over the weekend, TARTA continued to maintain boom on the Ottawa River, install trenches on-site, and collect water and product from on-site catch basins. Workers also installed a sewer bypass system to divert uncontaminated stormwater from the TARTA property to a catch basin located at the City of Toledo property next door.",
+      "As of Sunday morning, crews had collected:",
+      "867 cubic yards of soil",
+      "626,000 gallons of on-site oil/water mix (mostly stormwater)",
+      "675,000 gallons of off-site oil/water mix (mostly river water)",
+      "50 cubic yards of diesel impacted debris",
+      "50 cubic yards of concrete (from on-site demolition required to access the sewer)",
+      "U.S. EPA left the site Sunday evening. TARTA continues work at the site and on the Ottawa River under Ohio EPA oversight."
+     ],
+     "removed": [],
+     "n_added": 9,
+     "n_removed": 0
     }
    ],
    "incident": "ottawa-river"
