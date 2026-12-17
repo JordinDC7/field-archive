@@ -156,16 +156,26 @@
    ]
   },
   {
-   "q": "Is the soil in parks and along roads affected?",
-   "status": "part",
-   "label": "Public areas only",
-   "shows": "We found 117 result rows at 57 locations, including 7 duplicates. 4 locations have no after-sample. Detected values span 6.09–29.4 mg/kg. Of 53 paired locations, 28 had non-detects both times. Using the highest value per phase and reporting limits for non-detects, 19 of 25 remaining pairs rose. Restricting the comparison to detections both times gives 16 of 21. The lab batches differed before and after. These comparisons alone cannot tell us why readings differed.",
-   "settle": "The lab's quality-control records for both batches.",
+   "q": "What did soil tests in parks and along roads show?",
+   "status": "yes",
+   "label": "Answered for tested sites",
+   "shows": "EPA’s table lists 117 results at 57 locations. The highest reported concentration was 29.4 mg/kg. All results were below EPA’s screening level of 200 mg/kg. These measurements apply only to the places and dates sampled.",
    "s": [
     "S3",
     "S8",
     "S60",
     "S12"
+   ]
+  },
+  {
+   "q": "Did the detonation change lead levels in soil?",
+   "status": "part",
+   "label": "Cause uncertain",
+   "shows": "Of 53 locations tested before and after, 28 had no detections in either round. When we used the reporting limit for non-detects, 19 of the other 25 sites had higher values afterward. Among the 21 sites with detections both times, 16 had higher readings. The lab used different batches for the two rounds. These comparisons cannot establish the cause.",
+   "settle": "The lab’s quality-control records for both batches.",
+   "s": [
+    "S3",
+    "S8"
    ]
   },
   {
@@ -477,6 +487,10 @@
   ]
  ],
  "corrections": [
+  [
+   "Dec 17, 2026",
+   "We separated the soil measurements at tested sites from the question of what caused the differences. The measured results are available. The cause remains uncertain."
+  ],
   [
    "Dec 17, 2026",
    "The water download and copy buttons previously skipped three rows at location 47 because it had no coordinates. Both now include all 241 rows across 78 IDs. The map still shows 77 locations. The air filter download now contains only the 39 location summaries. Four additional sites appear on the map without results."
