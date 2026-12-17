@@ -1,21 +1,100 @@
 {
- "about": "Short, dated rundowns of what changed in each event, before you dig into the data. Every fact links to its source.",
+ "about": "Dated notes on environmental sampling and agency reports. Each update links to its sources.",
  "posts": [
+  {
+   "slug": "2026-12-17-iowa-residential-results",
+   "incident": "iaaap",
+   "date": "2026-12-17",
+   "title": "Iowa residential testing and the latest public results",
+   "author": "Field Archive",
+   "summary": "EPA says it provided results to property owners. The seven public data files we checked were unchanged from Dec 5.",
+   "intro": "We checked EPA’s residential results link, compared the latest sampling tables with our saved copies and reviewed the University of Iowa’s dust study.",
+   "points": [
+    {
+     "t": "EPA says it provided property owners with results for their homes. We could not verify individual delivery or find a public table of household measurements in the sources we checked on Dec 17.",
+     "s": [
+      "S56",
+      "S57",
+      "S58"
+     ]
+    },
+    {
+     "t": "The “Click for results” link in EPA’s residential panel opened a Nov 20 letter to the governor. It describes sampling plans and predates the detonation. We first saw the link in the Dec 12 copy of the viewer.",
+     "s": [
+      "S57",
+      "S63",
+      "S38",
+      "S58"
+     ]
+    },
+    {
+     "t": "EPA concluded on Dec 5 that the detonation did not increase lead in air, soil, water or dust outside the plant. Our review of public tables cannot independently establish what happened at individual homes.",
+     "s": [
+      "S54",
+      "S56"
+     ]
+    },
+    {
+     "t": "The seven readable layer files matched Dec 5 byte for byte. Five other requests returned “Token Required”, including two older water layers, an older soil list and the dust and tap placeholders. The access response tells us nothing about the contents behind it.",
+     "s": [
+      "S58",
+      "S62"
+     ]
+    },
+    {
+     "t": "The water table contains 241 rows from 78 location IDs. The lab detected no lead in 57 treated samples from 30 systems. Eight untreated samples from five systems had detections after the event. Each had a same-day treated sample with no detection. EPA attributes the variation to background lead and sampling conditions.",
+     "s": [
+      "S52",
+      "S61",
+      "S54"
+     ]
+    },
+    {
+     "t": "University of Iowa researchers reported no detectable lead on surface wipes at six sites. More sensitive testing of dust collected in dishes found small amounts of lead. These preliminary measurements cannot establish the source or exposure at any home.",
+     "s": [
+      "S33",
+      "S59"
+     ]
+    },
+    {
+     "t": "We corrected the water export to include three rows without coordinates and separated air filter locations from sample counts. Our corrections log explains the changes.",
+     "s": [
+      "S52",
+      "S4",
+      "S37"
+     ]
+    }
+   ],
+   "links": [
+    [
+     "Check your area",
+     "#area"
+    ],
+    [
+     "Download data",
+     "#data"
+    ],
+    [
+     "Source review",
+     "#claims"
+    ]
+   ]
+  },
   {
    "slug": "2026-12-08-iowa-water-update",
    "incident": "iaaap",
    "date": "2026-12-08",
-   "title": "Iowa update: what changed in EPA's water results",
-   "summary": "EPA added and changed water results on Dec 5. Treated drinking water: no lead found. Untreated water: lead reported at five systems after the blast. EPA says it is background lead.",
+   "title": "What changed in Iowa’s water results",
+   "summary": "The Dec 5 update expanded the water table. Treated samples showed no detections. Untreated samples had detections at five systems after the event.",
    "points": [
     {
-     "t": "EPA added and changed its water results on Dec 5. The public table now has 241 results from 77 places.",
+     "t": "The public table has 241 water results across 78 location IDs. We mapped 77 IDs. The three rows at location 47 have no coordinates.",
      "s": [
       "S52"
      ]
     },
     {
-     "t": "Treated drinking water: no lead found in any of the 57 samples from 30 water plants after the blast.",
+     "t": "The lab detected no lead in 57 treated samples from 30 plants after the detonation.",
      "s": [
       "S52"
      ]
@@ -27,7 +106,7 @@
      ]
     },
     {
-     "t": "EPA says its scientists concluded the blast \"did not produce an increase of lead in air, soil, water, or dust outside of IAAAP.\" Its dust results aren't public yet, so we can't check that part.",
+     "t": "EPA concluded on Dec 5 that the detonation did not increase lead in air, soil, water or dust outside the plant.",
      "s": [
       "S54"
      ]
@@ -51,10 +130,10 @@
      ]
     },
     {
-     "t": "EPA also moved, relabelled and removed some earlier water results, and made an older water dataset private. We haven't found a public note explaining why. Our saved copies keep every version.",
+     "t": "Our copies show changes in water sample locations, labels and which rows were present. The earlier water layer required a token when we checked on Dec 4. We cannot determine why from the files.",
      "s": [
       "S52",
-      "S2"
+      "S62"
      ]
     },
     {
@@ -62,7 +141,7 @@
      "s": []
     }
    ],
-   "missing": "Tap water from homes, dust, and soil at homes are still not public. We'll post again when they are.",
+   "missing": "Household testing is discussed separately in our Dec 17 update.",
    "links": [
     [
      "Check your ZIP code",
@@ -78,7 +157,7 @@
     ]
    ],
    "author": "Field Archive",
-   "intro": "Here's the quick rundown of what changed since our last update, before you dig into the data."
+   "intro": "Updated Dec 17 to explain the difference between location IDs and points on the map."
   }
  ]
 }

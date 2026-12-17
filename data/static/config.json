@@ -4,19 +4,19 @@
  "title": "Iowa Army Ammunition Plant lead detonation",
  "shareTitle": "Field Archive: independent record of the Iowa lead detonation data",
  "preview": {
-  "title": "Iowa Army Ammunition Plant lead detonation: the public test results",
-  "description": "An independent record of what EPA and the Army have published since the Nov 25, 2026 detonation in Middletown, Iowa, and what is still missing. Look up the public results nearest your ZIP code. Free, with sources. Not affiliated with any agency.",
+  "title": "Iowa Army Ammunition Plant | Sampling results and updates",
+  "description": "Look up local air, water and soil results near Middletown, Iowa. Read EPA’s assessment, the independent review and the limits of the public data.",
   "image": "og-iowa.png",
   "imageAlt": "Field Archive. Iowa Army Ammunition Plant lead detonation, Nov 25, 2026. What EPA and the Army have published, and what is still missing. Independent public record."
  },
  "repo": "JordinDC7/field-archive",
  "map": {
   "center": [
-   -91.5,
-   40.68
+   -91.44,
+   40.725
   ],
-  "zoom": 9,
-  "zoomPhone": 8.3,
+  "zoom": 8.95,
+  "zoomPhone": 7.95,
   "rings": [
    5,
    10,
@@ -24,45 +24,49 @@
   ],
   "key": [
    [
+    "border-radius:50%;background:#a13325",
+    "Plant"
+   ],
+   [
     "border-radius:50%;background:#7a5a36",
-    "soil"
+    "Soil"
    ],
    [
     "icon:tri:#2e6f8e:#2e6f8e",
-    "water"
+    "Water"
    ],
    [
     "icon:tri:#c27400:#c27400",
-    "lead reported"
+    "Water detection"
    ],
    [
     "background:#121212",
-    "air filter"
+    "Air filter"
    ],
    [
     "icon:dia:#fff:#121212",
-    "air monitor"
+    "Monitor"
    ]
   ],
   "legend": [
    [
     "icon:tri:#c27400:#c27400",
-    "Amber triangle: lead reported in a water sample after the blast. Cause not shown."
+    "Amber triangle · Lead detected in untreated water after the detonation. These tests cannot establish the source."
    ],
    [
     "icon:tri:#fff:#c27400",
-    "Amber outline: lead reported only in a sample before the blast. Cause not shown."
+    "Amber outline · Lead detected only before the detonation."
    ],
    [
     "border-radius:50%;background:#d9c7a8;border:1px solid #7a5a36",
-    "Soil: dark brown read higher after the blast than before, light brown lower, grey not detected."
+    "Soil · Dark brown indicates a higher value after the event, light brown a lower or equal value, grey two non-detects and white an incomplete pair."
    ],
    [
     "icon:sq:#fff:#121212",
     "Hollow square: air-filter result not published."
    ]
   ],
-  "legendNote": "Colours are not a danger rating. The red dot is the blast site. Tap any point for its results."
+  "legendNote": "The red dot marks the approximate plant location. The shaded areas show Army forecasts. Colors indicate sample categories and carry no risk rating."
  },
  "site": {
   "label": "Iowa Army Ammunition Plant"
@@ -72,24 +76,34 @@
   "long": "EPA, the U.S. Army, the University of Iowa"
  },
  "healthContact": "For health questions talk to your doctor or Iowa HHS.",
- "about": "Independent project led by a former U.S. Army CBRN specialist (74D) with hazmat response experience; not affiliated with EPA or the Army. Analysis is AI-assisted and checked against the source files. A FOIA request for raw instrument and lab records is pending.",
+ "about": "Independent project led by a former U.S. Army CBRN specialist (74D) with hazmat response experience. The project is independent of EPA and the Army. Analysis is AI-assisted and checked against the source files. The archive has requested raw instrument and lab records under FOIA.",
  "method": {
   "intro": "We download EPA's public data directly."
  },
- "timelineNote": "Dates from EPA's letter to the governor, the Army's permit application and news reports.",
- "notPublic": "Not public: dust and wipe results, tap water, soil near buildings, and Army permit monitoring.",
+ "timelineNote": "Dates come from agency notices, news reports and archive checks. Capture times are Central. A capture shows when we observed a change.",
+ "notPublic": "The Dec 17 review found no public table of individual residential results in the sources checked.",
  "check": {
-  "intro": "What EPA and the Army said they would do, and what EPA has said about the results, set against the public record.",
-  "claimsTitle": "EPA's statements vs EPA's data",
-  "claimsIntro": "We tested {n} public EPA statements against EPA's own data files. Most of the numbers hold up.",
+  "intro": "We compare agency statements with the records available at the time. Different reporting periods, methods and privacy limits can leave questions open. We explain those limits alongside each finding.",
+  "claimsTitle": "Agency statements and supporting data",
+  "claimsIntro": "Open any of the {n} statements to see the supporting records and the limits of the comparison.",
   "defaultWho": "EPA",
-  "claimsNote": "Statements are quoted or paraphrased from EPA news releases and its dashboard, Nov 25 – Dec 5. The numbers after each finding are its sources.",
+  "claimsNote": "We quote or summarize statements from EPA releases and its dashboard. The labels describe how closely the records can be compared.",
   "claimsSources": [
    "S7",
    "S8",
    "S18",
    "S19",
-   "S37"
+   "S37",
+   "S54",
+   "S55",
+   "S60"
   ]
- }
+ },
+ "shortTitle": "Iowa Army Ammunition Plant",
+ "resultLayers": [
+  "xact",
+  "watertable",
+  "cassette",
+  "soiltable"
+ ]
 }

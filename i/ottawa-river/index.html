@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Field Archive: Ottawa River oil spill, Toledo</title>
 <meta name="description" content="EPA says the oil came from the Toledo Area Regional Transit Authority and that about 6,000 gallons of oil and water mix has been collected. No test results are public.">
-<meta name="theme-color" content="#1b2126">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Crect width='26' height='26' rx='5' fill='%23a3195b'/%3E%3Cpath d='M6.5 8.5h13M6.5 13h13M6.5 17.5h7' stroke='%23fff' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#132e32">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23132e32'/%3E%3Cpath d='M4 11 16 5l12 6-12 6z' fill='%2391e2ca'/%3E%3Cpath d='m5 16 11 5.5L27 16M5 21l11 5.5L27 21' stroke='%2391e2ca' stroke-width='2' fill='none'/%3E%3C/svg%3E">
 <link rel="alternate" type="application/rss+xml" title="Field Archive updates" href="feed.xml">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Field Archive">
@@ -15,34 +15,35 @@
 <meta property="og:image" content="https://jordindc7.github.io/field-archive/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@87.5,600;87.5,700&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link href="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.css" rel="stylesheet">
 <link href="../../assets/app.css" rel="stylesheet">
 <script>window.FA_GC=1</script><script data-goatcounter="https://booffallo.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
+<a class="skip" href="#pbody">Skip to the record</a>
 <header class="top">
- <a class="brand" href="#overview" aria-label="Field Archive, summary"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="26" height="26" rx="5" fill="var(--mark)"/><path d="M6.5 8.5h13M6.5 13h13M6.5 17.5h7" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/><circle cx="18" cy="17.5" r="2.4" fill="none" stroke="#fff" stroke-width="1.8"/></svg><b>Field Archive</b></a>
- <div class="inc"><span class="inc-t">Ottawa River oil spill, Toledo, Ohio</span><span class="inc-s" id="asof">Loading record…</span></div>
+ <a class="brand" href="all/"><svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="#8fe2c7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true"><path d="M2 11 16 4l14 7-14 7z" fill="#91e2ca" stroke="none"/><path d="m3 16 13 6.5L29 16M3 21l13 6.5L29 21"/></svg><b>Field Archive</b></a>
+ <div class="inc"><a class="nav-home" href="all/">All incidents</a><span class="crumb" aria-hidden="true">/</span><span class="inc-t">Ottawa River oil spill, Toledo, Ohio</span></div>
  <div class="mode" role="group" aria-label="Detail level"><button id="mPlain" aria-pressed="true">Plain</button><button id="mExpert" aria-pressed="false">Expert</button></div>
 </header>
-<nav class="nav" id="nav" aria-label="Sections">
- <a href="#overview">Summary</a><a href="#area">Check area</a><a href="#questions">Questions</a><a href="#claims">Fact check</a><a href="#timeline">Timeline</a><a href="#archive">Archive</a><a href="#evidence">Evidence</a><a href="#data">Data</a><a href="#updates">Updates</a><a href="#sources">Sources</a>
+<nav class="nav" id="nav" aria-label="Record sections">
+ <a href="#overview">Overview</a><a href="#area">Check area</a><a href="#questions">Questions</a><a href="#claims">Source review</a><a href="#timeline">Timeline</a><a href="#evidence">Analysis</a><a href="#data">Data</a><a href="#archive">Archive</a><a href="#updates">Updates</a><a href="#sources">Sources</a>
 </nav>
-
 <div class="stage">
- <div id="map" aria-label="Map of published samples"></div>
+ <div id="map" role="region" aria-label="Location map"></div>
  <div class="mapui">
   <div class="basemaps" role="group" aria-label="Base map"><button data-b="streets" aria-pressed="true">Streets</button><button data-b="topo" aria-pressed="false">Topo</button><button data-b="satellite" aria-pressed="false">Satellite</button></div>
-  <details class="layers" open><summary>Map layers</summary><div id="layerlist"></div></details>
+  <details class="layers"><summary aria-label="Map layers and key"><svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Layers<span class="phone-key"> &amp; key</span></summary><div id="layerlist"></div></details>
  </div>
- <aside class="panel" id="panel" data-sheet="peek">
-  <button class="handle" id="handle" aria-label="Expand or shrink panel"><span></span></button>
-  <div class="pbody" id="pbody"><p class="muted">Loading…</p></div>
- </aside>
+ <div id="mapstatus" role="status"></div>
+ <main class="panel" id="panel" data-sheet="peek">
+  <button class="handle" id="handle" aria-controls="pbody" aria-label="Expand or shrink panel"><span></span></button>
+  <div class="pbody" id="pbody" tabindex="-1"><p class="muted">Loading the record…</p></div>
+ </main>
 </div>
 <nav class="dock" id="dock" aria-label="Sections">
- <a href="#overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Summary</span></a><a href="#area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Check area</span></a><a href="#questions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.2 1-1.2 2"/><path d="M12 17h.01"/></svg><span>Questions</span></a><a href="#claims"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span>Fact check</span></a><a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg><span>More</span></a>
+ <a href="#overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>Overview</span></a><a href="#area"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></svg><span>Check area</span></a><a href="#questions"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.6 9.6a2.5 2.5 0 1 1 3.6 2.2c-.8.5-1.2 1-1.2 2"/><path d="M12 17h.01"/></svg><span>Questions</span></a><a href="#claims"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM9 8h6M9 12h6M9 16h3"/></svg><span>Review</span></a><a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h.01M12 12h.01M19 12h.01"/></svg><span>More</span></a>
 </nav>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/4.7.1/maplibre-gl.min.js"></script>

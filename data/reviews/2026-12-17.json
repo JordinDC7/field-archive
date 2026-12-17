@@ -1,0 +1,143 @@
+{
+ "title": "Field Archive public data comparison, Dec 17, 2026",
+ "baseline": "20261205T202850Z",
+ "previous": "20261212T075026Z",
+ "method": "Compare SHA-256 hashes of the response bytes. A match on a token request describes the error response only. The contents behind an access requirement cannot be compared.",
+ "snapshot_url": "https://jordindc7.github.io/field-archive/snapshots/",
+ "checks": [
+  {
+   "file": "xact-rows.json",
+   "utc": "2026-12-17T13:23:41+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Xact_Data_Public_Viewer/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "fd93940ae0c8be11088ddf832c8199f1e54c649f0b558202f5e21c1331f9a434",
+   "dec12_sha256": "fd93940ae0c8be11088ddf832c8199f1e54c649f0b558202f5e21c1331f9a434",
+   "dec5_sha256": "fd93940ae0c8be11088ddf832c8199f1e54c649f0b558202f5e21c1331f9a434",
+   "rows": 415
+  },
+  {
+   "file": "air-rows.json",
+   "utc": "2026-12-17T13:23:42+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Sampling_and_Monitoring_Location/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "fadf7a1959118b6a47df2d493a18b422dd8aaf799c6493b3f0fe48b4aa2f3d80",
+   "dec12_sha256": "fadf7a1959118b6a47df2d493a18b422dd8aaf799c6493b3f0fe48b4aa2f3d80",
+   "dec5_sha256": "fadf7a1959118b6a47df2d493a18b422dd8aaf799c6493b3f0fe48b4aa2f3d80",
+   "rows": 43
+  },
+  {
+   "file": "soil-rows.json",
+   "utc": "2026-12-17T13:23:43+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Soil_Sampling_Location/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "dec12_sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "api_error": 499,
+   "response": "Token Required"
+  },
+  {
+   "file": "legacy-rows.json",
+   "utc": "2026-12-17T13:23:43+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Location/FeatureServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "dec12_sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "api_error": 499,
+   "response": "Token Required"
+  },
+  {
+   "file": "dust-rows.json",
+   "utc": "2026-12-17T13:23:43+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "dec12_sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "api_error": 499,
+   "response": "Token Required"
+  },
+  {
+   "file": "tap-rows.json",
+   "utc": "2026-12-17T13:23:44+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Dust_and_Tap_Water_Placeholders/FeatureServer/1/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "dec12_sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "api_error": 499,
+   "response": "Token Required"
+  },
+  {
+   "file": "water-rows.json",
+   "utc": "2026-12-17T13:23:44+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/IAAAP_Water_Sampling_Locations/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "dec12_sha256": "06e467aec7ba27d5107a5e00d79c4b11221d46836625a2b30a62c8dea0e63623",
+   "api_error": 499,
+   "response": "Token Required"
+  },
+  {
+   "file": "cassette-rows.json",
+   "utc": "2026-12-17T13:23:45+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Air_Cassette_Sample_Results/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "f0f2e7fab21d27a4b34e4c336e7bfd0f6d277dcd7a4f83012773d5ab9e740fd6",
+   "dec12_sha256": "f0f2e7fab21d27a4b34e4c336e7bfd0f6d277dcd7a4f83012773d5ab9e740fd6",
+   "dec5_sha256": "f0f2e7fab21d27a4b34e4c336e7bfd0f6d277dcd7a4f83012773d5ab9e740fd6",
+   "rows": 39
+  },
+  {
+   "file": "soilloc2-rows.json",
+   "utc": "2026-12-17T13:23:46+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Locations/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "e07856524d5c9e1712c474f2bea0d0d04f3aba13c1fd9b4ebee8aa80470d1b10",
+   "dec12_sha256": "e07856524d5c9e1712c474f2bea0d0d04f3aba13c1fd9b4ebee8aa80470d1b10",
+   "dec5_sha256": "e07856524d5c9e1712c474f2bea0d0d04f3aba13c1fd9b4ebee8aa80470d1b10",
+   "rows": 61
+  },
+  {
+   "file": "soiltable-rows.json",
+   "utc": "2026-12-17T13:23:46+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Non_Structures_Soils_Table2/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "adeaad65c3edb0639dfc8c482bcc1e54253fa28924e0dc20f201175d7d00be79",
+   "dec12_sha256": "adeaad65c3edb0639dfc8c482bcc1e54253fa28924e0dc20f201175d7d00be79",
+   "dec5_sha256": "adeaad65c3edb0639dfc8c482bcc1e54253fa28924e0dc20f201175d7d00be79",
+   "rows": 117
+  },
+  {
+   "file": "waterloc2-rows.json",
+   "utc": "2026-12-17T13:23:47+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Water_Sampling_Locations/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "6a0d608573128388c15c362a2314bc9a60f98324c2264f7ed67d637dc38304b6",
+   "dec12_sha256": "6a0d608573128388c15c362a2314bc9a60f98324c2264f7ed67d637dc38304b6",
+   "dec5_sha256": "6a0d608573128388c15c362a2314bc9a60f98324c2264f7ed67d637dc38304b6",
+   "rows": 77
+  },
+  {
+   "file": "watertable-rows.json",
+   "utc": "2026-12-17T13:23:48+00:00",
+   "url": "https://services.arcgis.com/cJ9YHowT8TU7DUyn/arcgis/rest/services/Prioirty_Water_Sample_Results/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&resultRecordCount=2000&f=pjson",
+   "sha256": "91d9bfd2ffcca1c2189f7cc35c9616c31f795fba1588040bfa739e4e37d29897",
+   "dec12_sha256": "91d9bfd2ffcca1c2189f7cc35c9616c31f795fba1588040bfa739e4e37d29897",
+   "dec5_sha256": "91d9bfd2ffcca1c2189f7cc35c9616c31f795fba1588040bfa739e4e37d29897",
+   "rows": 241
+  },
+  {
+   "file": "item-1ddcf8b9d8314971b00dac8893ae9cd6-data.json",
+   "utc": "2026-12-17T13:23:49+00:00",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/1ddcf8b9d8314971b00dac8893ae9cd6/data?f=pjson",
+   "sha256": "bde94a208eba601c05eb3d777110934cedcf8618ef4771e15665ed964691b38f",
+   "dec12_sha256": "bde94a208eba601c05eb3d777110934cedcf8618ef4771e15665ed964691b38f"
+  },
+  {
+   "file": "item-e4ba31040dbf402c8129cad4d82370da-data.json",
+   "utc": "2026-12-17T13:23:51+00:00",
+   "url": "https://www.arcgis.com/sharing/rest/content/items/e4ba31040dbf402c8129cad4d82370da/data?f=pjson",
+   "sha256": "d0abb9a37323eaf2c5663cd200720a65b868839465bdeb23ad24157887a5ca44",
+   "dec12_sha256": "d0abb9a37323eaf2c5663cd200720a65b868839465bdeb23ad24157887a5ca44"
+  }
+ ],
+ "residential_link": {
+  "viewer_file": "item-1ddcf8b9d8314971b00dac8893ae9cd6-data.json",
+  "page": "page_11",
+  "button": "widget_43",
+  "dialog": "dialog_3",
+  "text": "widget_38",
+  "link": "widget_39",
+  "target": "https://response.epa.gov/sites/17211/files/R7%20Letter%20to%20Governor%20Reynolds.pdf",
+  "target_sha256": "3ad157d1db33b19b292fc0898c412d12bf5470b9c280703f11e5209bdd8165fd",
+  "prior_viewer_sha256": "1afd08463eb3c096c9c8b4b641fd14198483d64e418a46b40d2bfbea1637e2e8",
+  "prior_capture": "20261211T150433Z"
+ }
+}

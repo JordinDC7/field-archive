@@ -5,6 +5,7 @@
    "utc": "2026-12-12T07:50:26+00:00",
    "requests": 58,
    "restricted": 29,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -198,6 +199,7 @@
    "utc": "2026-12-11T15:04:33+00:00",
    "requests": 58,
    "restricted": 29,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -393,6 +395,7 @@
    "utc": "2026-12-10T00:22:18+00:00",
    "requests": 58,
    "restricted": 26,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -585,6 +588,7 @@
    "utc": "2026-12-05T20:28:50+00:00",
    "requests": 58,
    "restricted": 12,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -788,6 +792,7 @@
    "utc": "2026-12-05T07:44:22+00:00",
    "requests": 58,
    "restricted": 12,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -976,6 +981,7 @@
    "utc": "2026-12-04T22:44:37+00:00",
    "requests": 58,
    "restricted": 12,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -1160,6 +1166,7 @@
    "utc": "2026-12-04T04:17:39+00:00",
    "requests": 58,
    "restricted": 6,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -1335,6 +1342,7 @@
    "utc": "2026-12-04T00:21:44+00:00",
    "requests": 50,
    "restricted": 8,
+   "missing_files": [],
    "files": [
     {
      "file": "xact-rows.json",
@@ -1481,6 +1489,10 @@
    "utc": "2026-12-03T10:50:40+00:00",
    "requests": 46,
    "restricted": 4,
+   "missing_files": [
+    "search-org.json",
+    "search-publisher.json"
+   ],
    "files": [
     {
      "file": "xact-rows.json",
@@ -1615,7 +1627,7 @@
    ],
    "summary": "First capture we kept.",
    "zip": "exports/capture-20261203T105040Z.zip",
-   "zip_bytes": 146823,
+   "zip_bytes": 146907,
    "changed": [],
    "went_private": [],
    "restricted_layers": {},
