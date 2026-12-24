@@ -1,0 +1,606 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "geometryType" : "esriGeometryPoint", 
+  "spatialReference" : {
+    "wkid" : 4326, 
+    "latestWkid" : 4326
+  }, 
+  "fields" : [
+    {
+      "name" : "OBJECTID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Sample_Location", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Sample Location", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 8000, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "During_Event_Sample_Result", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "During-Event Sample Result", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 8000, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Lat", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Lat", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Long", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Long", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "OBJECTID" : 1, 
+        "Sample_Location" : "AS-1", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7772, 
+        "Long" : -91.3238
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.323799999999949, 
+        "y" : 40.77720000000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 2, 
+        "Sample_Location" : "AS-2", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7084, 
+        "Long" : -91.4498
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.449799999999982, 
+        "y" : 40.70840000000004
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 3, 
+        "Sample_Location" : "AS-3", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6467, 
+        "Long" : -91.5639
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.56389999999999, 
+        "y" : 40.646700000000067
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 4, 
+        "Sample_Location" : "AS-5", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.4235, 
+        "Long" : -91.7112
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.711199999999963, 
+        "y" : 40.423500000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 5, 
+        "Sample_Location" : "AS-6", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7414, 
+        "Long" : -91.3335
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.333499999999958, 
+        "y" : 40.741400000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 6, 
+        "Sample_Location" : "AS-7", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7686, 
+        "Long" : -91.5195
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.519499999999937, 
+        "y" : 40.768600000000049
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 7, 
+        "Sample_Location" : "AS-8", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6479, 
+        "Long" : -91.3186
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.318599999999947, 
+        "y" : 40.64790000000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 8, 
+        "Sample_Location" : "AS-9", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6676, 
+        "Long" : -91.5117
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.511699999999962, 
+        "y" : 40.66760000000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 9, 
+        "Sample_Location" : "AS-10", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6313, 
+        "Long" : -91.7357
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.735699999999952, 
+        "y" : 40.631300000000067
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 10, 
+        "Sample_Location" : "AS-11", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7552, 
+        "Long" : -91.3725
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.372499999999945, 
+        "y" : 40.755200000000059
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 11, 
+        "Sample_Location" : "AS-12", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7036, 
+        "Long" : -91.3634
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.363399999999956, 
+        "y" : 40.703600000000051
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 12, 
+        "Sample_Location" : "AS-13", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6754, 
+        "Long" : -91.4394
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.439399999999978, 
+        "y" : 40.675400000000025
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 13, 
+        "Sample_Location" : "AS-15", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6753, 
+        "Long" : -91.6272
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.627199999999959, 
+        "y" : 40.67530000000005
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 14, 
+        "Sample_Location" : "AS-16", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.5836, 
+        "Long" : -91.6391
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.639099999999985, 
+        "y" : 40.583600000000047
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 15, 
+        "Sample_Location" : "AS-17", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.5903, 
+        "Long" : -91.6906
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.690599999999961, 
+        "y" : 40.59030000000007
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 16, 
+        "Sample_Location" : "AS-18", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.532, 
+        "Long" : -91.5663
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.566299999999956, 
+        "y" : 40.532000000000039
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 17, 
+        "Sample_Location" : "AS-19", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.5773, 
+        "Long" : -91.7659
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.765899999999988, 
+        "y" : 40.577300000000037
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 18, 
+        "Sample_Location" : "AS-20", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.8503, 
+        "Long" : -91.6028
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.602799999999945, 
+        "y" : 40.850300000000061
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 19, 
+        "Sample_Location" : "AS-21", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.813, 
+        "Long" : -91.4535
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.453499999999963, 
+        "y" : 40.813000000000045
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 20, 
+        "Sample_Location" : "AS-22", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.8211, 
+        "Long" : -91.5641
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.564099999999939, 
+        "y" : 40.821100000000058
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 21, 
+        "Sample_Location" : "AS-23", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7848, 
+        "Long" : -91.603
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.602999999999952, 
+        "y" : 40.784800000000075
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 22, 
+        "Sample_Location" : "AS-24", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7554, 
+        "Long" : -91.612
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.611999999999966, 
+        "y" : 40.755400000000066
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 23, 
+        "Sample_Location" : "AS-25", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7809, 
+        "Long" : -91.6994
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.699399999999969, 
+        "y" : 40.780900000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 24, 
+        "Sample_Location" : "AS-26", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7261, 
+        "Long" : -91.7188
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.718799999999987, 
+        "y" : 40.726100000000031
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 25, 
+        "Sample_Location" : "AS-27", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.726, 
+        "Long" : -91.5352
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.535199999999975, 
+        "y" : 40.726000000000056
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 26, 
+        "Sample_Location" : "AS-28", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7693, 
+        "Long" : -91.7757
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.775699999999972, 
+        "y" : 40.769300000000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 27, 
+        "Sample_Location" : "AS-29", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7264, 
+        "Long" : -91.6606
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.660599999999988, 
+        "y" : 40.726400000000069
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 28, 
+        "Sample_Location" : "AS-31", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.8669, 
+        "Long" : -91.3154
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.315399999999954, 
+        "y" : 40.866900000000044
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 29, 
+        "Sample_Location" : "AS-32", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.8377, 
+        "Long" : -91.1926
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.19259999999997, 
+        "y" : 40.837700000000041
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 30, 
+        "Sample_Location" : "AS-33", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.8256, 
+        "Long" : -91.2545
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.25449999999995, 
+        "y" : 40.825600000000065
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 31, 
+        "Sample_Location" : "AS-34", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7112, 
+        "Long" : -91.2302
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.230199999999968, 
+        "y" : 40.711200000000076
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 32, 
+        "Sample_Location" : "AS-35", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.6333, 
+        "Long" : -91.3695
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.36949999999996, 
+        "y" : 40.633300000000077
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 33, 
+        "Sample_Location" : "AS-36", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.4595, 
+        "Long" : -91.5675
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.567499999999939, 
+        "y" : 40.459500000000048
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 34, 
+        "Sample_Location" : "AS-37", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.4954, 
+        "Long" : -91.678
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.67799999999994, 
+        "y" : 40.495400000000075
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 35, 
+        "Sample_Location" : "AS-38", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.5241, 
+        "Long" : -91.799
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.798999999999978, 
+        "y" : 40.524100000000033
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 36, 
+        "Sample_Location" : "AS-39", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.5265, 
+        "Long" : -91.9818
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.981799999999964, 
+        "y" : 40.526500000000055
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 37, 
+        "Sample_Location" : "AS-40", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.4523, 
+        "Long" : -91.8816
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.881599999999935, 
+        "y" : 40.452300000000037
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 38, 
+        "Sample_Location" : "AS-41", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.8213, 
+        "Long" : -91.1602
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.160199999999975, 
+        "y" : 40.821300000000065
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 39, 
+        "Sample_Location" : "AS-42", 
+        "During_Event_Sample_Result" : "NON DETECT", 
+        "Lat" : 40.7861, 
+        "Long" : -91.1075
+      }, 
+      "geometry" : 
+      {
+        "x" : -91.107499999999959, 
+        "y" : 40.786100000000033
+      }
+    }
+  ]
+}

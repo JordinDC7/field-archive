@@ -127,6 +127,14 @@
    "files": 47,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261224T015427Z.txt",
+   "utc": "2026-12-24T01:54:27+00:00",
+   "sha": "66a2a8c534907f50923afd9b64b3440d76d55867d8a9bdddabe0e4be537c18ba",
+   "files": 52,
+   "proof": true,
+   "complete": false
   }
  ]
 }

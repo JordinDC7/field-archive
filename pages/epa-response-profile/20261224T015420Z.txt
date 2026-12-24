@@ -1,0 +1,139 @@
+Site Profile - IAAAP Lead Azide - EPA OSC Response
+-->
+-->
+-->
+-->
+Jump to main content
+An official website of the United States government
+Here’s how you know
+Here’s how you know
+Official websites use .gov
+A .gov website belongs to an official government organization in the United States.
+Secure .gov websites use HTTPS
+A lock ( ) or https:// means you’ve safely connected to the .gov website. Share sensitive information only on official, secure websites.
+Menu
+Search
+Search
+Environmental Topics
+Laws & Regulations
+Report a Violation
+About EPA
+Toggle navigation
+On-Scene Coordinator
+Profile
+Notices
+Documents
+Links
+Login
+IAAAP Lead Azide
+KML RSS
+Site Contact:
+Kellen Ashford
+Public Information Officer
+(R7-IAAAP@epa.gov)
+Site Location:
+17571 DMC Highway 79
+Middletown, IA 52638
+response.epa.gov/IAAAPleadazide
+EPA’s Timeline of Events for Sampling and Monitoring
+Prior to the U.S. Army’s successful controlled detonation of lead azide at the Iowa Army Ammunition Plant (IAAAP) in Middletown, Iowa, on November 25, 2026: EPA prepositioned over 300 employees and contractors in Iowa and the surrounding states to conduct over 1,600 air, soil, water, and dust samples in the area surrounding the site of the controlled detonation. Using over 170 pieces of equipment, these samples were collected at schools, playgrounds, daycares, churches, farms, drinking water facilities, water bodies, homes, and more.
+During the controlled detonation on November 25, 2026: On the day of the controlled detonation, which took place at 9 a.m. CT on November 25, 2026, EPA’s Xact air monitoring systems reported data points every five minutes from 7 a.m. to 2 p.m. CT. After 2 p.m. CT, they collected data on hourly averages. EPA made all of this data available to the public for real-time viewing at epa.gov/IowaData . In the minutes following the controlled detonation, and for 30 consecutive hours thereafter, EPA’s Xact air monitoring operations reported 0.0 µg/m3 readings (otherwise referred to as zero detect or non-detect) of airborne lead. In other words, at no point did EPA’s air monitors register a detectable level of lead in the air.
+Following the controlled detonation: In just a few hours following the controlled detonation, EPA personnel began post-detonation sampling. Every sample was collected in the field, prepared by agency staff, and transferred to EPA’s Region 7 lab in Kansas City, Kansas, our mobile labs on-site, and private contract labs utilized for this effort. As results came in, they were verified and re-verified by expert EPA scientists. Technicians then worked to make data available on EPA’s website: epa.gov/IowaData .
+Conclusion that the Controlled Detonation was NOT a lead deposition event: On Saturday, December 5, 2026, following a thorough and robust scientific review of all air monitoring and sampling data collected, EPA scientists concluded that the controlled detonation was NOT a lead deposition event, meaning the controlled detonation did NOT produce an increase of lead in air, soil, water, or dust outside of IAAAP. EPA scientists made this conclusion after all air monitoring and sampling results came back as non-detect for lead, coupled with their rigorous review of additional data from other Earth mediums. The specific air sampling data that corroborates this conclusion showed 61 lab results from 39 locations of air cassettes, all of which came back as non-detect for lead, meaning that during the controlled detonation and the hours that followed, none of the air cassettes registered a detectable level of lead.
+How EPA Determined Where to Sample and Model
+EPA Deployed a Robust Sampling and Monitoring Strategy: To accomplish the agency’s core mission of protecting human health and the environment, EPA, in close coordination with the U.S. Army and career scientists at the agency, developed a sampling strategy to assess any potential impacts from the controlled detonation. The strategy focused on lead as the primary contaminant of concern, while including selected volatile and semi-volatile organic compounds. Note: Following extensive conversations with the U.S. Army, EPA scientists and experts developed a complementary model to that of the U.S. Army to fully understand their representation of the controlled detonation. These approaches yielded consistent results with one another, which gave greater confidence in the models’ ability to characterize a worst-case scenario that did not consider mitigation measures put in place — an approach conducted out of an abundance of caution to ensure the protection of human health and the environment.
+Modeling was Key to EPA’s Approach: To accurately track potential emissions and deposition before, during, and after the Army’s controlled detonation in Iowa on November 25, 2026, EPA relied on modeled and meteorological data to determine the most likely path of the plume following detonation. EPA used the widely acknowledged HYSPLIT model to calculate trajectories to coincide with the Army’s controlled detonation. To supplement and add additional reference points to publicly available tools, EPA relied on real-time data from a dedicated, agency on-site meteorological station positioned directly in the predicted plume path. This station was a critical agency asset and an additional force multiplier used by EPA scientists to ground-truth what was happening downwind of the blast—providing the best available data to evaluate local wind speed, direction, and airflow conditions.
+EPA’s monitoring sites were chosen to cover a wide area with the understanding that meteorological forecasts and wind may change, especially further away from the base, which could widen any potential plume. EPA was committed to getting our monitors placed as accurately as possible with the most timely information available to our technical teams, and, in fact, the monitoring sites were repositioned multiple times based on planned detonation times and changing weather patterns.
+Ultimately, EPA’s on-site meteorological stations, which collected data during and after the controlled detonation, confirmed EPA’s comprehensive network of air monitors and air sampling devices were accurately placed to provide the agency’s scientists and the public with accurate and robust readings of any potential lead in the air.
+How EPA Actually Sampled and Modeled / What EPA Sampled and Modeled For
+Air:
+Based on the controlled detonation method selected by the U.S. Army, EPA identified the target compound in air as lead, with volatile organic compounds (VOCs) as additional compounds of interest that needed to be tested for before, during, and after detonation. Air sampling and air monitoring are two different types of scientific analysis. Out of an abundance of caution, and to provide the public with the most transparent information possible, EPA conducted both air monitoring and air sampling. Air sampling methods included air cassettes and Summa canisters. Air sampling with cassettes involved the collection of air on sample filter cassettes for off-site laboratory analysis. Compared to real-time air monitoring, air samples provide a more detailed laboratory analysis about the type of contaminants present at the time samples are collected.
+Lead air samples were analyzed in a certified lab part of the National Environmental Laboratory Accreditation Program (NELAP). NELAP is a program that sets uniform quality and performance standards for environmental testing laboratories.
+Additionally, the agency used Summa canisters for VOCs. VOC air samples were analyzed on-site by EPA PHILIS mobile lab using method TO-15.
+For EPA’s air monitoring operation, the agency used the Xact air monitoring systems.
+On Wednesday, November 25, 2026 (the day of the controlled detonation), these instruments were collecting data on a five-minute average, set from 7 a.m. CT until 2 p.m. CT. Outside of this time frame, Xact air monitoring systems were collecting data on hourly averages. These Xact units were deactivated at 3 p.m. CT on Thursday, November 26, due to the consistent 0.0 µg/m 3 readings.
+The Xact instruments were utilizing Total Suspended Particulate (TSP) inlets to capture any and all suspended particles. While Particulate Matter (PM) 10 and PM 2.5 inlets exist, TSP inlets were used in this sampling event to ensure larger particles would be captured if detected.
+As part of the AreaRAE instrument’s standard sensors, which was continuously monitoring the air, hydrogen sulfide and carbon monoxide were also being monitored.
+Soil:
+EPA identified the target compound in soil as lead, with additional compounds of interest based on process knowledge related to the disposal method selected by the Army. These compounds, for example, include:
+2,6-Dinitrotoluene (CAS 606-20-2)
+2,4-Dinitrotoluene (CAS 121-14-2)
+Di-n-butyl phthalate (CAS 84-74-2)
+Diphenylamine
+Formaldehyde
+Compounds of interest were analyzed in soil samples using method 8270 on-site by the EPA PHILIS mobile lab.
+Water and Dust Wipe Sampling:
+All water and dust wipe sampling were analyzed for total lead only.
+Where to Find EPA’s Data
+Since 9 a.m. CT on Wednesday, November 25, 2026, EPA has posted the agency’s data results at epa.gov/IowaData .
+Understanding the Data
+It is important to keep in mind some key principles when reading the data.
+Since no sample is exactly the same, it is normal and expected to find some variability in the data sets. For example, if you see minor increases or decreases of lead levels when looking at water samples from pre- to post-detonation, EPA found that those examples, among others, are attributable to variabilities in sampling for lead water bodies that flow, have currents, and have sediment disruption.
+Another important point to keep in mind when looking at data online is understanding that lead is naturally occurring and, for other historical reasons, is already present in our environment. For years, lead was used in gasoline and paint, among other industrial products. These uses have contributed to a background level of lead in our environment. Additionally, since lead is an element in the Earth’s crust, it is naturally present in soil for that reason as well. Therefore, detecting low background levels of lead in soil can be expected.
+EPA’s Actions if Lead is Detected:
+Protecting human health and the environment is the top priority for the agency. In instances that EPA has identified lead in soil, water, and dust samples—of which, none of these detections were a result of the controlled detonation since it was not a lead deposition event—EPA has taken action.
+For soil: Where EPA identified sample results above the residential soil screening level of 200mg/kg, the agency deployed resampling procedures at those sites consistent with EPA’s Superfund Residential Lead Sites Handbook and Residential Lead Directive. The resampling may include additional sampling locations with aims to identify the source of the lead contamination in the soil. For example, EPA may resample in the “drip zone” around a residence to determine whether application of lead paint may have led to the elevated soil level, which already appears to be the case with many examples.
+For dust: In the rare exception EPA observed a higher variability in pre to post sample results, or post to pre sample results, the agency deployed resampling at those locations.
+For water: In instances where EPA discovered lead in water, the agency hand-delivered a water filter to homeowners and also worked with the Centers for Disease Control and Prevention (CDC) to ensure these homeowners understand best practices to protect themselves from lead exposure.
+As EPA is willing to do anywhere across the country, our team remains on call to assist with lead sampling, and, where necessary, remediation, regardless of source. EPA’s hotline is 1-833-649-9624. If requesting sampling, clearly state you have a sampling request and provide your name, phone number, and address.
+Previous Public Updates
+12/23/2026: NEW LAB RESULTS: EPA Releases Additional Data Sample Results for Lead and Non-Lead in Air, Soil, Dust, and Water Regarding Army’s Controlled Detonation in Iowa
+12/5/2026: EPA Scientists Conclude Controlled Detonation at Iowa Army Ammunition Plant Was Not a Lead Deposition Event, Agency Continues to Release New Data
+12/3/2026: NEW DATA SET: EPA Releases Robust Water Data Set Following Army’s Controlled Detonation of Lead Azide in Iowa
+12/2/26: NEW DATA SET: EPA Affirms Commitment to Transparency, Publicly Releases Initial Soil Sampling Data Within a Week of Army’s Controlled Detonation in Iowa
+11/30/26: NEW LAB RESULTS: EPA Provides First Soil Update on Latest Sample Results Received Regarding Army’s Controlled Detonation in Iowa
+11/29/26: NEW LAB RESULTS: EPA Provides Update on Latest Sample Results Received Regarding Army’s Controlled Detonation in Iowa
+11/28/26: NEW LAB RESULTS: EPA Provides Public Update on Latest Sample Results Regarding Army’s Controlled Detonation in Iowa
+11/28/26: EPA Releases Initial Water Source Lab Results Indicating Wednesday’s Controlled Detonation in Iowa Did Not Result in An Elevation of Lead in Water Bodies that Serve as Sources of Drinking Water
+11/27/26: EPA’s air monitoring operations reported 0.0 µg/m 3 readings (otherwise referred to as zero detect or non-detect) of airborne lead for 30 consecutive hours after the controlled detonation using the Xact air monitoring systems.
+The previous web updates posted to this page are now archived on the Notices section of this site .
+For additional information, visit the
+Notices
+section.
+Resources
+Notices
+December 5 Update...
+All Notices
+Documents
+Summary of EPA residential sam...
+Non-structure soil lead pre- a...
+Public water systems pre- and ...
+Surface water pre- and post-de...
+All Documents
+Links
+Publicly available dashboard f...
+Actions to Reduce Potential Le...
+U.S. Army open house slides...
+U.S. Army FAQ handout...
+All Links
+Discover.
+Accessibility Statement
+Budget & Performance
+Contracting
+EPA www Web Snapshot
+Grants
+No FEAR Act Data
+Plain Writing
+Privacy and Security Notice
+Connect.
+Data
+Inspector General
+Jobs
+Newsroom
+Regulations.gov
+Subscribe
+USA.gov
+White House
+Ask.
+Contact EPA
+EPA Disclaimers
+Hotlines
+FOIA Requests
+Frequent Questions
+Site Feedback
+Follow.
+EPA's Facebook
+EPA's Twitter
+EPA's YouTube
+EPA's Instagram
+Last updated on {Month day, YYYY}
