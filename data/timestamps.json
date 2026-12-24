@@ -134,6 +134,14 @@
    "sha": "66a2a8c534907f50923afd9b64b3440d76d55867d8a9bdddabe0e4be537c18ba",
    "files": 52,
    "proof": true,
+   "complete": true
+  },
+  {
+   "file": "anchor-20261224T060224Z.txt",
+   "utc": "2026-12-24T06:02:24+00:00",
+   "sha": "078fb3b0f8af6f2ce4819a5b5cab85942701db33cdb73711a4be54bf32010c29",
+   "files": 53,
+   "proof": true,
    "complete": false
   }
  ]
