@@ -1,0 +1,3725 @@
+{
+  "objectIdFieldName" : "OBJECTID", 
+  "uniqueIdField" : 
+  {
+    "name" : "OBJECTID", 
+    "isSystemMaintained" : true
+  }, 
+  "globalIdFieldName" : "", 
+  "fields" : [
+    {
+      "name" : "OBJECTID", 
+      "type" : "esriFieldTypeOID", 
+      "alias" : "OBJECTID", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Location_ID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Location_ID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Activity", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Activity", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Sample_ID", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Sample_ID", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Analyte", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Analyte", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Result", 
+      "type" : "esriFieldTypeDouble", 
+      "alias" : "Result", 
+      "sqlType" : "sqlTypeOther", 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Qualifier", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Qualifier", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Units", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Units", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Matrix", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Matrix", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Pre_Post_Detonation", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Pre_Post_Detonation", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }, 
+    {
+      "name" : "Date", 
+      "type" : "esriFieldTypeString", 
+      "alias" : "Date", 
+      "sqlType" : "sqlTypeOther", 
+      "length" : 255, 
+      "domain" : null, 
+      "defaultValue" : null
+    }
+  ], 
+  "features" : [
+    {
+      "attributes" : {
+        "OBJECTID" : 852, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-69", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 853, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-20", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 854, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-21", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 855, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-11", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 856, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-12", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 857, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600637-03", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/2/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 858, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-73", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 859, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-74", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 860, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-26", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 861, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-27", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 862, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-17", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 863, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-18", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 864, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 865, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-02", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 866, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-29", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 867, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-30", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 868, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-20", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 869, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-21", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "UJ", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 870, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-23", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 871, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-24", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 872, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-14", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 873, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600633-15", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 874, 
+        "Location_ID" : "IA2909053", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-24", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 875, 
+        "Location_ID" : "IA2909053", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600635-03", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 876, 
+        "Location_ID" : "MO2020421", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1.62, 
+        "Qualifier" : "UB", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 877, 
+        "Location_ID" : "MO2020421", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-38", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 878, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-20", 
+        "Analyte" : "Lead", 
+        "Result" : 1.36, 
+        "Qualifier" : "UB", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 879, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-70", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 880, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-19", 
+        "Analyte" : "Lead", 
+        "Result" : 7.47, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 881, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600633-10", 
+        "Analyte" : "Lead", 
+        "Result" : 1.09, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 882, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600637-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/2/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 883, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600637-02", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/2/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 884, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-72", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 885, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-25", 
+        "Analyte" : "Lead", 
+        "Result" : 2.54, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 886, 
+        "Location_ID" : "IA5640019", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600633-16", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 887, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-52", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 888, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-04", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 889, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-46", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 890, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-03", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 891, 
+        "Location_ID" : "MO2010429", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-05", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 892, 
+        "Location_ID" : "MO2010487", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-49", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 893, 
+        "Location_ID" : "MO2010487", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-26", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 894, 
+        "Location_ID" : "MO2010513", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-40", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 895, 
+        "Location_ID" : "MO2010513", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-43", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 896, 
+        "Location_ID" : "MO2010513", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-47", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 897, 
+        "Location_ID" : "MO2010513", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-56", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 898, 
+        "Location_ID" : "MO2010538", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-02", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 899, 
+        "Location_ID" : "MO2010538", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-39", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 900, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-22", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 901, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-76", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 902, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-77", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 903, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-78", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 904, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-28", 
+        "Analyte" : "Lead", 
+        "Result" : 1.1, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 905, 
+        "Location_ID" : "IL0670500", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600633-19", 
+        "Analyte" : "Lead", 
+        "Result" : 1.81, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 906, 
+        "Location_ID" : "IA9083012", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-50", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 907, 
+        "Location_ID" : "IA9083012", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-61", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 908, 
+        "Location_ID" : "IA9083012", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-39", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 909, 
+        "Location_ID" : "IA9083012", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-41", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 910, 
+        "Location_ID" : "IA9083012", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-63", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 911, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-37", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 912, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-66", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 913, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-38", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 914, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-67", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 915, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-68", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 916, 
+        "Location_ID" : "MO2010736", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-30", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 917, 
+        "Location_ID" : "MO2010736", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-25", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 918, 
+        "Location_ID" : "MO2010736", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-25", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 919, 
+        "Location_ID" : "MO2010736", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-22", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 920, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-21", 
+        "Analyte" : "Lead", 
+        "Result" : 2.12, 
+        "Qualifier" : "UB", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 921, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-67", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 922, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-68", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 923, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-22", 
+        "Analyte" : "Lead", 
+        "Result" : 1.02, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/26/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 924, 
+        "Location_ID" : "IL0670650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600633-13", 
+        "Analyte" : "Lead", 
+        "Result" : 1.1, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/27/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 925, 
+        "Location_ID" : "IL0670400", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-71", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 926, 
+        "Location_ID" : "IL1090100", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-27", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 927, 
+        "Location_ID" : "IL1090100", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-28", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 928, 
+        "Location_ID" : "MO2010093", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-74", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 929, 
+        "Location_ID" : "IA2909053", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600635-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 930, 
+        "Location_ID" : "IA2909053", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600635-02", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 931, 
+        "Location_ID" : "MO2020421", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-37", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 932, 
+        "Location_ID" : "IL1610250", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-58", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 933, 
+        "Location_ID" : "MO2010344", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-23", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 934, 
+        "Location_ID" : "IL1435030", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-07", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 935, 
+        "Location_ID" : "IA5225079", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-38", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 936, 
+        "Location_ID" : "IA5225079", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-39", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 937, 
+        "Location_ID" : "IA8222001", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-54", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 938, 
+        "Location_ID" : "IL1370200", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-09", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 939, 
+        "Location_ID" : "IL1370200", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-10", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 940, 
+        "Location_ID" : "MO2010479", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-12", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 941, 
+        "Location_ID" : "IL1090350", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-31", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 942, 
+        "Location_ID" : "MO2010487", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-27", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 943, 
+        "Location_ID" : "MO2010513", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-57", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 944, 
+        "Location_ID" : "IL1610450", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-56", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 945, 
+        "Location_ID" : "MO2010538", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-40", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 946, 
+        "Location_ID" : "IA9083012", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-62", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 947, 
+        "Location_ID" : "IL0010650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-20", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 948, 
+        "Location_ID" : "IL0010650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-21", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 949, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-64", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 950, 
+        "Location_ID" : "IA0400900", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600628-65", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 951, 
+        "Location_ID" : "IL1610650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-47", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 952, 
+        "Location_ID" : "IL1610650", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-48", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 953, 
+        "Location_ID" : "IL1615387", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-50", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 954, 
+        "Location_ID" : "IL1615387", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-51", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 955, 
+        "Location_ID" : "MO2010736", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-23", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "UJ", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 956, 
+        "Location_ID" : "MO2010736", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600627-24", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 957, 
+        "Location_ID" : "IA5225101", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-41", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 958, 
+        "Location_ID" : "MO2010812", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-32", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 959, 
+        "Location_ID" : "IL0570950", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-15", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 960, 
+        "Location_ID" : "IL0570950", 
+        "Activity" : "Finished", 
+        "Sample_ID" : "2600634-16", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 961, 
+        "Location_ID" : "IL1090100", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-14", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 962, 
+        "Location_ID" : "IL1090100", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-29", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 963, 
+        "Location_ID" : "IL1090100", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-15", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 964, 
+        "Location_ID" : "IL1090100", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-26", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 965, 
+        "Location_ID" : "MO2010093", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-04", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 966, 
+        "Location_ID" : "MO2010093", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-05", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 967, 
+        "Location_ID" : "MO2010093", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-73", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 968, 
+        "Location_ID" : "IL1610250", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-29", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 969, 
+        "Location_ID" : "IL1610250", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-57", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 970, 
+        "Location_ID" : "MO2010344", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-03", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 971, 
+        "Location_ID" : "MO2010344", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-22", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 972, 
+        "Location_ID" : "IL1435030", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-09", 
+        "Analyte" : "Lead", 
+        "Result" : 1.13, 
+        "Qualifier" : "UB", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 973, 
+        "Location_ID" : "IL1435030", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-08", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 974, 
+        "Location_ID" : "IA5225079", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-44", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 975, 
+        "Location_ID" : "IA5225079", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-40", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 976, 
+        "Location_ID" : "IA8222001", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-23", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 977, 
+        "Location_ID" : "IA8222001", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-53", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 978, 
+        "Location_ID" : "IL1370200", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-08", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 979, 
+        "Location_ID" : "IL1370200", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-11", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 980, 
+        "Location_ID" : "MO2010479", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-07", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 981, 
+        "Location_ID" : "MO2010479", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-13", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 982, 
+        "Location_ID" : "IL1090350", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-13", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 983, 
+        "Location_ID" : "IL1090350", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-30", 
+        "Analyte" : "Lead", 
+        "Result" : 1.59, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 984, 
+        "Location_ID" : "IL1610450", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-19", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 985, 
+        "Location_ID" : "IL1610450", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-28", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 986, 
+        "Location_ID" : "IL1610450", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-55", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 987, 
+        "Location_ID" : "IL0010650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-31", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 988, 
+        "Location_ID" : "IL0010650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-19", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 989, 
+        "Location_ID" : "IL1610650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-27", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 990, 
+        "Location_ID" : "IL1610650", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-49", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 991, 
+        "Location_ID" : "IL1615387", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-26", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 992, 
+        "Location_ID" : "IL1615387", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-52", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 993, 
+        "Location_ID" : "IA5225101", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-42", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/20/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 994, 
+        "Location_ID" : "IA5225101", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-42", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 995, 
+        "Location_ID" : "MO2010812", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-06", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 996, 
+        "Location_ID" : "MO2010812", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-33", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 997, 
+        "Location_ID" : "IL0570950", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-11", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 998, 
+        "Location_ID" : "IL0570950", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-12", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 999, 
+        "Location_ID" : "IL0570950", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-14", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1000, 
+        "Location_ID" : "43", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-18", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1001, 
+        "Location_ID" : "43", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-19", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1002, 
+        "Location_ID" : "43", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-17", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1003, 
+        "Location_ID" : "43", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600635-04", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1004, 
+        "Location_ID" : "45", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-16", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1005, 
+        "Location_ID" : "45", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-14", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1006, 
+        "Location_ID" : "47", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-45", 
+        "Analyte" : "Lead", 
+        "Result" : 7.54, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1007, 
+        "Location_ID" : "47", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-80", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1008, 
+        "Location_ID" : "47", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-05", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1009, 
+        "Location_ID" : "48", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-15", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1010, 
+        "Location_ID" : "48", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-61", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1011, 
+        "Location_ID" : "50", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-02", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1012, 
+        "Location_ID" : "50", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-03", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1013, 
+        "Location_ID" : "50", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-12", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1014, 
+        "Location_ID" : "50", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-55", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1015, 
+        "Location_ID" : "55", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-04", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1016, 
+        "Location_ID" : "55", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-15", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1017, 
+        "Location_ID" : "55", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-16", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1018, 
+        "Location_ID" : "64", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-09", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1019, 
+        "Location_ID" : "64", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-79", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1020, 
+        "Location_ID" : "65", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/21/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1021, 
+        "Location_ID" : "65", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-58", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1022, 
+        "Location_ID" : "66", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-12", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1023, 
+        "Location_ID" : "66", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-19", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1024, 
+        "Location_ID" : "67", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-13", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1025, 
+        "Location_ID" : "67", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-13", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1026, 
+        "Location_ID" : "68", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-10", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1027, 
+        "Location_ID" : "68", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-11", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1028, 
+        "Location_ID" : "68", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-41", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1029, 
+        "Location_ID" : "68", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-42", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1030, 
+        "Location_ID" : "68", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-24", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1031, 
+        "Location_ID" : "69", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-14", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1032, 
+        "Location_ID" : "69", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-59", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1033, 
+        "Location_ID" : "69", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-60", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1034, 
+        "Location_ID" : "143", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-07", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1035, 
+        "Location_ID" : "144", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-08", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1036, 
+        "Location_ID" : "144", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-16", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1037, 
+        "Location_ID" : "145", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-09", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1038, 
+        "Location_ID" : "145", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-75", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1039, 
+        "Location_ID" : "146", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-10", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1040, 
+        "Location_ID" : "153", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-18", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1041, 
+        "Location_ID" : "155", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-20", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1042, 
+        "Location_ID" : "156", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-21", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1043, 
+        "Location_ID" : "162", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-29", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1044, 
+        "Location_ID" : "169", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-43", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1045, 
+        "Location_ID" : "169", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-63", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1046, 
+        "Location_ID" : "169", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-48", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1047, 
+        "Location_ID" : "169", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-50", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1048, 
+        "Location_ID" : "177", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-62", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1049, 
+        "Location_ID" : "179", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600627-66", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1050, 
+        "Location_ID" : "192", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1051, 
+        "Location_ID" : "192", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-37", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1052, 
+        "Location_ID" : "201", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-15", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1053, 
+        "Location_ID" : "202", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-17", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1054, 
+        "Location_ID" : "203", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-18", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1055, 
+        "Location_ID" : "203", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-52", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1056, 
+        "Location_ID" : "205", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-39", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1057, 
+        "Location_ID" : "206", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-46", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1058, 
+        "Location_ID" : "207", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-47", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1059, 
+        "Location_ID" : "209", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-49", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1060, 
+        "Location_ID" : "210", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-51", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1061, 
+        "Location_ID" : "212", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-53", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1062, 
+        "Location_ID" : "213", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-54", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1063, 
+        "Location_ID" : "221", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-69", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1064, 
+        "Location_ID" : "221", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600628-70", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/25/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1065, 
+        "Location_ID" : "44", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-27", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1066, 
+        "Location_ID" : "44", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600635-07", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1067, 
+        "Location_ID" : "46", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-20", 
+        "Analyte" : "Lead", 
+        "Result" : 1.62, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1068, 
+        "Location_ID" : "46", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600635-05", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1069, 
+        "Location_ID" : "49", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-21", 
+        "Analyte" : "Lead", 
+        "Result" : 1.01, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1070, 
+        "Location_ID" : "49", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-37", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1071, 
+        "Location_ID" : "49", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-44", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1072, 
+        "Location_ID" : "52", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-23", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1073, 
+        "Location_ID" : "52", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-43", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1074, 
+        "Location_ID" : "53", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-24", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1075, 
+        "Location_ID" : "53", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-46", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1076, 
+        "Location_ID" : "54", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-26", 
+        "Analyte" : "Lead", 
+        "Result" : 1.35, 
+        "Qualifier" : null, 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1077, 
+        "Location_ID" : "54", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-25", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1078, 
+        "Location_ID" : "56", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-17", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1079, 
+        "Location_ID" : "56", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600635-06", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/28/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1080, 
+        "Location_ID" : "57", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-06", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1081, 
+        "Location_ID" : "57", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-06", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1082, 
+        "Location_ID" : "58", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-10", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1083, 
+        "Location_ID" : "58", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-59", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "12/1/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1084, 
+        "Location_ID" : "60", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-25", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1085, 
+        "Location_ID" : "60", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-45", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/30/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1086, 
+        "Location_ID" : "61", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-07", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1087, 
+        "Location_ID" : "61", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-03", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1088, 
+        "Location_ID" : "62", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600624-16", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1089, 
+        "Location_ID" : "62", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-04", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1090, 
+        "Location_ID" : "63", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600620-08", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Pre", 
+        "Date" : "11/22/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1091, 
+        "Location_ID" : "63", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-01", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }, 
+    {
+      "attributes" : {
+        "OBJECTID" : 1092, 
+        "Location_ID" : "63", 
+        "Activity" : "Raw", 
+        "Sample_ID" : "2600634-02", 
+        "Analyte" : "Lead", 
+        "Result" : 1, 
+        "Qualifier" : "U", 
+        "Units" : "ug/L", 
+        "Matrix" : "Water", 
+        "Pre_Post_Detonation" : "Post", 
+        "Date" : "11/29/2026"
+      }
+    }
+  ]
+}
