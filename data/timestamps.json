@@ -151,6 +151,14 @@
    "files": 56,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261229T195725Z.txt",
+   "utc": "2026-12-29T19:57:25+00:00",
+   "sha": "22aa7f811c4e3fa3352aa9a02f13d11bd07cafa5ab8fb50885fdbbfe0b920221",
+   "files": 57,
+   "proof": true,
+   "complete": false
   }
  ]
 }

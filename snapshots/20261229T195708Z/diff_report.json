@@ -1,0 +1,87 @@
+{
+ "xact": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "air": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [
+    [
+     "20377d84-b28d-4075-a00f-bdabd24f5256",
+     {
+      "__geometry__": [
+       "{'x': -91.31856871899998, 'y': 40.63793134100007}",
+       "{'x': -91.31860000040754, 'y': 40.6479000001549}"
+      ]
+     }
+    ]
+   ],
+   "fields": null
+  }
+ ],
+ "soil": [],
+ "legacy": [],
+ "dust": [],
+ "tap": [],
+ "water": [],
+ "cassette": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "soilloc2": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "soiltable": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "waterloc2": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ],
+ "watertable": [
+  {
+   "frm": "A",
+   "to": "B",
+   "added": [],
+   "removed": [],
+   "modified": [],
+   "fields": null
+  }
+ ]
+}
