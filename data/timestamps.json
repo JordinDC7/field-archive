@@ -158,6 +158,14 @@
    "sha": "22aa7f811c4e3fa3352aa9a02f13d11bd07cafa5ab8fb50885fdbbfe0b920221",
    "files": 57,
    "proof": true,
+   "complete": true
+  },
+  {
+   "file": "anchor-20261230T062343Z.txt",
+   "utc": "2026-12-30T06:23:43+00:00",
+   "sha": "0e05e8ee2fbac9f708589d531ceacc6d5d896013c49c3c8cbc2e8a228d857a99",
+   "files": 58,
+   "proof": true,
    "complete": false
   }
  ]
