@@ -167,6 +167,14 @@
    "files": 58,
    "proof": true,
    "complete": true
+  },
+  {
+   "file": "anchor-20261230T193037Z.txt",
+   "utc": "2026-12-30T19:30:37+00:00",
+   "sha": "957e45a5abcbdc205f5f3ee0fd3c9ba19721586667fe64d7abbab667d8241ff8",
+   "files": 62,
+   "proof": true,
+   "complete": false
   }
  ]
 }

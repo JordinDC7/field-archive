@@ -132,6 +132,35 @@
      ],
      "n_added": 63,
      "n_removed": 30
+    },
+    {
+     "file": "20261230T193027Z",
+     "utc": "2026-12-30T19:30:27+00:00",
+     "sha": "49587fc6c3a36024b360bc8a2f1364173c9d17d566916609fbc74bb5fa73ba60",
+     "raw_sha": "14c92901fae1114018b10f685d907415e7c1c1842ea381e6f7b786e662f841ce",
+     "lines": 144,
+     "first": false,
+     "added": [
+      "December 30 :",
+      "As previously announced, EPA is taking additional samples at the 51 unique locations at or near structures where the 67 pre- and 64 post-detonation soil samples exceeded 200 mg/kg. EPA is especially focused on resampling in the “drip zone” around the residences to confirm whether lead paint caused the elevated lead level, which already appears to be the case with many of these locations.",
+      "The vast majority of both interior and exterior dust sample results were below the 5 micrograms per square feet (µg/ft2) and 100 µg/ft2 screening level for lead, respectively. In the rare exception EPA observed a higher variability in pre to post sample results, or post to pre sample results, the agency deployed resampling at those locations. EPA is also conducting soil resampling at four locations without structures.",
+      "The residential summary table was updated on December 28, 2026, to remove one location that is undergoing resampling. Once complete, the summary table will be updated to include the results for that location, including the resampling.",
+      "Second update : EPA has also updated other data summary tables to correct minor formatting errors and to replace “ND” with “non-detect.”",
+      "December 30 Update...",
+      "This is an updated summary of ...",
+      "This is an updated summary of ...",
+      "This is an updated summary of ...",
+      "This is an updated summary of ..."
+     ],
+     "removed": [
+      "December 5 Update...",
+      "Summary of EPA residential sam...",
+      "Non-structure soil lead pre- a...",
+      "Public water systems pre- and ...",
+      "Surface water pre- and post-de..."
+     ],
+     "n_added": 10,
+     "n_removed": 5
     }
    ],
    "incident": "iaaap"
@@ -209,6 +238,56 @@
      ],
      "n_added": 2,
      "n_removed": 1
+    },
+    {
+     "file": "20261230T193027Z",
+     "utc": "2026-12-30T19:30:27+00:00",
+     "sha": "5f9b6a65e20c123a98665cdf1deecf21bc2b92966d7475b72acad4e9e08e0083",
+     "raw_sha": "8c8cef8b242389f5227ffb37428f5e7716ce52f891b096168e4f2d7c4fa73625",
+     "lines": 176,
+     "first": false,
+     "added": [
+      "This is an updated summary of EPA's surface water pre- and post-detonation results. This version has been updated to change \"ND\" to \"non-detect\" and fix minor formatting issues. The previous summary table has been archived to ensure that all hyperlinks on epa.gov/iowadata direct users to the correct summary table.",
+      "12/30/2026",
+      "158 KB",
+      "This is an updated summary of EPA's public water systems pre- and post-detonation results. This version has been updated to change \"ND\" to \"non-detect\" and fix minor formatting issues. The previous summary table has been archived to ensure that all hyperlinks on epa.gov/iowadata direct users to the correct summary table.",
+      "12/30/2026",
+      "124 KB",
+      "This is an updated summary of EPA's non-structure soil lead pre- and post-detonation results. This version has been updated to change \"ND\" to \"non-detect\" and fix minor formatting issues. The previous summary table has been archived to ensure that all hyperlinks on epa.gov/iowadata direct users to the correct summary table.",
+      "12/30/2026",
+      "109 KB",
+      "This is an updated summary of EPA's community property post-detonation results. This version has been updated to change \"ND\" to \"non-detect\" and fix minor formatting issues. The previous summary table has been archived to ensure that all hyperlinks on epa.gov/iowadata direct users to the correct summary table.",
+      "12/30/2026",
+      "111 KB",
+      "This is an updated summary of EPA's lead air cassette results. This version has been updated to change \"ND\" to \"non-detect\" and fix minor formatting issues. The previous summary table has been archived to ensure that all hyperlinks on epa.gov/iowadata direct users to the correct summary table.",
+      "12/30/2026",
+      "105 KB",
+      "Updated summary of EPA residential sampling results, which now includes a disclaimer. Previous summaries of residential sampling results have been archived to ensure all hyperlinks on epa.gov/iowadata redirect to the correct summary tables.",
+      "12/30/2026",
+      "91 KB"
+     ],
+     "removed": [
+      "Summary of EPA residential sampling results.",
+      "12/28/2026",
+      "131 KB",
+      "Non-structure soil lead pre- and post-detonation results.",
+      "12/23/2026",
+      "120 KB",
+      "Public water systems pre- and post-detonation results.",
+      "12/23/2026",
+      "134 KB",
+      "Surface water pre- and post-detonation results.",
+      "12/23/2026",
+      "212 KB",
+      "Cassette results.",
+      "12/23/2026",
+      "99 KB",
+      "Community property post-detonation results.",
+      "12/23/2026",
+      "89 KB"
+     ],
+     "n_added": 18,
+     "n_removed": 18
     }
    ],
    "incident": "iaaap"
