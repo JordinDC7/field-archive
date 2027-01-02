@@ -497,6 +497,22 @@
      "removed": [],
      "n_added": 2,
      "n_removed": 0
+    },
+    {
+     "file": "20270102T060956Z",
+     "utc": "2027-01-02T06:09:56+00:00",
+     "sha": "9307d3d65df03cff0e5f7c6eaad0eb71a41be982b066a6c91a9a42a049fd1cb6",
+     "raw_sha": "c2b7150a9b455b28b647d270e326212f897fa99119f4733e7809aa1b18260a8b",
+     "lines": 174,
+     "first": false,
+     "added": [
+      "© 2027 The University of Iowa"
+     ],
+     "removed": [
+      "© 2026 The University of Iowa"
+     ],
+     "n_added": 1,
+     "n_removed": 1
     }
    ],
    "incident": "iaaap"
